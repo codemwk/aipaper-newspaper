@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[11/29] AI 트레이딩: Duco MCP 서버 정식 출시 — 매매 ‘이후’의 대사(reconciliation) 오류를 회사 AI 에이전트가 직접 찾아 고친다. 권한은 사람 계정 그대로, 모든 행동은 감사 로그 — AiPaper 뉴스</title>
+  <meta name="description" content="금융 백오피스용 대사 플랫폼 Duco가 11/25 MCP 서버를 정식 출시(GA)했다. 이미 고객사 운영 중. MCP를 지원하는 어떤 AI 에이전트든 대사 불일치(break)를 검색·분류·우선순위화하고, 코멘트·라벨을 달고, 매칭·해소까지 한다. 매칭 자체는 Duco의 결정론적 엔진이 하고, 에이전트 행동은 사용자 본인 자격증명·기존 권한으로 돌며 전부 감사 로그에 남는다. Duco 자체 에이전트를 쓴 선도 고객은 대사 업무 시간을 평균 76% 줄였다고."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 트레이딩 · 2026-11-29 07:05 KST</div>
+    <h1>[11/29] AI 트레이딩: Duco MCP 서버 정식 출시 — 매매 ‘이후’의 대사(reconciliation) 오류를 회사 AI 에이전트가 직접 찾아 고친다. 권한은 사람 계정 그대로, 모든 행동은 감사 로그</h1>
+  </header>
+  <article>
+<p><em>금융 백오피스용 대사 플랫폼 Duco가 11/25 MCP 서버를 정식 출시(GA)했다. 이미 고객사 운영 중. MCP를 지원하는 어떤 AI 에이전트든 대사 불일치(break)를 검색·분류·우선순위화하고, 코멘트·라벨을 달고, 매칭·해소까지 한다. 매칭 자체는 Duco의 결정론적 엔진이 하고, 에이전트 행동은 사용자 본인 자격증명·기존 권한으로 돌며 전부 감사 로그에 남는다. Duco 자체 에이전트를 쓴 선도 고객은 대사 업무 시간을 평균 76% 줄였다고.</em></p>
+<p><strong>분류:</strong> AI 트레이딩</p>
+<h2>한줄 요약</h2>
+<p>
+AI 트레이딩 뉴스는 대개 ‘주문 넣기’에 몰린다. 이번엔 반대편, <strong>체결 뒤 장부를 맞추는 일</strong>에 에이전트가 정식으로 들어갔다(<a href="https://du.co/duco-mcp-server-brings-agentic-operations-for-post-trade-into-production/">Duco 발표, 11/25</a>).
+</p>
+<h2>대사(reconciliation)가 뭐길래</h2>
+<ul>
+<li>증권사·은행은 같은 거래를 내부 장부, 브로커 확인서, 수탁사 기록 등 여러 곳에 갖고 있다. 숫자가 하나라도 안 맞으면 <strong>‘브레이크’</strong>가 나고, 사람이 원인을 찾아 고친다. 미들·백오피스의 수작업 대부분이 여기 있다.</li>
+</ul>
+<h2>무엇이 되나</h2>
+<ul>
+<li><strong>에이전트가 쓰는 도구:</strong> 결과 검색·탐색, 브레이크 분류·우선순위, 코멘트·라벨 추가, 예외 매칭·정리, 그리고 결과를 다음 업무 단계로 넘기기. “데이터를 쏟아붓는 게 아니라 <strong>도구를 주는 것</strong>”이 설계 원칙이라고 Duco 최고아키텍트 Rob Gates는 말했다.</li>
+<li><strong>판단은 엔진, 실행은 사람 권한:</strong> 데이터 매칭과 회사별 규칙 적용은 Duco의 <strong>결정론적 엔진</strong>이 한다. 에이전트의 모든 행동은 <strong>사용자 자신의 자격증명과 기존 Duco 권한</strong>으로 실행되고 감사 기록이 남는다 — IT팀이 새 권한 체계를 만들 필요가 없다.</li>
+<li><strong>사람에게 묻기:</strong> 에이전트가 문제를 찾으면 사용자에게 결정을 요청한 뒤 수정한다.</li>
+<li>이미 고객사 <strong>운영 환경에서 가동 중</strong>이며, MCP를 지원하는 어떤 AI 플랫폼과도 붙는다. Duco 자체 ‘Agentic Workspace’를 쓴 선도 고객(Pacesetter)은 대사 업무 시간이 평균 <strong>76% 줄었다</strong>고 회사는 밝혔다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>지난번 저장하신 <strong>MT5 에이전트 안전장치(RiskGate·MT5 MCP) 기사와 이어지는 소식</strong>이다. 결론이 같다: 에이전트 권한 = <strong>사람 계정 권한 그대로</strong>, 계산은 <strong>결정론적 엔진</strong>, 기록은 <strong>감사 로그</strong>. 11/10 다룬 cTrader Admin MCP(브로커 관리자용, 읽기 전용)와 함께 보면, 금융권 MCP는 “AI가 직접 판단”보다 “AI가 찾고 사람이 승인” 쪽으로 정착 중이다.</li>
+<li>개인 자동매매에도 그대로 옮길 수 있는 패턴: 전략 서브계정별로 <strong>체결 기록 ↔ 전략 로그 대사</strong>를 에이전트가 매일 돌리고, 어긋나면 사람에게 묻게 하는 구조.</li>
+<li>주의: 76%는 Duco 자체 에이전트 기준의 회사 발표 수치이고, 외부 에이전트를 붙였을 때의 효과는 아직 공개된 자료가 없다.</li>
+</ul>
+<p>
+출처: <a href="https://du.co/duco-mcp-server-brings-agentic-operations-for-post-trade-into-production/">Duco 보도자료</a> · <a href="https://www.fow.com/insights/duco-opens-post-trade-platform-to-external-ai-agents">FOW</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

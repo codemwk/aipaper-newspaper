@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[11/29] 디자인: Cal.com 디자인 시스템 ‘coss ui’ — 설치하지 않고 ‘복사해서 소유’하는 컴포넌트, 그리고 API까지 붙은 ‘아톰’. GitHub 주간 집계 맨 위에 — AiPaper 뉴스</title>
+  <meta name="description" content="일정 예약 서비스 Cal.com의 공식 디자인 시스템 coss ui(옛 Origin UI)가 GitTrend 48주차(11/23~29) 목록 맨 위에 올랐다(저장소 약 1.1만 스타, MIT). Base UI 위에 Tailwind로 스타일을 입힌 React 컴포넌트를 shadcn처럼 복사해 소유하는 방식이고, 프리미티브(접근성 기반) → 파티클(완성 패턴) → 아톰(외부 API까지 연결된 스마트 컴포넌트) 3단 구조가 특징. “사람과 AI 모두를 위한” 읽기 쉬운 코드를 목표로 하며, Cal.com은 6월 v6.6에서 앱 전체를 이걸로 옮겼다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 디자인 · 2026-11-29 07:30 KST</div>
+    <h1>[11/29] 디자인: Cal.com 디자인 시스템 ‘coss ui’ — 설치하지 않고 ‘복사해서 소유’하는 컴포넌트, 그리고 API까지 붙은 ‘아톰’. GitHub 주간 집계 맨 위에</h1>
+  </header>
+  <article>
+<p><em>일정 예약 서비스 Cal.com의 공식 디자인 시스템 coss ui(옛 Origin UI)가 GitTrend 48주차(11/23~29) 목록 맨 위에 올랐다(저장소 약 1.1만 스타, MIT). Base UI 위에 Tailwind로 스타일을 입힌 React 컴포넌트를 shadcn처럼 복사해 소유하는 방식이고, 프리미티브(접근성 기반) → 파티클(완성 패턴) → 아톰(외부 API까지 연결된 스마트 컴포넌트) 3단 구조가 특징. “사람과 AI 모두를 위한” 읽기 쉬운 코드를 목표로 하며, Cal.com은 6월 v6.6에서 앱 전체를 이걸로 옮겼다.</em></p>
+<p><strong>분류:</strong> 디자인</p>
+<h2>한줄 요약</h2>
+<p>
+“라이브러리를 깔지 말고 <strong>소스를 가져가라</strong>.” 그리고 버튼·폼을 넘어 <strong>예약 같은 기능 단위까지</strong> 부품으로 만든다(<a href="https://coss.com/ui/docs">coss ui 문서</a>).
+</p>
+<h2>무엇인가</h2>
+<ul>
+<li><strong>기반:</strong> 접근성·키보드·포커스 같은 어려운 부분을 처리하는 무(無)스타일 부품 <strong>Base UI</strong> 위에, Tailwind CSS로 바로 쓸 수 있는 디자인을 입혔다. Radix에서 옮긴 게 아니라 처음부터 Base UI로 지었다는 점을 강조한다.</li>
+<li><strong>복사해서 소유:</strong> 패키지를 설치하는 대신 <strong>소스 코드를 받아</strong> 내 프로젝트에서 마음대로 고친다(shadcn/ui 방식). 숨은 추상화가 없다.</li>
+<li>실제 서비스(Cal.com, coss.com)에서 검증한 패턴, 밀도 높은 화면에 맞춘 기본값, shadcn·Radix에서 옮기는 이전 가이드 제공. MIT.</li>
+</ul>
+<h2>3단 구조가 핵심</h2>
+<table>
+<tr><th>층</th><th>무엇</th><th>예</th></tr>
+<tr><td>프리미티브</td><td>접근성 담당 기초 부품(무스타일)</td><td>버튼, 메뉴, 다이얼로그</td></tr>
+<tr><td>파티클</td><td>여러 프리미티브를 조립한 완성 패턴</td><td>로그인 폼, 표, 날짜 선택기</td></tr>
+<tr><td>아톰</td><td><strong>외부 데이터·API까지 연결된</strong> 파티클</td><td>인증 흐름, 일정 예약</td></tr>
+</table>
+<ul>
+<li>보통 디자인 시스템은 ‘모양’까지만 준다. coss ui의 아톰은 <strong>동작과 연동까지</strong> 부품으로 준다는 점이 다르다.</li>
+</ul>
+<h2>실제로 쓰이나</h2>
+<ul>
+<li>Cal.com은 6/15 v6.6에서 대시보드·예약·워크플로·라우팅 등 <strong>앱 거의 전체를 coss ui로 이전</strong>하고 UX도 손봤다(당시 인증 사용자 100만·누적 예약 2천만 건)(<a href="https://cal.com/blog/calcom-v6-6">Cal.com v6.6</a>).</li>
+<li>이번 주 GitHub 주간 트렌드 집계 GitTrend 48주차 목록 1위에 올랐다(<a href="https://gittrend.io/weekly/2026-W48">GitTrend W48</a>). 저장소 설명은 “Cal.com 공식 디자인 시스템(옛 Origin UI)”.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>문서가 직접 “<strong>사람과 AI 모두를 위한</strong> 인프라 — 언어 모델이 이해·추론·수정하기 쉬운 코드”를 목표로 적었다. Meta Astryx·DESIGN.md처럼, 디자인 시스템이 <strong>에이전트가 읽는 교재</strong>가 되는 흐름의 실전판이다.</li>
+<li>바이브 코딩으로 화면을 만들 때 “AI가 만든 티”를 줄이는 가장 쉬운 방법은 좋은 부품 세트를 먼저 정해 주는 것. 실제 서비스 하나를 통째로 옮긴 시스템은 그 후보로 신뢰도가 높다.</li>
+<li>주의: 순위 집계 사이트의 주간 수치는 저장소 이전·이름 변경에 영향을 받을 수 있어, 별 증가량보다 내용 자체를 보는 게 낫다.</li>
+</ul>
+<p>
+출처: <a href="https://coss.com/ui/docs">coss ui 문서</a> · <a href="https://github.com/cosscom/ui">cosscom/ui</a> · <a href="https://cal.com/blog/calcom-v6-6">Cal.com v6.6</a> · <a href="https://gittrend.io/weekly/2026-W48">GitTrend W48</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[11/29] AI 모델: 앤트그룹 ‘LingSante-3.1-flash’ — 하루 2천만 건 건강상담 앱 뒤의 의료 모델을 MIT로 공개. 560B 중 25B만 쓰는 MoE, 100만 토큰 문맥 — AiPaper 뉴스</title>
+  <meta name="description" content="앤트그룹이 건강 앱 Afu(사용자 1억 5천만, 하루 약 2천만 건 상담) 뒤의 의료 모델군 LingSante를 공개했다. 주력 LingSante-3.1-flash는 총 560B·토큰당 약 25B 활성 MoE, 100만 토큰 문맥, MIT 라이선스. 회사 측정 HealthBench Professional 65.72로 GPT-6 Astra(64.18)·Claude Opus 5.5(61.19)보다 높지만, MedQA-USMLE(94.50 vs 97.33)와 일반 코딩·CLI 에이전트는 약하다. 소형 124B-A5.5B 비전 모델도 함께. 같은 날 얀덱스도 80B-A3B 베이스 모델을 Apache 2.0으로 풀었다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 모델 · 2026-11-29 07:10 KST</div>
+    <h1>[11/29] AI 모델: 앤트그룹 ‘LingSante-3.1-flash’ — 하루 2천만 건 건강상담 앱 뒤의 의료 모델을 MIT로 공개. 560B 중 25B만 쓰는 MoE, 100만 토큰 문맥</h1>
+  </header>
+  <article>
+<p><em>앤트그룹이 건강 앱 Afu(사용자 1억 5천만, 하루 약 2천만 건 상담) 뒤의 의료 모델군 LingSante를 공개했다. 주력 LingSante-3.1-flash는 총 560B·토큰당 약 25B 활성 MoE, 100만 토큰 문맥, MIT 라이선스. 회사 측정 HealthBench Professional 65.72로 GPT-6 Astra(64.18)·Claude Opus 5.5(61.19)보다 높지만, MedQA-USMLE(94.50 vs 97.33)와 일반 코딩·CLI 에이전트는 약하다. 소형 124B-A5.5B 비전 모델도 함께. 같은 날 얀덱스도 80B-A3B 베이스 모델을 Apache 2.0으로 풀었다.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+“의료 AI”가 데모가 아니라 <strong>실제 대규모 서비스 엔진째로</strong> 공개됐다. 단, 서버 8대급 GPU가 필요한 무거운 모델이다(<a href="https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/">MarkTechPost, 11/28</a>).
+</p>
+<h2>무엇이 나왔나</h2>
+<table>
+<tr><th>모델</th><th>크기</th><th>문맥</th><th>상태</th></tr>
+<tr><td>LingSante-3.1-flash</td><td>총 560B / 활성 약 25B (MoE)</td><td>100만 토큰</td><td>MIT, 공개</td></tr>
+<tr><td>LingSante-3.1-air-VL</td><td>총 124B / 활성 5.5B, 이미지 입력</td><td>25.6만 토큰</td><td>MIT, 공개</td></tr>
+<tr><td>Pulse(150+ 질환 위험 예측) · MedGuard(안전·윤리 검사) · Live(실시간 영상 상담)</td><td>—</td><td>—</td><td>미공개, Live는 이미 Afu 안에</td></tr>
+</table>
+<ul>
+<li>베이스는 앤트의 범용 Ling-3.1-flash. 선형 어텐션(KDA) 63층 + 게이트 MLA 9층(7:1) 구조라 100만 토큰 문맥이 현실적이 됐다고 팀은 설명한다. 보상 데이터는 의사가 주석을 달았고 일치율 99.62%(<a href="https://www.the-ai.news/en/ant-group-ling-sante-open-weight-moe-model/">the-ai.news</a>).</li>
+<li>돌리려면: 레퍼런스 설정이 <strong>H200 8장 또는 GB300 4장</strong>(SGLang). MXFP4 양자화 버전으로 메모리를 줄일 수 있고, Computrix API로도 쓸 수 있다.</li>
+</ul>
+<h2>성적표 (회사 모델카드 기준)</h2>
+<ul>
+<li><strong>강한 곳:</strong> HealthBench Professional 65.72 — GPT-6 Astra 64.18, Claude Opus 5.5 61.19보다 높다. 새 InclusionMed 종합 지수 45.064로 23개 구성 중 5위, 앞의 4개(Gemini 4 Argon, Claude Opus 5.5, Claude Fable 5.1, GPT-6 Astra)는 모두 비공개 모델 → <strong>공개 모델 중 1위</strong>라는 주장.</li>
+<li><strong>약한 곳:</strong> 의사 시험형 MedQA-USMLE 94.50(Astra·Argon 97.33), 진단 사례형 InclusionMed-DxFiles 56.09(Argon 73.40). 일반 코딩·명령줄 에이전트 작업도 약하다고 스스로 밝혔다.</li>
+</ul>
+<h2>같은 날 — 얀덱스 Alice AI 80B-A3B</h2>
+<ul>
+<li>얀덱스가 <strong>Alice AI Foundation 80B-A3B Base</strong> 가중치를 Apache 2.0으로 공개했다. 80B 중 토큰당 약 3B만 쓰고 문맥 25.6만 토큰. 여러 벤치마크에서 더 큰 DeepSeek V4 Flash·Nemotron 3 Super 베이스 모델을 이겼다는 회사 주장이다. 대화용으로 다듬기 전 <strong>베이스 모델</strong>이라 바로 쓰기보다 미세조정 재료다(<a href="https://huggingnews.com/ai/yandex-open-sources-alice-ai-80b-model-with-3b-active-parameters-per-tok-9ef66670">HuggingNews, 11/27</a>).</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li><strong>특화 모델의 공식:</strong> 범용 베이스 + 전문가 주석 보상 + 실서비스 데이터. 의료처럼 ‘틀리면 안 되는’ 분야에서 공개 모델이 비공개 최상위권과 붙기 시작했다.</li>
+<li><strong>점수의 함정:</strong> 같은 모델이 대화형 평가(HealthBench)에선 1등급, 시험·진단형에선 한참 뒤. “의료 AI 몇 점”이라는 한 줄 헤드라인은 어떤 시험이냐에 따라 뒤집힌다.</li>
+<li>개인이 쓸 모델은 아니다. 하지만 병원·보험사가 <strong>데이터를 밖으로 안 내보내고</strong> 자체 서버에 의료 에이전트를 올릴 선택지가 MIT로 생겼다는 점이 크다. 모든 점수는 회사 자체 측정이다.</li>
+</ul>
+<p>
+출처: <a href="https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/">MarkTechPost</a> · <a href="https://www.the-ai.news/en/ant-group-ling-sante-open-weight-moe-model/">the-ai.news</a> · <a href="https://huggingnews.com/ai/yandex-open-sources-alice-ai-80b-model-with-3b-active-parameters-per-tok-9ef66670">HuggingNews(얀덱스)</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
