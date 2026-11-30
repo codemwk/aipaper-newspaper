@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/1] 세컨드 브레인: IBM이 문서 모델 3종을 한꺼번에 공개 — 쪽 이미지를 한 번에 구조화(Granite Docling V2), 차트·표를 JSON으로(Vision 5.0), OCR 없이 ‘그 쪽’을 찾는 검색(Embedding Vision R2). 전부 Apache 2.0 — AiPaper 뉴스</title>
+  <meta name="description" content="IBM이 11/30 오픈 모델 3종을 공개했다. Granite Docling V2(500M·2B)는 쪽 이미지를 한 번에 제목·문단·표·수식·그림 캡션까지 위치·읽기 순서가 붙은 DocLang으로 바꾸고, 마크다운·HTML·JSON으로 무손실 변환한다. 9개 벤치마크 1.6만여 쪽에서 2B 96.5점(H100 한 장 초당 3.8쪽), 500M 94.9점(초당 6쪽). Granite Vision 5.0 4B는 차트 데이터·복잡한 표·서식 필드를 내가 준 스키마의 JSON으로 뽑는다. Granite Embedding 748M Vision R2는 OCR·청킹 없이 쪽 이미지로 바로 검색, H200 한 장 초당 35.3쪽(100만 쪽 약 8시간)."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 세컨드 브레인 · 2026-12-01 07:45 KST</div>
+    <h1>[12/1] 세컨드 브레인: IBM이 문서 모델 3종을 한꺼번에 공개 — 쪽 이미지를 한 번에 구조화(Granite Docling V2), 차트·표를 JSON으로(Vision 5.0), OCR 없이 ‘그 쪽’을 찾는 검색(Embedding Vision R2). 전부 Apache 2.0</h1>
+  </header>
+  <article>
+<p><em>IBM이 11/30 오픈 모델 3종을 공개했다. Granite Docling V2(500M·2B)는 쪽 이미지를 한 번에 제목·문단·표·수식·그림 캡션까지 위치·읽기 순서가 붙은 DocLang으로 바꾸고, 마크다운·HTML·JSON으로 무손실 변환한다. 9개 벤치마크 1.6만여 쪽에서 2B 96.5점(H100 한 장 초당 3.8쪽), 500M 94.9점(초당 6쪽). Granite Vision 5.0 4B는 차트 데이터·복잡한 표·서식 필드를 내가 준 스키마의 JSON으로 뽑는다. Granite Embedding 748M Vision R2는 OCR·청킹 없이 쪽 이미지로 바로 검색, H200 한 장 초당 35.3쪽(100만 쪽 약 8시간).</em></p>
+<p><strong>분류:</strong> 세컨드 브레인</p>
+<h2>한줄 요약</h2>
+<p>
+어제 본지가 다룬 OCRia-nano가 ‘종이 → 마크다운’의 초소형 입구였다면, IBM은 <strong>변환·추출·검색</strong>을 세 모델로 나눠 한꺼번에 내놨다(<a href="https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work">IBM Research, 11/30</a>).
+</p>
+<h2>세 모델이 각각 하는 일</h2>
+<table>
+<tr><th>모델</th><th>역할</th><th>숫자 (IBM 측정)</th></tr>
+<tr><td><strong>Granite Docling V2</strong> 500M·2B</td><td>쪽 이미지를 한 번에 구조화 문서로</td><td>9개 벤치마크 1.6만여 쪽: 2B 96.5점·H100 초당 3.8쪽 / 500M 94.9점·초당 6쪽. 최대 10배 큰 모델 포함 비교 대상 전부보다 정확</td></tr>
+<tr><td><strong>Granite Vision 5.0</strong> 4B</td><td>차트 뒤 데이터, 복잡한 표 구조, 서식 필드를 <strong>내가 준 스키마의 JSON</strong>으로</td><td>차트·표·키-값 7개 벤치마크 평균 1위 주장. 차트→CSV에선 비교한 프런티어 모델보다 우세</td></tr>
+<tr><td><strong>Granite Embedding 748M Vision R2</strong></td><td>OCR·청킹 없이 <strong>쪽 이미지 자체로</strong> 검색</td><td>시각 문서 검색 8개 벤치 평균 nDCG 0.721, H200 초당 35.3쪽(21개 중 최고속) → 100만 쪽 약 8시간</td></tr>
+</table>
+<h2>핵심 아이디어: 마크다운 대신 DocLang</h2>
+<ul>
+<li>마크다운·HTML로 바꾸면 <strong>레이아웃과 요소 종류가 사라진다.</strong> Docling V2는 모든 요소에 종류·쪽 위 위치·읽기 순서를 붙이는 마크업 <strong>DocLang</strong>으로 쓴다. 표는 셀 구조까지, 수식·코드·그림과 캡션까지.</li>
+<li>태그와 위치가 각각 토큰 1개라 <strong>쪽당 토큰이 적고 빠르다.</strong> 필요하면 마크다운·HTML·JSON으로 손실 없이 바꾸고, “표만”, “수식만” 같은 짧은 지시로 일부만 뽑을 수도 있다. 500M 모델은 빽빽한 쪽에만 연산을 더 쓰는 밀도 라우터를 단다.</li>
+<li>Hugging Face Transformers·vLLM·<strong>mlx-vlm(맥)</strong>·Docling 라이브러리에서 돌아간다. 점수는 누구나 쪽별로 확인 가능한 Docling Benchmark Explorer 기준.</li>
+</ul>
+<h2>볼트에 쓰는 법 (개념만)</h2>
+<ul>
+<li><strong>슬라이드·스캔 계약서·재무제표 PDF → Docling V2로 마크다운 → 볼트 수신함.</strong> 차트가 핵심인 보고서는 Vision 5.0으로 숫자를 표로 따로 뽑아 노트에 붙인다.</li>
+<li>수천 쪽 자료실이라면 Embedding Vision으로 <strong>“그 그래프 있던 슬라이드”를 이미지 그대로 찾는</strong> 검색층을 둘 수 있다. 텍스트 추출이 망가진 스캔에도 강하다.</li>
+<li>선택 기준: 노트북 CPU만이라면 OCRia-nano(어제 기사), 맥 GPU·서버가 있고 표·수식이 많다면 Docling V2 500M부터.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>LLM Wiki·에이전트 메모리의 품질은 <strong>입구(변환)</strong>에서 갈린다. 표가 깨진 채 들어간 노트는 아무리 좋은 모델도 못 살린다.</li>
+<li>세 모델 모두 Apache 2.0이라 개인·상업 모두 자유. 성능은 회사 측정이니, 내 문서 몇 개로 데모부터 돌려 보길 권한다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
