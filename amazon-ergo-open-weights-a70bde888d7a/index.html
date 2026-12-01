@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/2] AI 모델: 아마존 ‘Ergo’ — 전체 1.1조·활성 550억 파라미터 코딩·에이전트 모델을 가중치째 공개. Bedrock에선 입력 100만 토큰당 1달러, 초당 400토큰+ — AiPaper 뉴스</title>
+  <meta name="description" content="아마존 Frontier Model Research가 12/1 Ergo-1.0을 공개했다. 1.1조 파라미터 MoE(토큰당 550억 활성), 100만 토큰 문맥, 최대 출력 12.8만 토큰. 가중치는 Hugging Face에 무료 상업 이용 라이선스(이용 정책 준수 조건)로 풀렸고, Amazon Bedrock에선 입력 1달러·출력 3달러(100만 토큰당), Trainium3에서 초당 400토큰 넘게 나온다. 텍스트 전용이고 항상 추론 모드로 돈다. Claude Code(LiteLLM 프록시 필요)·Codex·Kiro·OpenCode에 붙일 수 있다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 모델 · 2026-12-02 07:10 KST</div>
+    <h1>[12/2] AI 모델: 아마존 ‘Ergo’ — 전체 1.1조·활성 550억 파라미터 코딩·에이전트 모델을 가중치째 공개. Bedrock에선 입력 100만 토큰당 1달러, 초당 400토큰+</h1>
+  </header>
+  <article>
+<p><em>아마존 Frontier Model Research가 12/1 Ergo-1.0을 공개했다. 1.1조 파라미터 MoE(토큰당 550억 활성), 100만 토큰 문맥, 최대 출력 12.8만 토큰. 가중치는 Hugging Face에 무료 상업 이용 라이선스(이용 정책 준수 조건)로 풀렸고, Amazon Bedrock에선 입력 1달러·출력 3달러(100만 토큰당), Trainium3에서 초당 400토큰 넘게 나온다. 텍스트 전용이고 항상 추론 모드로 돈다. Claude Code(LiteLLM 프록시 필요)·Codex·Kiro·OpenCode에 붙일 수 있다.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+그동안 아마존은 ‘남의 모델을 파는 클라우드’였다. Ergo는 <strong>직접 만든 대형 모델을, 그것도 가중치째</strong> 내놓은 첫 큰 수다(<a href="https://www.aboutamazon.com/amazon-ergo">아마존 발표, 12/1</a>, <a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html">Bedrock 모델 카드</a>).
+</p>
+<h2>무엇인가</h2>
+<table>
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td>구조</td><td>MoE 트랜스포머, 층마다 전문가 256개 중 8개 + 공유 1개 사용</td></tr>
+<tr><td>크기</td><td>전체 1.1조, 토큰당 활성 550억</td></tr>
+<tr><td>문맥 / 출력</td><td>100만 토큰 / 최대 12.8만 토큰</td></tr>
+<tr><td>입력</td><td><strong>텍스트만</strong> (이미지·스크린샷 불가)</td></tr>
+<tr><td>추론</td><td>항상 ‘생각’ 모드 — 어려운 일엔 유리, 쉬운 일엔 출력 토큰이 더 든다</td></tr>
+<tr><td>라이선스</td><td>Amazon Ergo Open-Weights License — 무료, 수정·재배포·상업 제품 탑재 가능(이용 정책 준수 조건)</td></tr>
+</table>
+<h2>쓰는 법 두 가지</h2>
+<ul>
+<li><strong>Bedrock:</strong> 입력 1달러·출력 3달러·캐시 읽기 0.03달러(100만 토큰당, 글로벌 기준; 미국 한정 경로는 10% 비쌈). 초당 400토큰+, ‘터보’ 모드는 초당 2,200토큰으로 제한 프리뷰(가격 미정). 프롬프트·출력 미보관, 운영자 접근 차단. <strong>중국에선 제공 안 함</strong>(<a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/">AWS 공지</a>).</li>
+<li><strong>내 하드웨어:</strong> SGLang·vLLM이 첫날부터 지원. 다운로드 크기는 MXFP4 626GB, MXFP8 1.17TB, BF16 2.22TB(<a href="https://huggingface.co/Amazon-FMR/Ergo-mxfp8">Hugging Face</a>) — 개인 PC가 아니라 서버급 이야기다.</li>
+<li>회사 발표 코딩 점수는 DeepSWE 74.2%, Terminal-Bench 4.0 46.2% 등.</li>
+</ul>
+<h2>같은 날 대비: StepFun Step 5</h2>
+<p>
+중국 StepFun도 12/1 Step 5를 정식 출시했지만 <strong>API 전용</strong>(입력 1달러·출력 2.7달러, 100만 토큰 문맥)이고 가중치는 “곧”이라고만 했다(<a href="https://ai-oriens.com/en/news/stepfun-step-5-official/">ORIENS</a>). ‘공개 가중치’를 먼저 약속하고 나중에 푸는 관행과 달리, 아마존은 <strong>첫날 바로 풀었다.</strong>
+</p>
+<h2>왜 중요한가</h2>
+<ul>
+<li>코딩 에이전트를 돌리는 입장에선 <strong>출력 3달러대 + 빠른 속도 + 자가 호스팅 선택지</strong>가 한 번에 생겼다. 단가가 비싼 모델로 매일 반복 작업(리팩터링·테스트 수정)을 돌린다면 Bedrock에서 같은 작업을 비교해 볼 만하다.</li>
+<li>주의: 지식 기준일이 Bedrock 문서는 2026년 5월, Hugging Face 카드는 6월로 서로 다르게 적혀 있다. 이미지 입력이 안 되니 화면 캡처를 보고 고치는 디자인·UI 작업엔 맞지 않는다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

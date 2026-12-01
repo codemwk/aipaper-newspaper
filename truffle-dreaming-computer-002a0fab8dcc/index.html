@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/2] 세컨드 브레인: 매일 밤 ‘내 하루로 스스로 학습하는’ 컴퓨터 Truffle¹ — 화면 없는 1,999달러 상자, 1,800억 파라미터 모델을 집에서 돌리고 밤마다 LoRA를 새로 굽는다 — AiPaper 뉴스</title>
+  <meta name="description" content="LA의 Deepshard가 11/30 화면 없는 상시 구동 AI 컴퓨터 Truffle¹ 주문을 받기 시작했다(1,999달러 또는 12개월 월 180.43달러, 1차 물량 2027년 1월 31일 출하). 쓰는 앱에 연결해 내 일을 한곳에 지도로 정리하고, 매일 밤 ‘꿈꾸기(dreaming)’로 하루 활동을 합성 훈련 데이터로 바꿔 작은 추가 가중치(LoRA)를 기기 안에서 학습한다. 기본 모델은 고정, 학습 전 데이터를 사용자가 검토할 수 있다. AI 가속기 2개(320 INT8 TOPS), 메모리 128GB, 최대 1,800억 파라미터 모델 구동, 평균 60W. 속도 수치는 아직 비공개."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 세컨드 브레인 · 2026-12-02 07:45 KST</div>
+    <h1>[12/2] 세컨드 브레인: 매일 밤 ‘내 하루로 스스로 학습하는’ 컴퓨터 Truffle¹ — 화면 없는 1,999달러 상자, 1,800억 파라미터 모델을 집에서 돌리고 밤마다 LoRA를 새로 굽는다</h1>
+  </header>
+  <article>
+<p><em>LA의 Deepshard가 11/30 화면 없는 상시 구동 AI 컴퓨터 Truffle¹ 주문을 받기 시작했다(1,999달러 또는 12개월 월 180.43달러, 1차 물량 2027년 1월 31일 출하). 쓰는 앱에 연결해 내 일을 한곳에 지도로 정리하고, 매일 밤 ‘꿈꾸기(dreaming)’로 하루 활동을 합성 훈련 데이터로 바꿔 작은 추가 가중치(LoRA)를 기기 안에서 학습한다. 기본 모델은 고정, 학습 전 데이터를 사용자가 검토할 수 있다. AI 가속기 2개(320 INT8 TOPS), 메모리 128GB, 최대 1,800억 파라미터 모델 구동, 평균 60W. 속도 수치는 아직 비공개.</em></p>
+<p><strong>분류:</strong> 세컨드 브레인</p>
+<h2>한줄 요약</h2>
+<p>
+지금까지 ‘AI 세컨드 브레인’은 노트를 <strong>검색해서 문맥에 넣어 주는</strong> 방식(RAG·위키)이었다. Truffle은 반대로 <strong>새 기억을 모델 가중치 자체에 밤마다 구워 넣겠다</strong>는 실험이다(<a href="https://truffle.net/">truffle.net</a>, <a href="https://www.cloudmagazin.com/en/2026/12/01/truffle-this-mini-pc-trains-its-own-ai-overnight/">cloudmagazin, 12/1</a>).
+</p>
+<h2>어떻게 동작하나</h2>
+<ul>
+<li><strong>Home:</strong> 내 우선순위 주변으로 살아 있는 대화형 창을 만들고, 먼저 말을 건다(상시 켜짐).</li>
+<li><strong>Map:</strong> 연결한 앱 전체의 정보를 한곳에 정리.</li>
+<li><strong>Dream:</strong> 매일 밤 하루 활동 → <strong>합성 훈련 데이터</strong> 생성 → (원하면 학습 전 검토 = ‘pre-dreaming’) → 기기 안에서 <strong>LoRA 학습</strong>. 기본 모델은 고정이라 망가져도 어댑터만 버리면 된다.</li>
+<li>회사 설명: 상시 구동 에이전트는 문맥이 쌓일수록 흐려지는 <strong>‘context rot’</strong>을 겪는다 → 새 문맥을 <strong>가중치로 옮기는 것</strong>이 해법.</li>
+</ul>
+<h2>하드웨어</h2>
+<table>
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td>AI 연산</td><td>T1 가속기 2개(텐서 병렬), 320 INT8 TOPS</td></tr>
+<tr><td>메모리</td><td>총 128GB (가속기 전용 LPDDR5 96GB + 시스템 32GB), SSD 512GB</td></tr>
+<tr><td>모델</td><td>최대 1,800억 파라미터 기기 내 구동, 현재 Qwen 계열 180B 모델</td></tr>
+<tr><td>전력</td><td>평균 60W, USB-C 100W</td></tr>
+<tr><td>조작</td><td>화면 없음 — 데스크톱·iOS 앱으로, 외출 중 원격 접속 가능</td></tr>
+<tr><td>가격·출하</td><td>1,999달러(또는 월 180.43달러×12), 1차 1/31·2차 2월 말·3차 3/31</td></tr>
+</table>
+<h2>왜 중요한가</h2>
+<ul>
+<li>지난번 저장하신 <strong>Cobrain vs AI Twin(공유 AI 기억) 소식과 이어지는</strong> 질문이다: 기억을 <strong>노트로 둘 것인가, 가중치로 둘 것인가.</strong> Truffle은 후자에 1,999달러를 건 첫 소비자 제품이다.</li>
+<li>장점: 데이터가 집 밖으로 안 나가게 <strong>완전 오프라인(에어갭) 운용</strong>이 가능하다고 회사가 밝혔다.</li>
+<li>빈칸: 생성·학습 속도 수치가 없다(회사는 ‘토큰/초’ 대신 자체 지표를 내겠다고). 개인정보 정책상 연결 앱의 토큰·브라우저 세션을 기기에 저장하고, 앱 권한을 끊어도 <strong>이미 가져간 정보는 지워지지 않는다</strong>(cloudmagazin). 가중치에 들어간 기억은 노트처럼 ‘이 줄만 삭제’가 어렵다는 점도 따져 볼 것.</li>
+<li>Obsidian·LLM Wiki처럼 <strong>읽고 고칠 수 있는 원본 노트</strong>를 유지하면서, 이런 ‘가중치 기억’은 보조로 두는 쪽이 아직은 안전하다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
