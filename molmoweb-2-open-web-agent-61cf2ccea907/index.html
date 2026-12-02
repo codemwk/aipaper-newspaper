@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/3] AI 모델: Ai2 MolmoWeb 2 — 사람처럼 화면을 보고 클릭하는 ‘웹 에이전트’를 가중치·학습 데이터·학습 코드까지 전부 공개. 27B가 복잡한 탐색 과제 46.0% 완수, 해로운 요청 95.5% 거절 — AiPaper 뉴스</title>
+  <meta name="description" content="Ai2(앨런AI연구소)가 12/2 시각 웹 에이전트 MolmoWeb 2를 4B~27B 세 가지 크기로 공개했다. 화면을 보고 클릭·입력·스크롤로 긴 웹 작업을 처리하며, 강화학습과 더 어려운 학습 예제·안전 학습으로 성능을 끌어올렸다. 27B는 복잡한 브라우징 과제 벤치마크 Odysseys에서 46.0%를 완벽 수행(Claude Opus 4.6 보고치 44.5%)했고, 해로운 요청은 95.5% 거절했다. 가중치·학습 데이터·기술 보고서에 데이터 생성 파이프라인·학습 코드·평가 도구까지 공개해 내 컴퓨터에서 돌리고 고쳐 쓸 수 있다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 모델 · 2026-12-03 07:15 KST</div>
+    <h1>[12/3] AI 모델: Ai2 MolmoWeb 2 — 사람처럼 화면을 보고 클릭하는 ‘웹 에이전트’를 가중치·학습 데이터·학습 코드까지 전부 공개. 27B가 복잡한 탐색 과제 46.0% 완수, 해로운 요청 95.5% 거절</h1>
+  </header>
+  <article>
+<p><em>Ai2(앨런AI연구소)가 12/2 시각 웹 에이전트 MolmoWeb 2를 4B~27B 세 가지 크기로 공개했다. 화면을 보고 클릭·입력·스크롤로 긴 웹 작업을 처리하며, 강화학습과 더 어려운 학습 예제·안전 학습으로 성능을 끌어올렸다. 27B는 복잡한 브라우징 과제 벤치마크 Odysseys에서 46.0%를 완벽 수행(Claude Opus 4.6 보고치 44.5%)했고, 해로운 요청은 95.5% 거절했다. 가중치·학습 데이터·기술 보고서에 데이터 생성 파이프라인·학습 코드·평가 도구까지 공개해 내 컴퓨터에서 돌리고 고쳐 쓸 수 있다.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+“Resy에서 토요일 7시 4인 테이블 되는 식당 두 곳 찾아 비교해 줘” 같은 일을 하는 웹 에이전트는 대부분 <strong>비공개</strong>였다. Ai2가 <strong>레시피 전체를 공개한</strong> 웹 에이전트를 냈다(<a href="https://allenai.org/blog/molmoweb2">Ai2 블로그, 12/2</a>).
+</p>
+<h2>무엇이 새롭나</h2>
+<ul>
+<li><strong>사람과 같은 화면을 쓴다:</strong> API가 아니라 웹페이지를 보고 클릭·입력·스크롤한다.</li>
+<li><strong>스스로 경험하며 개선:</strong> 1세대가 ‘사람 시연을 보고 배우기’였다면, 2세대는 <strong>강화학습(RL)</strong>으로 직접 시도하며 나아지는 레시피를 공개했다. 더 어려운 학습 예제와 <strong>안전 학습</strong>을 함께 넣었다.</li>
+<li><strong>‘하지 말아야 할 때’를 안다:</strong> 낯선 사이트 탐색뿐 아니라 사기·허위정보 같은 요청을 거절하는 능력도 평가했다.</li>
+</ul>
+<h2>숫자</h2>
+<table>
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td>크기</td><td>4B(소형) ~ 27B(최상위), 총 3종</td></tr>
+<tr><td>Odysseys(복잡한 브라우징 완벽 수행)</td><td>27B <strong>46.0%</strong> (Claude Opus 4.6 보고치 44.5%)</td></tr>
+<tr><td>WebTailBench-Refusals(해로운 요청 거절)</td><td>27B <strong>95.5%</strong></td></tr>
+<tr><td>공개 범위</td><td>가중치, 학습 데이터, 기술 보고서, 데이터 생성 파이프라인, 학습 코드, 평가 도구</td></tr>
+</table>
+<ul>
+<li>회사 설명: 공개 학습 레시피를 가진 기존 웹 에이전트를 앞서고, 일부 벤치마크에선 비공개 모델보다 높다. 모든 지표에서 앞선다는 뜻은 아니다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>어제 본지 AI 비즈니스(KERNEL)가 보여 줬듯 <strong>‘에이전트가 웹에서 일하는 시간’</strong>이 돈이 되는 시장이 커지고 있다. MolmoWeb 2는 그 두뇌를 <strong>내 서버에서, 내 사이트에 맞게</strong> 다시 학습시킬 수 있는 출발점이다.</li>
+<li>같은 Ai2가 이번 주 공개한 연구 에이전트 DR Tulu 2(12/2 본지)와 함께 보면, Ai2는 ‘작은 공개 에이전트’를 연달아 내며 <strong>에이전트 학습법 자체를 공공재로</strong> 만드는 전략을 쓰고 있다.</li>
+<li>주의: 웹 에이전트는 로그인·결제 같은 민감 작업과 맞닿는다. 46%라는 수치는 <strong>절반 이상은 아직 완벽히 못 한다</strong>는 뜻이기도 하다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
