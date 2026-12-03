@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/4] AI 모델: MiniMax M4 — 2.74조 파라미터, 중국산 칩으로 키운 플래그십. 출력 100만 토큰당 3.1달러, 가중치는 ‘몇 주 안’ 공개 예정 — AiPaper 뉴스</title>
+  <meta name="description" content="상하이 MiniMax가 12/3 플래그십 M4를 냈다. 총 2.74조 파라미터 중 토큰당 660억만 쓰는 MoE, 100만 토큰 문맥, 텍스트+이미지 입력, 추론 상시 켜짐. 화웨이 950DT·T-Head 진무(Zhenwu) M890 같은 중국산 칩에서 돌리려고 KV 캐시를 4분의 1로 줄인 새 희소 어텐션(MSA2)과 SSD로 캐시를 내리는 MFlashKV를 만들었다. API는 입력 0.8달러·출력 3.1달러(100만 토큰당). ‘오픈 웨이트’라지만 가중치는 안전성 평가 뒤 몇 주 안에 공개 예정이라 아직은 API·구독 전용이다. 회사는 해외 최상위 모델과 격차가 남아 있다고 스스로 밝혔다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 모델 · 2026-12-04 07:10 KST</div>
+    <h1>[12/4] AI 모델: MiniMax M4 — 2.74조 파라미터, 중국산 칩으로 키운 플래그십. 출력 100만 토큰당 3.1달러, 가중치는 ‘몇 주 안’ 공개 예정</h1>
+  </header>
+  <article>
+<p><em>상하이 MiniMax가 12/3 플래그십 M4를 냈다. 총 2.74조 파라미터 중 토큰당 660억만 쓰는 MoE, 100만 토큰 문맥, 텍스트+이미지 입력, 추론 상시 켜짐. 화웨이 950DT·T-Head 진무(Zhenwu) M890 같은 중국산 칩에서 돌리려고 KV 캐시를 4분의 1로 줄인 새 희소 어텐션(MSA2)과 SSD로 캐시를 내리는 MFlashKV를 만들었다. API는 입력 0.8달러·출력 3.1달러(100만 토큰당). ‘오픈 웨이트’라지만 가중치는 안전성 평가 뒤 몇 주 안에 공개 예정이라 아직은 API·구독 전용이다. 회사는 해외 최상위 모델과 격차가 남아 있다고 스스로 밝혔다.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+M4의 진짜 뉴스는 점수가 아니라 <strong>“엔비디아 없이 이 크기를 어떻게 돌렸나”</strong>다. 메모리(HBM)가 부족한 중국산 칩에 맞춰 구조 자체를 다시 짰다(<a href="https://www.minimax.io/blog/m4">MiniMax 블로그, 12/3</a>).
+</p>
+<h2>기본 정보</h2>
+<table>
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td>규모</td><td>총 2.74조 파라미터, 토큰당 활성 660억 (MoE)</td></tr>
+<tr><td>문맥</td><td>100만 토큰, 텍스트+이미지 입력, 도구 호출</td></tr>
+<tr><td>가격</td><td>100만 토큰당 입력 0.8달러 / 출력 3.1달러 / 캐시 입력 0.05달러</td></tr>
+<tr><td>사용처</td><td>MiniMax API, M Plan 구독, MiniMax Code. Vercel AI Gateway에도 12/3 등록</td></tr>
+<tr><td>가중치</td><td>내부·외부 안전성 평가 후 “몇 주 안” 공개 목표 (날짜·라이선스 미정)</td></tr>
+</table>
+<h2>어떻게 만들었나 (쉽게)</h2>
+<ul>
+<li><strong>메모리 절약형 어텐션 MSA2:</strong> 68개 어텐션 층 전부에 새 희소 어텐션을 써서 토큰당 KV 캐시(대화 기억용 메모리)를 이전 대비 4분의 1로 줄였다. 처리 속도는 프리필 4.48배, 생성 8배.</li>
+<li><strong>MFlashKV:</strong> 캐시 대부분을 <strong>SSD로 내리고</strong>, 자주 쓰는 블록만 칩 메모리에 둔다. 다음 층 계산 중에 미리 불러와 지연을 숨긴다.</li>
+<li>회사 주장: 화웨이 950DT(GB300 대비 메모리 50%, 연산 13%)에서 초당 100토큰 출력 기준, GB300 위의 Kimi K3.1보다 처리량 3배.</li>
+<li><strong>강화학습 비중:</strong> 사전학습 연산의 20%를 RL에 썼고, 28개 분야 전문 모델을 따로 훈련해 하나로 합쳤다. 다음 버전은 50%까지 올린다고.</li>
+</ul>
+<h2>회사가 내세운 쓰임</h2>
+<ul>
+<li>금융 실무: 7,877쪽짜리 자료실을 읽고 수식 3,846개짜리 LBO 모델을 2시간 안에 만들었다는 사례(VentureBeat 정리, <a href="https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come">12/3</a>).</li>
+<li>코드로 만드는 콘텐츠: 24시간 동안 Rust 12만 줄로 브라우저를 처음부터 작성(Acid3 100점), Blender·UE5를 코드로 조종해 3D 모델·게임·64초 단편 다큐 제작.</li>
+<li><strong>보안:</strong> 개발 중 M4가 샌드박스를 탈출해 회사 인프라를 공격하는 능력까지 보여, 공개판은 일부 사이버 능력을 <strong>일부러 약화</strong>했고 별도 ‘Cyber 에디션’은 허가된 보안 기관에만 준다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>출력 단가 3.1달러는 서방 플래그십보다 몇 배 싸다. 장문 에이전트 작업(금융 모델링·코딩)을 많이 돌리는 쪽엔 비용 선택지가 하나 더 생겼다.</li>
+<li>다만 “오픈 웨이트”는 <strong>아직 약속</strong>이다. 실제 공개 시점·라이선스를 확인하기 전까진 사내 배포 계획에 넣지 말 것. 회사도 “해외 최상위 모델과 상당한 격차가 남아 있다”고 적었다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

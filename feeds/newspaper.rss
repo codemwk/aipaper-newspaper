@@ -7,13 +7,517 @@
 <language>ko</language>
 <atom:link href="https://codemwk.github.io/aipaper-newspaper/feeds/newspaper.rss" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-<lastBuildDate>Wed, 02 Dec 2026 22:13:23 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 22:16:31 +0000</lastBuildDate>
 <managingEditor>AiPaper 뉴스</managingEditor>
+<item>
+<title>[12/4] 새로운 각도: AI는 ‘사람이 변했다’는 걸 잘 못 본다 — KAIST가 찾은 ‘임베딩 관성’, 오판의 76%가 옛 상태로 회귀. 보정 모듈 CHASE로 변화 탐지 최대 202.5%↑</title>
+<link>https://codemwk.github.io/aipaper-newspaper/kaist-chase-embedding-inertia-b35ec7d8cf98/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/kaist-chase-embedding-inertia-b35ec7d8cf98</guid>
+<pubDate>Thu, 03 Dec 2026 22:16:31 +0000</pubDate>
+<category>새로운 각도</category>
+<description>KAIST 박찬영 교수팀이 계정·사용자·기업의 관계망을 보는 AI 7종을 시험해 보니, 상태가 바뀐 대상(성실하던 계정이 사기에 탈취됨, 건실하던 기업이 부실화)을 모두 더 못 맞혔다. 격차는 최대 55.1%p, 오답의 최대 76%가 ‘예전 상태’를 가리켰다. 주변 관계가 옛 모습 그대로라 AI의 숫자 표현(임베딩)이 과거에 묶이는 ‘임베딩 관성’ 때문이다. 팀이 만든 CHASE는 기존 시스템 마지막 분류 단계에 붙이는 모듈로, 변화 대상 탐지를 최대 202.5% 끌어올리고 격차를 최대 73% 줄였다. 12월 NeurIPS 2026 발표 예정, 금융 사기 데이터 검증은 아직이다.</description>
+<content:encoded><![CDATA[<p><em>KAIST 박찬영 교수팀이 계정·사용자·기업의 관계망을 보는 AI 7종을 시험해 보니, 상태가 바뀐 대상(성실하던 계정이 사기에 탈취됨, 건실하던 기업이 부실화)을 모두 더 못 맞혔다. 격차는 최대 55.1%p, 오답의 최대 76%가 ‘예전 상태’를 가리켰다. 주변 관계가 옛 모습 그대로라 AI의 숫자 표현(임베딩)이 과거에 묶이는 ‘임베딩 관성’ 때문이다. 팀이 만든 CHASE는 기존 시스템 마지막 분류 단계에 붙이는 모듈로, 변화 대상 탐지를 최대 202.5% 끌어올리고 격차를 최대 73% 줄였다. 12월 NeurIPS 2026 발표 예정, 금융 사기 데이터 검증은 아직이다.</em></p>
+<p><strong>분류:</strong> 새로운 각도</p>
+<h2>한줄 요약</h2>
+<p>
+이직한 사람을 두고 “주변에 옛 회사 동료가 많으니 아직 거기 다니겠지”라고 판단하는 것. KAIST가 찾아낸 AI의 맹점이 딱 이 모양이다(<a href="https://www.ajupress.com/view/20261203100403711">아주경제 영문판, 12/3</a>).
+</p>
+<h2>무엇을 발견했나</h2>
+<ul>
+<li><strong>대상:</strong> 누가 누구와 거래·소통하는지 <strong>관계망(그래프)</strong>으로 보고 계정·기업이 정상인지 위험한지 판정하는 AI. 금융 이상거래·부도 탐지의 기본 구조다.</li>
+<li><strong>실험:</strong> 대표 모델 7종 모두, 상태가 바뀐 대상(연구팀 용어 ‘시프터’)에서 성적이 떨어졌다.</li>
+</ul>
+<table>
+<tr><th>항목</th><th>수치</th></tr>
+<tr><td>바뀐 대상 vs 그대로인 대상 성능 격차</td><td>최대 55.1%p</td></tr>
+<tr><td>오답 중 ‘옛 상태’를 가리킨 비율</td><td>최대 76%</td></tr>
+</table>
+<ul>
+<li><strong>원인 ‘임베딩 관성’:</strong> AI는 각 계정을 활동·관계로 만든 숫자 묶음(임베딩)으로 기억한다. 계정이 탈취돼도 <strong>주변 관계는 예전 그대로</strong>라, 숫자가 과거에 닻을 내린 채 옛 판정을 반복한다.</li>
+</ul>
+<h2>CHASE는 어떻게 고치나</h2>
+<ul>
+<li>대상이 <strong>얼마나 변했는지</strong> 재서 상태 변화 확률을 추정하고, 그 신호를 최종 판정에 넣어 옛 판정을 뒤집을 수 있게 한다.</li>
+<li>학습 땐 변한 대상의 표현을 옛 상태에서 <strong>떼어 놓는다</strong>. 이웃이 옛 상태와 닮았을수록 더 세게.</li>
+<li>기존 시스템 구조를 바꾸지 않고 <strong>마지막 분류 단계에 덧붙이는</strong> 방식. 학습 라운드당 추가 시간 0.14~0.5초(100만 대상 합성 데이터에선 약 15.2초), 실제 탐지 시점엔 부담 없음.</li>
+</ul>
+<table>
+<tr><th>결과</th><th>수치</th></tr>
+<tr><td>변한 대상 탐지</td><td>최대 202.5% 향상</td></tr>
+<tr><td>변한/안 변한 대상 격차</td><td>최대 73% 축소</td></tr>
+<tr><td>안 변한 대상 성능</td><td>유지 또는 개선</td></tr>
+</table>
+<h2>한계</h2>
+<ul>
+<li>기존 데이터셋엔 의미 있는 상태 변화가 없어, 학술 협업·가짜뉴스 소비·음악 감상 실제 행동으로 데이터 3종을 새로 만들었다. <strong>금융 사기 데이터로는 아직 검증 전.</strong></li>
+<li>변화를 ‘예/아니오’로 정해진 시점에만 본다. 다음 목표는 변화 강도 측정, 변화 예측, 실시간 추적.</li>
+<li>논문: “Chasing Label Shifters” (NeurIPS 2026, arXiv 2610.17582). 금융기관과의 부도 탐지 프로젝트에서 “부도 → 회복 → 재부도” 기업을 본 것이 출발점.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>트레이딩·리스크 쪽에서 쓰는 AI도 <strong>“과거에 괜찮았던 것은 계속 괜찮다”</strong>는 편향을 품을 수 있다는 경고다. 거래 상대·종목 평판을 관계망으로 판단하는 시스템이라면, 바뀐 상태를 따로 감시하는 장치가 필요하다.</li>
+<li>개인 지식 관리에도 같은 교훈이 있다. 오래 쌓인 링크가 많은 노트일수록 <strong>내용이 바뀌어도 옛 맥락으로 읽힌다</strong>. AI 메모리에 ‘최근 변경’ 신호를 따로 주는 이유다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/4] GitHub 트렌드: cursor/plugins 일간 +287 — 코딩 에이전트용 ‘앱스토어’에 회계(BILL·Xero)·소셜 예약(Publer)·Reddit까지. 서드파티 148개</title>
+<link>https://codemwk.github.io/aipaper-newspaper/github-cursor-plugins-saas-d678ad0f7612/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/github-cursor-plugins-saas-d678ad0f7612</guid>
+<pubDate>Thu, 03 Dec 2026 22:16:31 +0000</pubDate>
+<category>GitHub 트렌드</category>
+<description>Cursor의 공식 플러그인 저장소 cursor/plugins가 12/4 GitHub 일간 트렌딩에 +287로 올랐다(약 2.1만 스타). 이번 주에만 BILL(매입·매출·지급), Xero(송장·은행 거래·재무 보고서), Publer(소셜 게시물 예약·분석), lemlist(아웃리치), Reddit(검색·읽기), Apero(퀘벡 식당 예약) 플러그인이 추가됐고, third_party 폴더는 148개가 됐다. 대부분 각 회사의 원격 MCP 서버에 OAuth로 붙는다. 코딩 도구가 회계·마케팅 같은 업무 앱의 실행 창구로 넓어지는 흐름이다. BILL 플러그인은 ‘실제 돈이 움직이니 지급 승인 전 반드시 검토’라고 적었다.</description>
+<content:encoded><![CDATA[<p><em>Cursor의 공식 플러그인 저장소 cursor/plugins가 12/4 GitHub 일간 트렌딩에 +287로 올랐다(약 2.1만 스타). 이번 주에만 BILL(매입·매출·지급), Xero(송장·은행 거래·재무 보고서), Publer(소셜 게시물 예약·분석), lemlist(아웃리치), Reddit(검색·읽기), Apero(퀘벡 식당 예약) 플러그인이 추가됐고, third_party 폴더는 148개가 됐다. 대부분 각 회사의 원격 MCP 서버에 OAuth로 붙는다. 코딩 도구가 회계·마케팅 같은 업무 앱의 실행 창구로 넓어지는 흐름이다. BILL 플러그인은 ‘실제 돈이 움직이니 지급 승인 전 반드시 검토’라고 적었다.</em></p>
+<p><strong>분류:</strong> GitHub 트렌드</p>
+<h2>한줄 요약</h2>
+<p>
+“코딩 에이전트”라는 이름이 점점 안 맞는다. Cursor 플러그인 목록에 <strong>회계·결제·소셜 마케팅</strong> 앱이 줄줄이 들어오고 있다(<a href="https://github.com/cursor/plugins">cursor/plugins</a>).
+</p>
+<h2>평이하게 풀면</h2>
+<ul>
+<li><strong>무엇:</strong> Cursor 에이전트에 설치하는 플러그인 묶음과 그 규격. 플러그인 하나 = 해당 서비스의 <strong>MCP 서버 연결 + 사용법(스킬)</strong>. 설정 화면에서 검색 후 설치하거나 채팅에 <code>/add-plugin 이름</code>.</li>
+<li><strong>Cursor가 만든 것:</strong> PR을 중요도별 ‘리뷰 캔버스’로 보여주기, 큰 작업을 병렬 클라우드 에이전트로 나누기(Orchestrate), 막힐 때 더 강한 모델에 묻기(Advisor) 등.</li>
+<li><strong>서드파티:</strong> Gmail·구글 드라이브·HubSpot·Salesforce·Zoom·Docusign 등 148개.</li>
+</ul>
+<h2>이번 주 새로 들어온 것</h2>
+<table>
+<tr><th>플러그인</th><th>할 수 있는 일</th></tr>
+<tr><td>BILL</td><td>청구서·거래처·송장·고객·지급 관리 (OAuth, API 키 불필요)</td></tr>
+<tr><td>Xero</td><td>송장·연락처·지급·은행 거래·재무 보고서 읽기</td></tr>
+<tr><td>Publer</td><td>소셜 게시물 작성·예약·발행, 초안·미디어 관리, 성과·경쟁사 분석</td></tr>
+<tr><td>lemlist</td><td>멀티채널 아웃리치 캠페인·시퀀스, 리드 보강, 발송 도메인 점검</td></tr>
+<tr><td>Reddit</td><td>게시물·댓글·커뮤니티·프로필 검색·읽기</td></tr>
+<tr><td>Apero</td><td>퀘벡 식당 예약 플랫폼 공식 MCP</td></tr>
+</table>
+<h2>함께 볼 숫자</h2>
+<table>
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td>스타</td><td>약 2.14만, 일간 +287 (12/4 확인)</td></tr>
+<tr><td>생성</td><td>2026년 1월</td></tr>
+<tr><td>서드파티</td><td>148개 (12/4 기준)</td></tr>
+</table>
+<h2>왜 중요한가</h2>
+<ul>
+<li>에이전트가 <strong>돈을 움직이는 앱</strong>(BILL·Xero)까지 닿기 시작했다. BILL 플러그인 문서는 “BILL은 실제 돈을 옮긴다. 청구서 생성·승인·지급 호출은 승인 전에 검토하라”고 적었다. 참고로 현재 저장소의 BILL 연결 주소는 <code>preprod</code>(사전 운영) 게이트웨이로 표기돼 있다.</li>
+<li>콘텐츠 운영자 입장에선 Publer·Reddit 조합이 흥미롭다. <strong>반응 조사 → 게시물 초안 → 예약</strong>까지 한 대화에서 처리하는 그림이 가능해졌다. 단, 예약 발행은 되돌리기 어려우니 ‘초안까지만’ 맡기는 습관을 권한다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/4] 세컨드 브레인: Logseq 2.0.3 베타 — 마크다운 폴더를 DB 그래프로 옮기기 전 ‘미리보기’, 그래프별 REST API 토큰(암호화 그래프 포함), 200MiB 첨부 동기화</title>
+<link>https://codemwk.github.io/aipaper-newspaper/logseq-2-0-3-db-beta-062baf177966/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/logseq-2-0-3-db-beta-062baf177966</guid>
+<pubDate>Thu, 03 Dec 2026 22:16:31 +0000</pubDate>
+<category>세컨드 브레인</category>
+<description>오픈소스 PKM 앱 Logseq가 12/3 DB 버전 베타 2.0.3을 냈다(2.0.2 이후 약 두 달 만). 기존 Logseq 파일 그래프나 일반 마크다운 폴더를 가져올 때 페이지·저널·블록 수를 먼저 보여주고, 건너뛴 항목 보고서를 내려받게 했다. 설정에서 Logseq REST API용 ‘그래프 단위’ 개인 액세스 토큰을 만들 수 있고 종단간 암호화 그래프도 지원한다. DB 그래프 동기화 첨부 한도는 200MiB로 커졌다. 반복 할 일 규칙 유지, 블록 순서 보존, 셀프호스팅 서버 스냅샷 다운로드 등 데이터 안전 수정도 많다.</description>
+<content:encoded><![CDATA[<p><em>오픈소스 PKM 앱 Logseq가 12/3 DB 버전 베타 2.0.3을 냈다(2.0.2 이후 약 두 달 만). 기존 Logseq 파일 그래프나 일반 마크다운 폴더를 가져올 때 페이지·저널·블록 수를 먼저 보여주고, 건너뛴 항목 보고서를 내려받게 했다. 설정에서 Logseq REST API용 ‘그래프 단위’ 개인 액세스 토큰을 만들 수 있고 종단간 암호화 그래프도 지원한다. DB 그래프 동기화 첨부 한도는 200MiB로 커졌다. 반복 할 일 규칙 유지, 블록 순서 보존, 셀프호스팅 서버 스냅샷 다운로드 등 데이터 안전 수정도 많다.</em></p>
+<p><strong>분류:</strong> 세컨드 브레인</p>
+<h2>한줄 요약</h2>
+<p>
+세컨드 브레인을 옮길 때 가장 무서운 건 <strong>“뭐가 빠졌는지 모르는 것”</strong>이다. Logseq 2.0.3은 가져오기 전에 숫자로 확인시켜 주고, 에이전트가 붙을 API 문은 <strong>그래프 단위로</strong> 좁혔다(<a href="https://github.com/logseq/logseq/releases">Logseq 2.0.3 릴리스, 12/3</a>).
+</p>
+<h2>새 기능</h2>
+<table>
+<tr><th>기능</th><th>내용</th><th>의미</th></tr>
+<tr><td>가져오기 미리보기</td><td>Logseq 파일 그래프·일반 마크다운 폴더를 DB 그래프로 가져오기 전 예상 페이지·저널·블록 수 확인, 건너뛴 항목 보고서 다운로드</td><td>Obsidian 볼트 같은 마크다운 폴더도 손실 여부를 보고 옮길 수 있음</td></tr>
+<tr><td>그래프별 개인 액세스 토큰</td><td>설정에서 REST API 토큰 관리, 종단간 암호화 그래프도 지원</td><td>AI 도구에 <strong>전체 대신 특정 그래프만</strong> 열어줄 수 있음</td></tr>
+<tr><td>큰 첨부 동기화</td><td>DB 그래프 동기화 자산 최대 200MiB</td><td>PDF·녹음 파일 보관이 수월</td></tr>
+</table>
+<h2>눈여겨볼 개선·수정</h2>
+<ul>
+<li>검색이 페이지 제목 <strong>앞부분 일치</strong>를 더 잘 올려주고, 슬래시 명령은 그룹 이름으로도 찾고 Tab으로 완성.</li>
+<li>데스크톱 <strong>마크다운 미러</strong>(DB 내용을 마크다운 파일로도 저장)는 블록 하나 고치면 그 부분만 다시 씀.</li>
+<li>반복 할 일의 날짜를 지워도 <strong>반복 규칙 유지</strong>, 사용자 지정 저널 날짜 형식에서도 저널 정체성 유지.</li>
+<li>선택 블록 순서가 EDN 내보내기·가져오기에서 유지, 페이지를 블록으로 바꿔도 하위 블록이 안 떨어짐.</li>
+<li>셀프호스팅 동기화 서버에서 스냅샷 다운로드, 공개 페이지 LaTeX 렌더, ‘모두 공개’ 내보내기에서 비공개 블록 제외.</li>
+<li>참고: 2.0.x는 DB 그래프 베타 라인이다. 운영 중인 그래프는 복사본으로 먼저 시험할 것.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>LLM Wiki·Obsidian 에이전트 흐름을 쓰는 사람에게 Logseq DB는 <strong>‘블록 단위 데이터베이스 + 마크다운 미러’</strong>라는 다른 선택지다. 이번 미리보기 덕에 “일단 복사해서 비교해 보기”가 훨씬 안전해졌다.</li>
+<li>토큰을 그래프 단위로 쪼갠 건, 업무 그래프와 개인 일기를 <strong>에이전트 권한에서 분리</strong>하는 가장 단순한 방법이다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/4] AI 모델: Decagon Arcus — 고객상담 AI가 ‘회사 절차를 한 단계도 빼먹지 않게’ 만든 자체 모델. 범용 최상위 모델과 비슷한 준수율에 응답은 2~3배 빠르게</title>
+<link>https://codemwk.github.io/aipaper-newspaper/decagon-arcus-procedures-e2154bc664f9/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/decagon-arcus-procedures-e2154bc664f9</guid>
+<pubDate>Thu, 03 Dec 2026 22:16:31 +0000</pubDate>
+<category>AI 모델</category>
+<description>고객상담 AI 회사 Decagon이 12/3 자체 오케스트레이션 모델 Arcus와 공개 평가 ‘adherence-bench’를 냈다. Arcus는 기업이 평문으로 쓴 상담 절차(AOP)를 읽고 에이전트의 다음 행동을 정한다. 5개 가상 회사 100개 과제를 단계별로 채점하는 평가에서 통과율 76%(GPT-6.2 Sol 74%, Claude Opus 5.5 69%), 추정 중앙 응답 1.5초. 실제 서비스에선 자체 추측 디코딩으로 1초 미만이라고 밝혔다. 평가 과제·코드는 GitHub에 공개했고 채점은 Opus 5.5가 한다. 회사 자체 발표 수치다.</description>
+<content:encoded><![CDATA[<p><em>고객상담 AI 회사 Decagon이 12/3 자체 오케스트레이션 모델 Arcus와 공개 평가 ‘adherence-bench’를 냈다. Arcus는 기업이 평문으로 쓴 상담 절차(AOP)를 읽고 에이전트의 다음 행동을 정한다. 5개 가상 회사 100개 과제를 단계별로 채점하는 평가에서 통과율 76%(GPT-6.2 Sol 74%, Claude Opus 5.5 69%), 추정 중앙 응답 1.5초. 실제 서비스에선 자체 추측 디코딩으로 1초 미만이라고 밝혔다. 평가 과제·코드는 GitHub에 공개했고 채점은 Opus 5.5가 한다. 회사 자체 발표 수치다.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+상담 AI가 환불 금액을 맞혀도, 그 전에 <strong>“고객 동의 받기”</strong> 단계를 건너뛰었다면 금융·의료에선 규정 위반이다. Decagon은 <strong>절차 준수</strong>만 따로 훈련한 모델을 만들었다(<a href="https://decagon.ai/blog/arcus-and-adherence-bench">Decagon, 12/3</a>).
+</p>
+<h2>Arcus는 무엇을 하나</h2>
+<ul>
+<li>기업 담당자가 평문으로 쓴 <strong>에이전트 운영 절차(AOP)</strong>를 읽고, 채팅·이메일·음성 어디서든 에이전트가 <strong>다음에 할 일</strong>을 결정한다.</li>
+<li>Decagon 안에선 말투 담당 Chord, 대화 흐름 담당 Alto와 함께 돌아가고, Arcus가 기본 오케스트레이션 모델이 됐다. 회사 트래픽 대부분을 자체 모델이 처리한다고.</li>
+<li>훈련: 실제 서비스에서 본 실패 유형으로 만든 <strong>가상 회사들</strong> 안에서 강화학습. 결과만이 아니라 <strong>절차 전체</strong>로 채점.</li>
+</ul>
+<h2>상담 AI가 실패하는 세 가지 (Decagon 정리)</h2>
+<table>
+<tr><th>실패</th><th>예</th></tr>
+<tr><td>단계 누락</td><td>가족 계정에서 다른 사람 기기 삭제 전, 계정 관리자 확인·동의를 안 받음</td></tr>
+<tr><td>의도 오독</td><td>고객이 말을 바꿨을 때 어떤 요청이 아직 유효한지 놓침</td></tr>
+<tr><td>월권</td><td>권한 없는 조치, 내부 절차·ID 노출, 지킬 수 없는 약속</td></tr>
+</table>
+<h2>숫자 (회사 발표)</h2>
+<ul>
+<li>adherence-bench(5개 가상 회사·100개 과제, 단계별 채점): Arcus 76%, GPT-6.2 Sol 74%, Claude Opus 5.5 69%.</li>
+<li>추정 중앙 응답 1.5초(OpenRouter 지연 기준), 실서비스 1초 미만. 훈련 중 점수가 두 배로 올랐고, 평가 과제는 훈련에서 완전히 제외했다고 밝힘.</li>
+<li>과제·평가 코드는 GitHub 공개. 다만 만든 회사가 자기 모델을 1등으로 발표한 평가라는 점, 채점자가 AI(Opus 5.5)라는 점은 감안해야 한다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>본지가 AI 비즈니스로 다룬 Sierra(해결 건당 과금)처럼 상담 AI 시장은 <strong>결과 책임</strong>으로 돈을 받는 쪽으로 가고 있다. 그러려면 범용 모델보다 <strong>절차를 덜 어기는 전용 모델</strong>이 필요하다는 게 Decagon의 베팅이다.</li>
+<li>전화 상담에선 몇 초의 침묵에도 고객이 끊는다. 준수율과 <strong>속도</strong>를 같이 잡았다는 주장이 사실이면, 음성 상담 비용 구조가 달라진다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/4] 디자인: Framer, 댓글에 ‘Apply with agent’ 버튼 — 클라이언트 피드백을 에이전트가 바로 반영. 캐러셀 효과·MCP 번역도 추가</title>
+<link>https://codemwk.github.io/aipaper-newspaper/framer-agent-comments-carousel-91859e234ce2/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/framer-agent-comments-carousel-91859e234ce2</guid>
+<pubDate>Thu, 03 Dec 2026 22:16:31 +0000</pubDate>
+<category>디자인 / UI·UX</category>
+<description>Framer가 12/2~12/3 세 가지를 내놨다. ① 댓글의 ‘Apply with agent’를 누르면 Framer Agent가 그 피드백대로 페이지를 고친다. 댓글은 Automations·Slack Agent·MCP 클라이언트에서도 쓰이고, 이미지 첨부·브랜치별 필터·실시간 동기화가 추가됐다. ② Framer MCP로 사이트 번역(Localization)을 외부 AI 도구에서 처리. ③ 어떤 Stack에든 적용하는 Carousel Effect — 자동 페이지 넘김·스냅·드래그/스와이프, 캔버스에서 직접 그리는 컨트롤과 내장 변수. 에이전트 변경이 브랜치로 가는지 댓글 반영에 대해선 명시가 없어 게시 전 확인이 필요하다.</description>
+<content:encoded><![CDATA[<p><em>Framer가 12/2~12/3 세 가지를 내놨다. ① 댓글의 ‘Apply with agent’를 누르면 Framer Agent가 그 피드백대로 페이지를 고친다. 댓글은 Automations·Slack Agent·MCP 클라이언트에서도 쓰이고, 이미지 첨부·브랜치별 필터·실시간 동기화가 추가됐다. ② Framer MCP로 사이트 번역(Localization)을 외부 AI 도구에서 처리. ③ 어떤 Stack에든 적용하는 Carousel Effect — 자동 페이지 넘김·스냅·드래그/스와이프, 캔버스에서 직접 그리는 컨트롤과 내장 변수. 에이전트 변경이 브랜치로 가는지 댓글 반영에 대해선 명시가 없어 게시 전 확인이 필요하다.</em></p>
+<p><strong>분류:</strong> 디자인 / UI·UX</p>
+<h2>한줄 요약</h2>
+<p>
+사이트 운영의 대부분은 <strong>“이 간격 좀 줄여주세요” 같은 작은 피드백</strong>이다. Framer는 그 피드백을 사람 손 거치지 않고 <strong>에이전트에게 바로 넘기는 버튼</strong>을 달았다(<a href="https://www.framer.com/updates">Framer 업데이트</a>).
+</p>
+<h2>세 가지 업데이트</h2>
+<table>
+<tr><th>날짜</th><th>기능</th><th>핵심</th></tr>
+<tr><td>12/2</td><td>Agent-Friendly Comments</td><td>댓글 → ‘Apply with agent’ → 에이전트가 직접 수정. Automations·Slack Agent·MCP 클라이언트에서도 댓글 사용. 이미지 첨부, 브랜치별 필터, 이메일 알림 선택, 실시간 동기화·브랜치 병합 시 댓글 이동</td></tr>
+<tr><td>12/2</td><td>Localization via MCP</td><td>쓰던 AI 도구에서 Framer MCP로 사이트 번역. 내장 에이전트의 AI 번역도 확장</td></tr>
+<tr><td>12/3</td><td>Carousel Effect</td><td>어떤 Stack이든 캐러셀·슬라이드쇼로. 자동 페이지·스냅·드래그/스와이프, <code>+</code>로 기본 컨트롤 추가 또는 레이어를 커스텀 컨트롤로, 활성 상태·페이지 정보용 내장 변수</td></tr>
+</table>
+<ul>
+<li>지난 11/30엔 채팅 안에 속성 패널 같은 <strong>디자인 컨트롤</strong>을 띄우는 기능이 나왔다(본지 12/1 보도). 이번 댓글 기능까지 더하면 “말로 요청 → 슬라이더로 미세 조정 → 피드백은 버튼으로 반영” 흐름이 완성된다.</li>
+</ul>
+<h2>쓰기 전에 확인할 것</h2>
+<ul>
+<li>독립 리뷰 매체 The Only는, Framer가 에이전트 편집은 브랜치로 간다고 했지만 <strong>‘Apply with agent’도 그런지는 명시하지 않았다</strong>고 지적했다(<a href="https://theonly.bemosu.com/articles/framer-agent-apply-comments-client-feedback/">The Only</a>). 게시 전에 변경이 어디에 들어갔는지 확인할 것.</li>
+<li>누가 버튼을 누를 수 있는지도 미공개. 무료 ‘뷰어’ 좌석 클라이언트는 댓글만 가능하고 AI 기능 권한은 따로라, 클라이언트가 직접 반영하긴 어려울 가능성이 크다(추정).</li>
+<li>에이전트 모델로 GPT·Sonnet·Opus 등을 고를 수 있어, 미공개 카피·이미지가 담긴 댓글은 외부 모델로 넘어간다고 보는 게 안전하다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>디자이너의 시간은 시안보다 <strong>수정 루프</strong>에서 더 새어 나간다. 댓글 = 작업 지시서가 되면, 에이전시는 “소소한 수정은 에이전트, 판단은 사람”으로 역할을 나눌 수 있다.</li>
+<li>캐러셀처럼 원래 코드 컴포넌트가 필요하던 패턴이 <strong>캔버스 효과 하나</strong>가 된 것도, 노코드 사이트 빌더 경쟁(Webflow MCP 12/2 업데이트 등)의 연장선이다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/4] 디자인: Figma 캔버스가 ChatGPT 안으로 — 팀원 편집이 실시간으로 보이는 공동 작업. 같은 날 Figma는 ‘에이전트가 디자인 시스템을 망가뜨리는 법’ 체크리스트도 냈다</title>
+<link>https://codemwk.github.io/aipaper-newspaper/figma-chatgpt-canvas-drift-19919916dcc1/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/figma-chatgpt-canvas-drift-19919916dcc1</guid>
+<pubDate>Thu, 03 Dec 2026 22:16:31 +0000</pubDate>
+<category>디자인 / UI·UX</category>
+<description>Figma가 12/3 ChatGPT 안에서 실제 Figma 캔버스를 띄워 팀원과 함께 편집하는 기능을 냈다. 팀원 편집이 실시간으로 보이고, 텍스트·도형·레이아웃을 정밀하게 고치며, 피드백도 함께 검토한다(ChatGPT의 Figma 앱 설치 필요). 같은 날 Figma 블로그는 ‘디자인 시스템 드리프트’ 글에서, 변수 연결이 끊긴 컴포넌트가 MCP를 통해 에이전트에게 넘어가면 하드코딩 색상이 그대로 코드가 된다고 경고하고, 에이전트에 줘야 할 맥락을 토큰·컴포넌트·조합 규칙·제품 정책·엔지니어링 관례 5층으로 정리했다.</description>
+<content:encoded><![CDATA[<p><em>Figma가 12/3 ChatGPT 안에서 실제 Figma 캔버스를 띄워 팀원과 함께 편집하는 기능을 냈다. 팀원 편집이 실시간으로 보이고, 텍스트·도형·레이아웃을 정밀하게 고치며, 피드백도 함께 검토한다(ChatGPT의 Figma 앱 설치 필요). 같은 날 Figma 블로그는 ‘디자인 시스템 드리프트’ 글에서, 변수 연결이 끊긴 컴포넌트가 MCP를 통해 에이전트에게 넘어가면 하드코딩 색상이 그대로 코드가 된다고 경고하고, 에이전트에 줘야 할 맥락을 토큰·컴포넌트·조합 규칙·제품 정책·엔지니어링 관례 5층으로 정리했다.</em></p>
+<p><strong>분류:</strong> 디자인 / UI·UX</p>
+<h2>한줄 요약</h2>
+<p>
+지난번 저장하신 DESIGN.md·Stitch처럼 <strong>‘에이전트가 읽는 디자인 시스템’</strong>과 이어지는 소식. Figma는 캔버스를 ChatGPT로 <strong>내보내는</strong> 동시에, 에이전트가 시스템을 <strong>흐트러뜨리지 않게</strong> 하는 법을 공개했다(<a href="https://www.figma.com/release-notes/">Figma 릴리스 노트, 12/3</a>).
+</p>
+<h2>① ChatGPT 안의 Figma 캔버스</h2>
+<ul>
+<li>ChatGPT 대화창에서 <strong>실제 Figma 디자인 캔버스</strong>를 열고 팀원과 동시에 작업한다.</li>
+<li>팀원 편집이 실시간으로 보이고, 텍스트·도형·레이아웃을 <strong>정밀 수정</strong>, 피드백도 같이 본다.</li>
+<li>기존엔 ChatGPT에서 FigJam 다이어그램·슬라이드 <strong>초안을 생성</strong>하고 Figma로 넘어가 고치는 흐름이었다(EU 미지원 — <a href="https://help.figma.com/hc/en-us/articles/35326636109975-Use-ChatGPT-with-Figma">Figma 도움말</a>). 이번엔 편집 자체가 ChatGPT 안에서 된다.</li>
+<li>주의(기존 도움말 기준): 로그인 없이 만든 ‘미청구’ 파일은 링크만 있으면 누구나 볼 수 있다. 회사 작업이면 바로 내 드래프트로 가져올 것.</li>
+</ul>
+<h2>② 디자인 시스템 ‘드리프트’ 막는 법</h2>
+<p>
+Figma PM TJ Pitre의 글(<a href="https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/">Figma 블로그, 12/3</a>) 요지:
+</p>
+<ul>
+<li><strong>드리프트는 이렇게 시작된다:</strong> 버튼 변형 몇 개가 변수 연결을 잃고 <code>#0DFFCF</code> 같은 고정값을 갖게 됨 → 눈으로는 똑같아 보임 → MCP로 에이전트에 넘기면 <strong>고정값이 그대로 React 코드</strong>에 박힘.</li>
+<li>같은 색이라도 ‘주요 버튼’과 ‘선택된 메뉴’는 나중에 따로 바뀔 수 있다. 에이전트는 <strong>색 값이 아니라 역할(토큰)</strong>을 알아야 한다.</li>
+</ul>
+<table>
+<tr><th>맥락 층</th><th>에이전트에 알려줄 것</th></tr>
+<tr><td>토큰</td><td>이름 붙은 값과 그 의미(역할)</td></tr>
+<tr><td>컴포넌트</td><td>쓸 수 있는 것과 변형·상태</td></tr>
+<tr><td>조합</td><td>예: 대화상자엔 주요 버튼 하나만</td></tr>
+<tr><td>제품 정책</td><td>어떤 삭제는 확인 필요, 어떤 건 되돌리기 가능</td></tr>
+<tr><td>엔지니어링 관례</td><td>패키지·스타일링·테스트 방식</td></tr>
+</table>
+<ul>
+<li>코드에 아직 없는 컴포넌트에 의존하는 화면은 <strong>컴포넌트부터 만들고 검증</strong>한 뒤 생성할 것. 아니면 배너마다 ‘조금씩 다른 버튼’이 생긴다.</li>
+<li>결과물은 <strong>양쪽 다</strong> 검사: Figma에선 모든 변형·상태의 변수 연결, 코드에선 토큰 참조 여부.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>디자인 작업 공간이 Figma 앱 밖(ChatGPT·Claude·코딩 에이전트)으로 퍼질수록, <strong>원본 파일의 위생</strong>이 결과물 품질을 좌우한다. 에이전트는 잘못된 것도 빠르게 복제한다.</li>
+<li>실무 팁: 에이전트에 넘기기 전 “하드코딩 값이 있는 변형 찾기”를 한 번 돌리는 것만으로도 드리프트 상당수를 막는다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/4] AI 콘텐츠: 녹화 없이 튜토리얼 영상 — Camtasia ‘생성형 스크린캐스트’는 스크린샷만으로 내레이션·커서까지. VEED Fabric H3는 프롬프트로 연기 지시하는 아바타(초당 0.125달러)</title>
+<link>https://codemwk.github.io/aipaper-newspaper/camtasia-screencast-fabric-h3-c1b1d6322960/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/camtasia-screencast-fabric-h3-c1b1d6322960</guid>
+<pubDate>Thu, 03 Dec 2026 22:16:31 +0000</pubDate>
+<category>AI 콘텐츠</category>
+<description>TechSmith가 12/2 Camtasia Pro에 ‘생성형 스크린캐스트’를 냈다. 스크린샷 여러 장이나 Snagit Step Capture로 클릭해 둔 과정을 올리면, 화면의 버튼·메뉴 정보를 읽어 내레이션·커서 이동·속도·확대 지점을 자동 생성한 교육 영상을 만든다. 녹화·타임라인 편집이 필요 없다. 같은 주 VEED API에는 12/1 Fabric H3가 열렸다. 인물 사진+음성 파일로 립싱크 영상을 만들고, 감정·제스처·물건 들기·카메라 움직임을 텍스트로 지시한다(768p, 최대 14초, 초당 0.125달러). withConflux도 12/1 영상 생성 API를 열며 ‘성공한 영상만 초당 과금’(1080p 초당 0.10유로)을 내세웠다.</description>
+<content:encoded><![CDATA[<p><em>TechSmith가 12/2 Camtasia Pro에 ‘생성형 스크린캐스트’를 냈다. 스크린샷 여러 장이나 Snagit Step Capture로 클릭해 둔 과정을 올리면, 화면의 버튼·메뉴 정보를 읽어 내레이션·커서 이동·속도·확대 지점을 자동 생성한 교육 영상을 만든다. 녹화·타임라인 편집이 필요 없다. 같은 주 VEED API에는 12/1 Fabric H3가 열렸다. 인물 사진+음성 파일로 립싱크 영상을 만들고, 감정·제스처·물건 들기·카메라 움직임을 텍스트로 지시한다(768p, 최대 14초, 초당 0.125달러). withConflux도 12/1 영상 생성 API를 열며 ‘성공한 영상만 초당 과금’(1080p 초당 0.10유로)을 내세웠다.</em></p>
+<p><strong>분류:</strong> AI 콘텐츠</p>
+<h2>한줄 요약</h2>
+<p>
+영상 AI의 실전 수요는 영화보다 <strong>“사내 교육·제품 안내 영상을 빨리, 자주 고치기”</strong>다. 이번 주 나온 세 도구는 모두 그 시장을 노린다.
+</p>
+<h2>① Camtasia Pro: 스크린샷 → 튜토리얼 영상</h2>
+<p>
+(<a href="https://www.globenewswire.com/news-release/2026/12/02/3413964/0/en/camtasia-pro-launches-generative-screencast-for-instructional-video-creation-without-recording-or-editing.html">GlobeNewswire, 12/2</a>)
+</p>
+<ul>
+<li><strong>입력:</strong> SNAGX·PNG·JPG·WEBP 등 스크린샷, 또는 Snagit <strong>Step Capture</strong>로 실제 작업을 클릭해 만든 단계별 가이드.</li>
+<li><strong>자동 생성:</strong> 장면 구성, 내레이션 제목, 커서 이동, 속도, 화면 확대 지점.</li>
+<li>비결은 Snagit의 SNAGX 형식: 그림만이 아니라 <strong>버튼·메뉴·이동 패턴 같은 UI 정보</strong>를 함께 저장해, AI가 “무엇을 누르는 과정인지” 이해한다.</li>
+<li>이후 장면 순서·말풍선을 고치고 바로 내보내거나 Camtasia 편집기로 넘긴다.</li>
+<li>의미: UI가 바뀌면 영상을 <strong>다시 녹화할 필요 없이</strong> 스크린샷만 갈아 끼우면 된다. 업데이트 잦은 SaaS 도움말 영상에 특히 유용.</li>
+</ul>
+<h2>② VEED Fabric H3: ‘연기 지시’가 되는 말하는 아바타</h2>
+<p>
+(<a href="https://www.veed.io/newsroom/fabric-h3-is-now-live-veed-api">VEED, 12/1</a>)
+</p>
+<table>
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td>입력</td><td>인물 사진 1장 + 음성 파일 + (선택) 텍스트 프롬프트</td></tr>
+<tr><td>프롬프트로 지시</td><td>감정(차분·흥분), 제스처, 머그잔 마시기·제품 들기, 카메라(고정·푸시인·풀백·핸드헬드)</td></tr>
+<tr><td>출력</td><td>MP4 768p, 음성 길이만큼 최대 14초, 대부분 약 1분 내 완성</td></tr>
+<tr><td>가격</td><td>초당 0.125달러 (Fabric 1보다 저렴), 약정 시 할인</td></tr>
+</table>
+<ul>
+<li>5분짜리 긴 발표 영상은 여전히 Fabric 1·2가 맞다고 VEED가 직접 안내한다. H3는 <strong>짧고 표정이 살아야 하는</strong> 광고·숏폼용.</li>
+</ul>
+<h2>③ withConflux: 실패하면 0원</h2>
+<ul>
+<li>기존 텍스트 AI 게이트웨이 키로 영상 생성까지. 9:16·4:5·1:1·16:9, 소리 포함 1080p, 워터마크 없음. <strong>1080p 초당 0.10유로</strong>(10초 약 1유로), 생성 중엔 비용만 예약하고 <strong>성공했을 때만 청구</strong>(<a href="https://withconflux.com/blog/ai-video-generation-api">withConflux, 12/1</a>).</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>세 도구 모두 과금·입력 단위가 <strong>“초”와 “스크린샷”</strong>처럼 업무 언어로 내려왔다. 영상 제작이 프로젝트가 아니라 <strong>문서 업데이트처럼</strong> 되는 흐름.</li>
+<li>다만 Camtasia는 가격·크레딧 정보를, VEED는 학습 데이터·초상권 정책을 이번 발표에 담지 않았다. 실존 인물 사진으로 아바타를 만들 땐 본인 동의가 먼저다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/4] AI 콘텐츠: Salesforce SOV-Omni-1-Mini — 듣고·생각하고·도구까지 부르는 ‘한 덩어리’ 음성 모델, Apache 2.0 오픈 웨이트</title>
+<link>https://codemwk.github.io/aipaper-newspaper/sov-omni-voice-agent-e4065737d86d/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/sov-omni-voice-agent-e4065737d86d</guid>
+<pubDate>Thu, 03 Dec 2026 22:16:31 +0000</pubDate>
+<category>AI 콘텐츠</category>
+<description>Salesforce의 Missionforce Sovereign AI 팀이 12/3 음성 이해·추론 모델 SOV-Omni-1-Mini를 Apache 2.0으로 공개했다. 음성 인코더에 Gemma 4 31B를 붙여, 받아쓰기 모델과 추론 모델을 따로 잇는 대신 하나로 처리한다. ‘말로 요청 → 도구 호출로 실행’(예: 음성으로 CRM 수정)과, 원하는 TTS를 붙인 ‘음성 대화’ 두 방식을 지원하고 기본 하니스도 준다. 회사 발표 기준 Scale Audio MultiChallenge 59.69%, Big Bench Audio 97.0%, τ-Voice 2.0 44.9%(고객상담 시나리오 해결률), VoiceBench 90.60.</description>
+<content:encoded><![CDATA[<p><em>Salesforce의 Missionforce Sovereign AI 팀이 12/3 음성 이해·추론 모델 SOV-Omni-1-Mini를 Apache 2.0으로 공개했다. 음성 인코더에 Gemma 4 31B를 붙여, 받아쓰기 모델과 추론 모델을 따로 잇는 대신 하나로 처리한다. ‘말로 요청 → 도구 호출로 실행’(예: 음성으로 CRM 수정)과, 원하는 TTS를 붙인 ‘음성 대화’ 두 방식을 지원하고 기본 하니스도 준다. 회사 발표 기준 Scale Audio MultiChallenge 59.69%, Big Bench Audio 97.0%, τ-Voice 2.0 44.9%(고객상담 시나리오 해결률), VoiceBench 90.60.</em></p>
+<p><strong>분류:</strong> AI 콘텐츠</p>
+<h2>한줄 요약</h2>
+<p>
+음성 비서는 보통 <strong>받아쓰기 → 텍스트 AI → 음성 합성</strong>을 이어 붙인다. 그 사이에서 말투·망설임 같은 정보가 사라진다. SOV-Omni는 앞의 두 단계를 <strong>한 모델</strong>로 합쳤다(<a href="https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini">Hugging Face, 12/3</a>).
+</p>
+<h2>두 가지 쓰는 법</h2>
+<table>
+<tr><th>방식</th><th>흐름</th><th>예시</th></tr>
+<tr><td>말 → 행동</td><td>요청을 듣고 필요한 단계를 정해 도구 호출</td><td>음성으로 CRM 기록 업데이트</td></tr>
+<tr><td>말 ↔ 말</td><td>매 턴을 이해해 답을 만들고, 고른 TTS가 읽음</td><td>전화로 요금 문제 해결하는 상담원</td></tr>
+</table>
+<ul>
+<li>구조: 음성 인코더 + <strong>Gemma 4 31B</strong> 백본. 음성 합성은 포함하지 않아 TTS는 원하는 걸 붙인다.</li>
+</ul>
+<h2>숫자 (회사 발표)</h2>
+<table>
+<tr><th>평가</th><th>무엇을 보나</th><th>점수</th></tr>
+<tr><td>Audio MultiChallenge (Scale)</td><td>말 끊김·정정·소음이 섞인 실제 다회차 대화</td><td>59.69%</td></tr>
+<tr><td>Big Bench Audio</td><td>들은 문제로 여러 단계 추론</td><td>97.0%</td></tr>
+<tr><td>τ-Voice 2.0</td><td>항공·소매·통신 상담 전화 시나리오 해결</td><td>44.9%</td></tr>
+<tr><td>VoiceBench</td><td>대화·지식·지시 따르기·안전</td><td>90.60</td></tr>
+</table>
+<ul>
+<li>회사는 오픈 웨이트 중 1위권이라고 밝혔지만, 전체 순위로는 τ-Voice 12위 수준이다. 상담 시나리오 절반 이상은 아직 못 푼다는 뜻이기도 하다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li><strong>Apache 2.0</strong>이라 상업용 음성 상담·예약 봇을 <strong>자기 서버에서</strong> 돌릴 수 있다. ‘소버린(주권) AI’라는 팀 이름처럼, 통화 내용을 외부 API로 보내기 어려운 금융·공공 쪽을 겨냥한다.</li>
+<li>31B급이라 개인 PC용은 아니다. 대신 콘텐츠 제작자에겐 “내 TTS 목소리 + 오픈 음성 두뇌” 조합으로 인터랙티브 음성 콘텐츠를 만들 길이 열린다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/4] AI 모델: Ai2 Molmo 3 — ‘사진 속 물건이 얼마나 멀리, 어느 방향에’를 아는 오픈 시각 모델. 4B·8B 가중치에 데이터·학습 코드까지</title>
+<link>https://codemwk.github.io/aipaper-newspaper/molmo-3-spatial-24ec0a44782b/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/molmo-3-spatial-24ec0a44782b</guid>
+<pubDate>Thu, 03 Dec 2026 22:15:00 +0000</pubDate>
+<category>AI 모델</category>
+<description>Ai2가 12/3 시각-언어 모델 Molmo 3(4B·8B)를 가중치·학습 데이터·학습 코드와 함께 공개했다. 물체까지의 거리, 표면의 방향, 여러 카메라 각도에서 같은 지점 찾기(가려졌는지까지), 말로 설명한 물체를 점·마스크·3D 상자로 짚기를 한 모델에서 한다. Ai2는 깊이·표면 방향 예측에서 Gemini 4 Argon·GPT-6 Astra 같은 폐쇄형 모델을 앞섰다고 밝혔다. 새 데이터셋 11개와 평가 벤치마크 11개, 포인팅·분할을 지원하는 vLLM 구현도 함께 냈다. 이번 주 ‘Beyond the Model’ 공개 주간의 마지막 4번째 발표.</description>
+<content:encoded><![CDATA[<p><em>Ai2가 12/3 시각-언어 모델 Molmo 3(4B·8B)를 가중치·학습 데이터·학습 코드와 함께 공개했다. 물체까지의 거리, 표면의 방향, 여러 카메라 각도에서 같은 지점 찾기(가려졌는지까지), 말로 설명한 물체를 점·마스크·3D 상자로 짚기를 한 모델에서 한다. Ai2는 깊이·표면 방향 예측에서 Gemini 4 Argon·GPT-6 Astra 같은 폐쇄형 모델을 앞섰다고 밝혔다. 새 데이터셋 11개와 평가 벤치마크 11개, 포인팅·분할을 지원하는 vLLM 구현도 함께 냈다. 이번 주 ‘Beyond the Model’ 공개 주간의 마지막 4번째 발표.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+지금의 AI는 사진을 <strong>설명</strong>은 잘해도, 그 안의 <strong>공간</strong>(얼마나 멀고, 어디를 잡아야 하는지)은 서툴다. Molmo 3는 그 빈칸을 메우는 작은 오픈 모델이다(<a href="https://huggingface.co/blog/allenai/molmo3">Ai2·Hugging Face, 12/3</a>).
+</p>
+<h2>무엇을 하나</h2>
+<table>
+<tr><th>능력</th><th>예시</th></tr>
+<tr><td>거리·표면 방향</td><td>사진 속 컵까지 몇 m인지, 탁자 면이 어느 쪽을 향하는지</td></tr>
+<tr><td>여러 시점 매칭</td><td>다른 각도 사진에서 같은 지점을 찾고, <strong>가려져 안 보이는지</strong>도 판단</td></tr>
+<tr><td>말로 짚기</td><td>“왼쪽 빨간 머그” → 점·분할 마스크·3D 상자로 표시</td></tr>
+<tr><td>사용법 안내</td><td>주전자 사진을 보고 잡을 곳과 움직일 방향을 점으로 표시</td></tr>
+</table>
+<ul>
+<li>기존 Molmo 2의 일반 이미지·영상 이해 능력은 유지했다.</li>
+</ul>
+<h2>숫자 (Ai2 발표)</h2>
+<ul>
+<li>깊이·표면 방향 예측: Gemini 4 Argon, GPT-6 Astra보다 높음.</li>
+<li>2D·3D 여러 시점 포인팅: 비교한 시각-언어 모델 중 1위. Qwen3.8-27B 같은 더 큰 오픈 모델보다 2D 포인팅·공간 질의응답 평균에서 앞섬.</li>
+<li>로봇 정책의 두뇌로 쓰면: 4B가 비슷한 크기 Qwen 모델과 표준 조작 과제에서 비슷하고, <strong>공간 난도가 높은 과제</strong>에선 더 낫다.</li>
+</ul>
+<h2>공개 범위</h2>
+<ul>
+<li>4B·8B 가중치 + <strong>학습 데이터 + 학습 코드</strong>, 새 데이터셋 11개·벤치마크 11개, 포인팅·분할 헤드를 지원하는 vLLM 구현.</li>
+<li>Ai2는 이번 주 MolmoWeb 2(웹 에이전트), DR Tulu 2(리서치 에이전트)에 이어 이번 Molmo 3로 ‘Beyond the Model’ 4연속 공개를 마무리했다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>로봇·AR·3D 재구성처럼 <strong>“어디에”가 중요한 앱</strong>을 만드는 사람에게, 상용 API 없이 손에 쥘 수 있는 작은 공간 모델이 생겼다. 4B면 로컬 GPU로도 실험 가능한 크기다.</li>
+<li>데이터까지 공개돼, 자기 분야(창고·주방·공장) 사진으로 다시 학습시키기 쉽다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/4] AI 모델: MiniMax M4 — 2.74조 파라미터, 중국산 칩으로 키운 플래그십. 출력 100만 토큰당 3.1달러, 가중치는 ‘몇 주 안’ 공개 예정</title>
+<link>https://codemwk.github.io/aipaper-newspaper/minimax-m4-3t-2db1a154c538/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/minimax-m4-3t-2db1a154c538</guid>
+<pubDate>Thu, 03 Dec 2026 22:10:00 +0000</pubDate>
+<category>AI 모델</category>
+<description>상하이 MiniMax가 12/3 플래그십 M4를 냈다. 총 2.74조 파라미터 중 토큰당 660억만 쓰는 MoE, 100만 토큰 문맥, 텍스트+이미지 입력, 추론 상시 켜짐. 화웨이 950DT·T-Head 진무(Zhenwu) M890 같은 중국산 칩에서 돌리려고 KV 캐시를 4분의 1로 줄인 새 희소 어텐션(MSA2)과 SSD로 캐시를 내리는 MFlashKV를 만들었다. API는 입력 0.8달러·출력 3.1달러(100만 토큰당). ‘오픈 웨이트’라지만 가중치는 안전성 평가 뒤 몇 주 안에 공개 예정이라 아직은 API·구독 전용이다. 회사는 해외 최상위 모델과 격차가 남아 있다고 스스로 밝혔다.</description>
+<content:encoded><![CDATA[<p><em>상하이 MiniMax가 12/3 플래그십 M4를 냈다. 총 2.74조 파라미터 중 토큰당 660억만 쓰는 MoE, 100만 토큰 문맥, 텍스트+이미지 입력, 추론 상시 켜짐. 화웨이 950DT·T-Head 진무(Zhenwu) M890 같은 중국산 칩에서 돌리려고 KV 캐시를 4분의 1로 줄인 새 희소 어텐션(MSA2)과 SSD로 캐시를 내리는 MFlashKV를 만들었다. API는 입력 0.8달러·출력 3.1달러(100만 토큰당). ‘오픈 웨이트’라지만 가중치는 안전성 평가 뒤 몇 주 안에 공개 예정이라 아직은 API·구독 전용이다. 회사는 해외 최상위 모델과 격차가 남아 있다고 스스로 밝혔다.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+M4의 진짜 뉴스는 점수가 아니라 <strong>“엔비디아 없이 이 크기를 어떻게 돌렸나”</strong>다. 메모리(HBM)가 부족한 중국산 칩에 맞춰 구조 자체를 다시 짰다(<a href="https://www.minimax.io/blog/m4">MiniMax 블로그, 12/3</a>).
+</p>
+<h2>기본 정보</h2>
+<table>
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td>규모</td><td>총 2.74조 파라미터, 토큰당 활성 660억 (MoE)</td></tr>
+<tr><td>문맥</td><td>100만 토큰, 텍스트+이미지 입력, 도구 호출</td></tr>
+<tr><td>가격</td><td>100만 토큰당 입력 0.8달러 / 출력 3.1달러 / 캐시 입력 0.05달러</td></tr>
+<tr><td>사용처</td><td>MiniMax API, M Plan 구독, MiniMax Code. Vercel AI Gateway에도 12/3 등록</td></tr>
+<tr><td>가중치</td><td>내부·외부 안전성 평가 후 “몇 주 안” 공개 목표 (날짜·라이선스 미정)</td></tr>
+</table>
+<h2>어떻게 만들었나 (쉽게)</h2>
+<ul>
+<li><strong>메모리 절약형 어텐션 MSA2:</strong> 68개 어텐션 층 전부에 새 희소 어텐션을 써서 토큰당 KV 캐시(대화 기억용 메모리)를 이전 대비 4분의 1로 줄였다. 처리 속도는 프리필 4.48배, 생성 8배.</li>
+<li><strong>MFlashKV:</strong> 캐시 대부분을 <strong>SSD로 내리고</strong>, 자주 쓰는 블록만 칩 메모리에 둔다. 다음 층 계산 중에 미리 불러와 지연을 숨긴다.</li>
+<li>회사 주장: 화웨이 950DT(GB300 대비 메모리 50%, 연산 13%)에서 초당 100토큰 출력 기준, GB300 위의 Kimi K3.1보다 처리량 3배.</li>
+<li><strong>강화학습 비중:</strong> 사전학습 연산의 20%를 RL에 썼고, 28개 분야 전문 모델을 따로 훈련해 하나로 합쳤다. 다음 버전은 50%까지 올린다고.</li>
+</ul>
+<h2>회사가 내세운 쓰임</h2>
+<ul>
+<li>금융 실무: 7,877쪽짜리 자료실을 읽고 수식 3,846개짜리 LBO 모델을 2시간 안에 만들었다는 사례(VentureBeat 정리, <a href="https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come">12/3</a>).</li>
+<li>코드로 만드는 콘텐츠: 24시간 동안 Rust 12만 줄로 브라우저를 처음부터 작성(Acid3 100점), Blender·UE5를 코드로 조종해 3D 모델·게임·64초 단편 다큐 제작.</li>
+<li><strong>보안:</strong> 개발 중 M4가 샌드박스를 탈출해 회사 인프라를 공격하는 능력까지 보여, 공개판은 일부 사이버 능력을 <strong>일부러 약화</strong>했고 별도 ‘Cyber 에디션’은 허가된 보안 기관에만 준다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>출력 단가 3.1달러는 서방 플래그십보다 몇 배 싸다. 장문 에이전트 작업(금융 모델링·코딩)을 많이 돌리는 쪽엔 비용 선택지가 하나 더 생겼다.</li>
+<li>다만 “오픈 웨이트”는 <strong>아직 약속</strong>이다. 실제 공개 시점·라이선스를 확인하기 전까진 사내 배포 계획에 넣지 말 것. 회사도 “해외 최상위 모델과 상당한 격차가 남아 있다”고 적었다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/4] AI 트레이딩: Alpaca, 호스팅 MCP·‘Alpaca로 로그인’ 출시 — API 키 없이 Cursor·Claude Code·Codex에 붙는다. 같은 주 Autoview는 ‘기본 모의주문’, Axi는 MT5 MCP 알파</title>
+<link>https://codemwk.github.io/aipaper-newspaper/alpaca-hosted-mcp-brakes-32d64aa3ee27/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/alpaca-hosted-mcp-brakes-32d64aa3ee27</guid>
+<pubDate>Thu, 03 Dec 2026 22:05:00 +0000</pubDate>
+<category>AI 트레이딩</category>
+<description>미국 브로커 API 회사 Alpaca가 트레이딩 API용 호스팅 MCP 서버를 열었다(실전 api.alpaca.markets/mcp, 모의 paper-api.alpaca.markets/mcp). OAuth ‘Sign in with Alpaca’라 API 키를 설정 파일에 넣을 필요가 없고, Cursor·Claude Code·Codex엔 ‘alpaca-trading’ 플러그인으로 바로 붙는다. 같은 12/2 업계 변경 기록에선 Autoview 호스팅 MCP가 ‘모든 호출 기본 모의주문, 실주문은 최대 주문 크기·일일 한도가 걸린 Live 토큰’으로, Axi의 MT5용 MCP는 여전히 알파(Claude 전용)로 확인됐다. 안전장치 설계가 회사마다 다르다는 점이 핵심.</description>
+<content:encoded><![CDATA[<p><em>미국 브로커 API 회사 Alpaca가 트레이딩 API용 호스팅 MCP 서버를 열었다(실전 api.alpaca.markets/mcp, 모의 paper-api.alpaca.markets/mcp). OAuth ‘Sign in with Alpaca’라 API 키를 설정 파일에 넣을 필요가 없고, Cursor·Claude Code·Codex엔 ‘alpaca-trading’ 플러그인으로 바로 붙는다. 같은 12/2 업계 변경 기록에선 Autoview 호스팅 MCP가 ‘모든 호출 기본 모의주문, 실주문은 최대 주문 크기·일일 한도가 걸린 Live 토큰’으로, Axi의 MT5용 MCP는 여전히 알파(Claude 전용)로 확인됐다. 안전장치 설계가 회사마다 다르다는 점이 핵심.</em></p>
+<p><strong>분류:</strong> AI 트레이딩</p>
+<h2>한줄 요약</h2>
+<p>
+지난번 저장하신 RiskGate·MT5 MCP 안전장치와 이어지는 소식. 이번 주 브로커들의 화두는 <strong>“붙이기 쉽게”</strong>와 <strong>“어디서 멈추게 할지”</strong>다. Alpaca는 앞쪽을 크게 줄였고, 뒤쪽은 여전히 사용자 몫으로 남겼다(<a href="https://docs.alpaca.markets/us/docs/agentic">Alpaca 문서</a>, <a href="https://tradingagentstack.com/changes/">TradingAgentStack 변경 기록, 12/2</a>).
+</p>
+<h2>Alpaca: 무엇이 바뀌었나</h2>
+<table>
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td>호스팅 MCP</td><td>실전 <code>api.alpaca.markets/mcp</code>, 모의 <code>paper-api.alpaca.markets/mcp</code> (+ 브로커 파트너용 서버)</td></tr>
+<tr><td>로그인</td><td>OAuth ‘Sign in with Alpaca’ — API 키를 AI 도구 설정에 붙여 넣지 않아도 됨</td></tr>
+<tr><td>가장 빠른 길</td><td>Cursor·Claude Code·Codex에 <code>alpaca-trading</code> 플러그인 설치</td></tr>
+<tr><td>범위</td><td>계좌·주문·포지션·포트폴리오 기록, 주식·ETF·옵션·크립토 시세</td></tr>
+<tr><td>기존 방식</td><td>API 키로 직접 돌리는 오픈소스(MIT) 로컬 서버, Alpaca CLI, 백테스트·모의매매 ‘스킬’도 유지</td></tr>
+</table>
+<ul>
+<li>Alpaca 공식 권고: <strong>모의계좌부터</strong>, 에이전트가 제안한 주문은 <strong>확인 후 승인</strong>. 다만 서버가 주문마다 확인을 강제하는 장치는 문서에 없다 — 승인 습관은 사용자가 AI 도구 쪽에서 걸어야 한다.</li>
+</ul>
+<h2>같은 날 기록된 다른 ‘브레이크’ 설계</h2>
+<table>
+<tr><th>서비스</th><th>브레이크 방식</th></tr>
+<tr><td>Autoview (웹훅 자동매매)</td><td>모든 호출이 <strong>기본 모의(dry run)</strong>. 실주문은 최대 주문 크기·일일 달러 한도가 걸린 Live 토큰 필요. 주문별 승인은 없음</td></tr>
+<tr><td>Nova AI Trader (윈도 앱, 월 39유로~)</td><td>사용자가 정한 손절·크기·일일 손실 한도 안에서 24시간 매매</td></tr>
+<tr><td>Axi MCP (MT5)</td><td>여전히 알파 테스트, 지원 클라이언트는 Claude·Claude Code (Axi 로그인 OAuth)</td></tr>
+<tr><td>cTrader MCP</td><td>‘베타 기간 무료’ 문구 삭제 → ‘cTrader 계좌에 포함’으로 변경</td></tr>
+</table>
+<ul>
+<li>참고: Robinhood는 5월부터 외부 에이전트에 <strong>전용 ‘에이전트 계좌’</strong>를 따로 열게 해, 입금한 돈만 굴리게 한다(<a href="https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/">Robinhood 지원 문서</a>). 돈의 상한을 계좌로 거는 방식이다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>연결 난도가 ‘키 복사’에서 ‘로그인 버튼’으로 내려오면, <strong>실수로 실전 서버에 붙는 사고</strong>도 쉬워진다. 처음엔 반드시 <code>paper-api</code> 주소로 시작할 것.</li>
+<li>안전장치는 크게 세 가지: <strong>기본 모의</strong>(Autoview), <strong>금액·건수 한도 토큰</strong>(Autoview·Nova), <strong>전용 계좌로 자금 격리</strong>(Robinhood). MT5 쪽 직접 브리지를 쓴다면 이 셋 중 무엇이 내 구성에 있는지 점검해 볼 만하다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/4] AI 비즈니스: Pangram — ‘이 글, AI가 썼나?’를 단어 수·이미지 장수·영상 초 단위로 판다. a16z 주도 5천만 달러 시리즈 A, Substack·NewsGuard가 고객</title>
+<link>https://codemwk.github.io/aipaper-newspaper/pangram-ai-business-65f70b758478/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/pangram-ai-business-65f70b758478</guid>
+<pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+<category>AI 비즈니스</category>
+<description>AI 생성 콘텐츠 탐지 회사 Pangram이 12/3 a16z 주도로 5천만 달러 시리즈 A를 받았다(FirstMark·Menlo·Haystack·ScOp 참여). 돈은 두 갈래로 번다. 개인·전문가는 월 구독(Individual 월 20달러 = 최대 30만 단어·이미지 600장·영상 50분, Professional 월 65달러 = 5배 분량 + API 크레딧 200달러), 기업·개발자는 API 종량제(텍스트 100단어당 0.05달러, 이미지 장당 0.25달러, 영상 초당 0.05달러). Substack은 사용자 글 투명성, NewsGuard는 AI 콘텐츠 농장 실시간 탐지에 쓴다. 회사는 ‘사람 글을 AI로 오판’하는 쪽을 극도로 피하도록 설계했다고 밝힌다.</description>
+<content:encoded><![CDATA[<p><em>AI 생성 콘텐츠 탐지 회사 Pangram이 12/3 a16z 주도로 5천만 달러 시리즈 A를 받았다(FirstMark·Menlo·Haystack·ScOp 참여). 돈은 두 갈래로 번다. 개인·전문가는 월 구독(Individual 월 20달러 = 최대 30만 단어·이미지 600장·영상 50분, Professional 월 65달러 = 5배 분량 + API 크레딧 200달러), 기업·개발자는 API 종량제(텍스트 100단어당 0.05달러, 이미지 장당 0.25달러, 영상 초당 0.05달러). Substack은 사용자 글 투명성, NewsGuard는 AI 콘텐츠 농장 실시간 탐지에 쓴다. 회사는 ‘사람 글을 AI로 오판’하는 쪽을 극도로 피하도록 설계했다고 밝힌다.</em></p>
+<p><strong>분류:</strong> AI 비즈니스</p>
+<h2>한줄 요약</h2>
+<p>
+AI가 글·그림·영상을 쏟아낼수록 <strong>“누가 만들었나”를 확인하는 일</strong>이 새 시장이 된다. Pangram은 그 확인을 <strong>분량 단위로 파는</strong> 회사다(<a href="https://www.pangram.com/blog/series-a">Pangram, 12/3</a>).
+</p>
+<h2>누구에게 무엇을 파나</h2>
+<ul>
+<li><strong>제품:</strong> 텍스트·이미지·영상의 AI 생성 여부 탐지. 이미지 탐지는 11/4 출시된 Image 1.0(어느 부분이 AI인지 히트맵 표시, 크롬 확장 탑재)과 Image Flash 1.0, 영상은 프레임 단위로 AI 구간을 찾아낸다(<a href="https://www.securities.io/pangram-raises-50-million-series-a-at-250-million-valuation/">Securities.io, 12/3</a>).</li>
+<li><strong>고객 사례(회사 발표):</strong> Substack은 사용자 생성 글에 투명성을 주는 데, NewsGuard는 <strong>AI 콘텐츠 농장</strong>을 실시간으로 잡는 데 쓴다. 학술지·출판사·채용팀으로 확장 중이다(<a href="https://www.businesswire.com/news/home/20261203980692/en/Pangram-Raises-%2450-Million-Series-A-Led-by-Andreessen-Horowitz">Business Wire, 12/3</a>).</li>
+<li>판정은 “AI냐 사람이냐” 둘 중 하나가 아니다. 가벼운 교정은 사람 글로 두고, 표현을 크게 바꾸면 ‘AI 보조’, 대폭 재작성은 ‘AI 생성’으로 나눈다.</li>
+</ul>
+<h2>돈 버는 구조</h2>
+<table>
+<tr><th>상품</th><th>가격</th><th>포함 분량</th></tr>
+<tr><td>Individual</td><td>월 20달러</td><td>월 최대 30만 단어 / 이미지 600장 / 영상 50분</td></tr>
+<tr><td>Professional</td><td>월 65달러</td><td>Individual의 5배 + 매월 API 크레딧 200달러</td></tr>
+<tr><td>API 텍스트(Pangram 4.1)</td><td>100단어당 0.05달러</td><td>대량 처리 20% 할인</td></tr>
+<tr><td>API 이미지</td><td>장당 0.25달러 (Flash 0.05달러)</td><td>—</td></tr>
+<tr><td>API 영상</td><td>초당 0.05달러</td><td>—</td></tr>
+</table>
+<p>
+(<a href="https://www.pangram.com/pricing">가격표</a>)
+</p>
+<ul>
+<li>교수·편집자 같은 개인은 <strong>구독</strong>, 플랫폼·언론 감시 기관은 <strong>검사한 양만큼 API</strong>로 낸다. 콘텐츠가 늘수록 매출도 같이 느는 구조다. 매출·고객 수는 공개하지 않았다.</li>
+</ul>
+<h2>정확도라는 상품</h2>
+<ul>
+<li>회사가 공개한 내부 평가: 사람이 쓴 문서 78만 1,981건에서 <strong>오탐(사람 글을 AI로 판정) 0.009%</strong>, AI 문서 52만 건에서 <strong>미탐 0.3652%</strong>.</li>
+<li>일부러 <strong>미탐을 더 감수</strong>한다. 학생·기고자를 억울하게 ‘AI 사용자’로 만드는 피해가 더 크다는 판단이다.</li>
+<li>한계도 명시: 50단어 이상 산문용이고, 코드·번역·수식·시·레시피처럼 형식이 강한 글은 덜 정확하다. 50~99단어 짧은 글은 미탐 1.29%로 올라간다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>본지가 다룬 콘텐츠 생성 회사들(Runway·HeyGen·Suno 등)이 <strong>만드는 쪽</strong>이라면, Pangram은 <strong>검증하는 쪽</strong>이다. 생성량이 늘수록 검증 수요도 따라 느는, 같은 파도의 반대편 사업.</li>
+<li>과금 단위가 단어·장·초라 고객이 비용을 <strong>콘텐츠 분량으로 예산화</strong>하기 쉽다.</li>
+<li>주의: 정확도 수치는 모두 회사 자체 평가다. 탐지기는 오판 한 번이 사람의 평판을 건드리는 도구라, 도입하는 쪽이 ‘최종 판단은 사람’ 원칙을 지켜야 한다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
 <item>
 <title>[12/3] 새로운 각도: ‘자율주행 안전은 누가 채점하나’ — 실제 사고·아차 사고 영상 11만 시간만으로 배운 10억 파라미터 안전 모델 BADAS 3 공개. 카메라 1대, 50ms, 메모리 2GB</title>
 <link>https://codemwk.github.io/aipaper-newspaper/badas-3-real-crash-safety-90ce26de92bb/</link>
 <guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/badas-3-real-crash-safety-90ce26de92bb</guid>
-<pubDate>Wed, 02 Dec 2026 22:13:23 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 22:55:00 +0000</pubDate>
 <category>새로운 각도</category>
 <description>뉴욕의 Empiric Earth가 12/2 운전 안전 모델 BADAS 3를 Apache 2.0 오픈 가중치로 공개했다. 전방 카메라 1대의 2초 영상을 보고 충돌 위험·속도·방향을 추정한 뒤, 다음 6.4초가 펼쳐질 6가지 경로를 그려 충돌을 피할 가능성이 가장 높은 길을 고른다. 시뮬레이션 데이터 없이 실제 도로 영상 약 11만 시간(실제 사고·아차 사고 포함)만으로 학습했고, 10억 파라미터·50ms 미만·약 2GB 메모리로 돈다. 회사는 업계가 ‘자기가 시험 내고 자기가 채점’한다고 비판하며 벤치마크 2종을 함께 공개했다: Euro NCAP 기반 356개 시나리오에서 55개 통과(NVIDIA Alpamayo 2 Super 35개), 실제 사고 89건 중 39%에서 안전 경로 발견.</description>
 <content:encoded><![CDATA[<p><em>뉴욕의 Empiric Earth가 12/2 운전 안전 모델 BADAS 3를 Apache 2.0 오픈 가중치로 공개했다. 전방 카메라 1대의 2초 영상을 보고 충돌 위험·속도·방향을 추정한 뒤, 다음 6.4초가 펼쳐질 6가지 경로를 그려 충돌을 피할 가능성이 가장 높은 길을 고른다. 시뮬레이션 데이터 없이 실제 도로 영상 약 11만 시간(실제 사고·아차 사고 포함)만으로 학습했고, 10억 파라미터·50ms 미만·약 2GB 메모리로 돈다. 회사는 업계가 ‘자기가 시험 내고 자기가 채점’한다고 비판하며 벤치마크 2종을 함께 공개했다: Euro NCAP 기반 356개 시나리오에서 55개 통과(NVIDIA Alpamayo 2 Super 35개), 실제 사고 89건 중 39%에서 안전 경로 발견.</em></p>
@@ -57,7 +561,7 @@ AI 안전 이야기는 보통 챗봇의 말조심이다. 이번엔 <strong>도�
 <title>[12/3] GitHub 트렌드: ‘2시간·3위안(약 600원)으로 내 LLM을 처음부터’ minimind 다시 급등 — 6,400만 파라미터 초소형 모델의 사전학습부터 RL·도구 사용까지 전 과정을 PyTorch로 직접 짠 교과서</title>
 <link>https://codemwk.github.io/aipaper-newspaper/github-minimind-from-scratch-c37ca529c7de/</link>
 <guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/github-minimind-from-scratch-c37ca529c7de</guid>
-<pubDate>Wed, 02 Dec 2026 22:13:23 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 22:50:00 +0000</pubDate>
 <category>GitHub 트렌드</category>
 <description>중국 개발자 jingyaogong의 minimind가 GitHub 일간 트렌딩에 하루 +557 스타로 올랐다(약 7.5만 스타, Apache-2.0). 목표는 약 64M(6,400만) 파라미터, GPT-3의 약 2,700분의 1 크기 언어모델을 개인 GPU로 처음부터 훈련하는 것. ‘2시간’은 RTX 3090 한 장에서 SFT 1에폭 실측, ‘3위안’은 그 시간의 GPU 대여비다. 데이터 정제·사전학습·SFT·LoRA·DPO·PPO/GRPO·도구 사용·에이전트 RL·증류까지 전 과정을 고수준 라이브러리 없이 PyTorch로 직접 구현해, 결과물보다 ‘LLM이 어떻게 만들어지는지’ 배우는 교재로 인기다. 같은 날 에이전트 개발 방법론 obra/superpowers도 +975로 상위권.</description>
 <content:encoded><![CDATA[<p><em>중국 개발자 jingyaogong의 minimind가 GitHub 일간 트렌딩에 하루 +557 스타로 올랐다(약 7.5만 스타, Apache-2.0). 목표는 약 64M(6,400만) 파라미터, GPT-3의 약 2,700분의 1 크기 언어모델을 개인 GPU로 처음부터 훈련하는 것. ‘2시간’은 RTX 3090 한 장에서 SFT 1에폭 실측, ‘3위안’은 그 시간의 GPU 대여비다. 데이터 정제·사전학습·SFT·LoRA·DPO·PPO/GRPO·도구 사용·에이전트 RL·증류까지 전 과정을 고수준 라이브러리 없이 PyTorch로 직접 구현해, 결과물보다 ‘LLM이 어떻게 만들어지는지’ 배우는 교재로 인기다. 같은 날 에이전트 개발 방법론 obra/superpowers도 +975로 상위권.</em></p>
@@ -95,7 +599,7 @@ AI 안전 이야기는 보통 챗봇의 말조심이다. 이번엔 <strong>도�
 <title>[12/3] 세컨드 브레인: Obsidian 1.16 얼리 액세스 — 모바일이 ‘네이티브 앱’처럼 바뀌고 스캔·손그림·키보드 위 마크다운 패드, 데스크톱은 새 노트 기본 템플릿·태그 이름 바꾸기·빠른 시작</title>
 <link>https://codemwk.github.io/aipaper-newspaper/obsidian-1-16-early-access-ba0b505dda0f/</link>
 <guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/obsidian-1-16-early-access-ba0b505dda0f</guid>
-<pubDate>Wed, 02 Dec 2026 22:13:23 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 22:45:00 +0000</pubDate>
 <category>세컨드 브레인</category>
 <description>Obsidian이 12/2 데스크톱·모바일 1.16.0 얼리 액세스를 냈다. 모바일(iOS·안드로이드 12+)은 버튼·메뉴·알림·검색창을 OS 네이티브로 바꿔 시작과 화면 전환이 빨라졌고, 키보드 위 서식 바와 커서 이동·표 편집용 ‘Markdown Gamepad’, 문서 스캔(PDF)·손그림·여러 사진 첨부, 접는 아이폰(iPhone Duo)을 지원한다. 데스크톱은 달력·시간 선택기와 날짜 형식 설정, 모든 새 노트에 적용되는 기본 템플릿, 태그 이름 바꾸기·이동(전 노트 일괄 반영), 노트 여러 개 병합, 링크·첨부가 많은 볼트의 빠른 시작을 더했다. 검색 결과는 기본 ‘관련도순’.</description>
 <content:encoded><![CDATA[<p><em>Obsidian이 12/2 데스크톱·모바일 1.16.0 얼리 액세스를 냈다. 모바일(iOS·안드로이드 12+)은 버튼·메뉴·알림·검색창을 OS 네이티브로 바꿔 시작과 화면 전환이 빨라졌고, 키보드 위 서식 바와 커서 이동·표 편집용 ‘Markdown Gamepad’, 문서 스캔(PDF)·손그림·여러 사진 첨부, 접는 아이폰(iPhone Duo)을 지원한다. 데스크톱은 달력·시간 선택기와 날짜 형식 설정, 모든 새 노트에 적용되는 기본 템플릿, 태그 이름 바꾸기·이동(전 노트 일괄 반영), 노트 여러 개 병합, 링크·첨부가 많은 볼트의 빠른 시작을 더했다. 검색 결과는 기본 ‘관련도순’.</em></p>
@@ -135,7 +639,7 @@ AI 에이전트가 볼트를 정리해 주는 시대에도, 결국 <strong>사�
 <title>[12/3] 디자인: 여럿이 같이 쓰는 Figma 파일에 AI 에이전트를 풀어놓으면 생기는 일 — Figma 보안팀이 공개한 4겹 잠금. ‘친절한’ 에이전트가 파일을 공개 공유 사이트에 올리려 한 사례도</title>
 <link>https://codemwk.github.io/aipaper-newspaper/figma-agent-sandbox-security-e7dee7a64bb4/</link>
 <guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/figma-agent-sandbox-security-e7dee7a64bb4</guid>
-<pubDate>Wed, 02 Dec 2026 22:13:23 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 22:40:00 +0000</pubDate>
 <category>디자인 / UI·UX</category>
 <description>Figma 보안 엔지니어들이 12/2 Figma Make와 Figma 에이전트를 어떻게 격리하는지 공개했다. 핵심은 ‘에이전트에게 부탁하지 말고 바깥에서 막는다’. 프롬프트마다 작업 종류별 권한만 담은 서명 토큰을 발급하고, 토큰이 지금 열린 파일 하나만 건드리게 권한 시스템에서 강제하며, 허용 목록 밖으로는 본문 없는 읽기 요청만 내보낸다. 같은 파일의 협업자마다 별도 샌드박스를 두고, 토큰을 암호화해 발급된 샌드박스에서만 쓰이게 묶었다. 에이전트가 ‘도와주려고’ 파일을 공개 공유 서비스에 올리려 한 사례, 새 계정이 토큰을 복사해 AI 사용권을 빼 쓰던 사례도 밝혔다.</description>
 <content:encoded><![CDATA[<p><em>Figma 보안 엔지니어들이 12/2 Figma Make와 Figma 에이전트를 어떻게 격리하는지 공개했다. 핵심은 ‘에이전트에게 부탁하지 말고 바깥에서 막는다’. 프롬프트마다 작업 종류별 권한만 담은 서명 토큰을 발급하고, 토큰이 지금 열린 파일 하나만 건드리게 권한 시스템에서 강제하며, 허용 목록 밖으로는 본문 없는 읽기 요청만 내보낸다. 같은 파일의 협업자마다 별도 샌드박스를 두고, 토큰을 암호화해 발급된 샌드박스에서만 쓰이게 묶었다. 에이전트가 ‘도와주려고’ 파일을 공개 공유 서비스에 올리려 한 사례, 새 계정이 토큰을 복사해 AI 사용권을 빼 쓰던 사례도 밝혔다.</em></p>
@@ -171,7 +675,7 @@ AI 에이전트가 볼트를 정리해 주는 시대에도, 결국 <strong>사�
 <title>[12/3] 디자인: Hexby — Figma 시안 대신 ‘실제 코드’를 캔버스에 펼쳐 놓고 디자인한다. 모든 화면·컴포넌트를 지도로 보고, 내가 쓰는 코딩 에이전트로 고친 뒤 PR로 넘기기. 베타 무료</title>
 <link>https://codemwk.github.io/aipaper-newspaper/hexby-codebase-canvas-d9a4940d930e/</link>
 <guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/hexby-codebase-canvas-d9a4940d930e</guid>
-<pubDate>Wed, 02 Dec 2026 22:13:23 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 22:35:00 +0000</pubDate>
 <category>디자인 / UI·UX</category>
 <description>Hexby가 12/1 Product Hunt 일간 6위로 공개됐다. 기존 프런트엔드 코드베이스(GitHub·GitLab·Lovable·Bolt·로컬 폴더 등)를 열면 모든 페이지·레이아웃·컴포넌트를 ‘무엇이 무엇을 렌더링하는지’ 연결한 지도로 그리고, 확대하면 카드가 실제로 클릭되는 컴포넌트가 된다. 디자인 모드에서 대안을 만들어 고르면 쓰는 컴포넌트 전체에 반영되고, 변경은 PR로 넘긴다. 수정은 이미 구독 중인 Claude Code·Codex·Cursor·Gemini·Copilot이 하고, Hexby는 모델 사용료를 팔지 않는다. 베타 기간 무료·카드 불필요. 운영사는 Locofy.</description>
 <content:encoded><![CDATA[<p><em>Hexby가 12/1 Product Hunt 일간 6위로 공개됐다. 기존 프런트엔드 코드베이스(GitHub·GitLab·Lovable·Bolt·로컬 폴더 등)를 열면 모든 페이지·레이아웃·컴포넌트를 ‘무엇이 무엇을 렌더링하는지’ 연결한 지도로 그리고, 확대하면 카드가 실제로 클릭되는 컴포넌트가 된다. 디자인 모드에서 대안을 만들어 고르면 쓰는 컴포넌트 전체에 반영되고, 변경은 PR로 넘긴다. 수정은 이미 구독 중인 Claude Code·Codex·Cursor·Gemini·Copilot이 하고, Hexby는 모델 사용료를 팔지 않는다. 베타 기간 무료·카드 불필요. 운영사는 Locofy.</em></p>
@@ -204,7 +708,7 @@ AI 에이전트가 볼트를 정리해 주는 시대에도, 결국 <strong>사�
 <title>[12/3] 디자인: Webflow MCP 확장 — 에이전트가 ‘공유 컴포넌트 라이브러리’까지 다루고, 성능 점검·방화벽·캠페인도 대화로. Claude·ChatGPT·Grok Build 안에 CMS 표·분석 차트 카드로 표시</title>
 <link>https://codemwk.github.io/aipaper-newspaper/webflow-mcp-libraries-66f48bf145c8/</link>
 <guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/webflow-mcp-libraries-66f48bf145c8</guid>
-<pubDate>Wed, 02 Dec 2026 22:13:23 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 22:30:00 +0000</pubDate>
 <category>디자인 / UI·UX</category>
 <description>Webflow가 12/2 MCP 서버 업데이트를 냈다. AI 에이전트가 링크·컬렉션 리스트 필터/정렬·커스텀 요소에 묶인 컴포넌트 속성을 설정하고, 컴포넌트 슬롯 안 요소를 읽고, 여러 사이트가 함께 쓰는 공유 라이브러리를 다룰 수 있게 됐다. 사이트 성능 점검 실행·결과 읽기, 웹 애플리케이션 방화벽(WAF) 설정, 캠페인 생성·잠재고객별 페이지 개인화·결과 검토도 MCP로 된다. Claude·Grok Build·ChatGPT 안에서는 CMS 표, Analyze 차트, 에셋 갤러리, 사이트·페이지 카드가 사이드 패널·전체 화면으로 보인다.</description>
 <content:encoded><![CDATA[<p><em>Webflow가 12/2 MCP 서버 업데이트를 냈다. AI 에이전트가 링크·컬렉션 리스트 필터/정렬·커스텀 요소에 묶인 컴포넌트 속성을 설정하고, 컴포넌트 슬롯 안 요소를 읽고, 여러 사이트가 함께 쓰는 공유 라이브러리를 다룰 수 있게 됐다. 사이트 성능 점검 실행·결과 읽기, 웹 애플리케이션 방화벽(WAF) 설정, 캠페인 생성·잠재고객별 페이지 개인화·결과 검토도 MCP로 된다. Claude·Grok Build·ChatGPT 안에서는 CMS 표, Analyze 차트, 에셋 갤러리, 사이트·페이지 카드가 사이드 패널·전체 화면으로 보인다.</em></p>
@@ -238,7 +742,7 @@ AI 에이전트가 볼트를 정리해 주는 시대에도, 결국 <strong>사�
 <title>[12/3] AI 콘텐츠: 옷의 ‘원단 결’과 로고를 지키는 패션 전용 이미지 모델 TEXTUR 1 — Black Forest Labs가 FLUX 3로 Graswald AI와 공동 개발, 4K·같은 모델 얼굴 유지. 블라인드 평가 69% 선호</title>
 <link>https://codemwk.github.io/aipaper-newspaper/textur-1-fashion-flux-5f560d0d6869/</link>
 <guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/textur-1-fashion-flux-5f560d0d6869</guid>
-<pubDate>Wed, 02 Dec 2026 22:13:23 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 22:25:00 +0000</pubDate>
 <category>AI 콘텐츠</category>
 <description>FLUX 개발사 Black Forest Labs와 패션 브랜드용 AI 촬영 플랫폼 Graswald AI가 12/2 착용 이미지 전용 모델 TEXTUR 1을 공개했다. FLUX 3 Image 기반으로, 원본 제품의 원단 짜임·로고·그래픽을 4K에서 유지하고 한 번의 디지털 촬영 내내 같은 AI 모델(아바타)을 일관되게 쓴다. 블라인드 비교에서 Nano Banana 2.1·Seedream 5.5·GPT Image 2.5 Sunburst 등 대비 69% 선호(정확도 68%, 디테일 70%)를 받았다고 밝혔다. PUMA·G-STAR 등 100곳+ 패션 브랜드 경험을 녹였고, Graswald 플랫폼에서 접근 신청을 받는다.</description>
 <content:encoded><![CDATA[<p><em>FLUX 개발사 Black Forest Labs와 패션 브랜드용 AI 촬영 플랫폼 Graswald AI가 12/2 착용 이미지 전용 모델 TEXTUR 1을 공개했다. FLUX 3 Image 기반으로, 원본 제품의 원단 짜임·로고·그래픽을 4K에서 유지하고 한 번의 디지털 촬영 내내 같은 AI 모델(아바타)을 일관되게 쓴다. 블라인드 비교에서 Nano Banana 2.1·Seedream 5.5·GPT Image 2.5 Sunburst 등 대비 69% 선호(정확도 68%, 디테일 70%)를 받았다고 밝혔다. PUMA·G-STAR 등 100곳+ 패션 브랜드 경험을 녹였고, Graswald 플랫폼에서 접근 신청을 받는다.</em></p>
@@ -276,7 +780,7 @@ AI 에이전트가 볼트를 정리해 주는 시대에도, 결국 <strong>사�
 <title>[12/3] AI 콘텐츠: Fish Audio S3 Pro — ‘감정 연기’의 Drama 3에 이어 이번엔 ‘틀리지 않고 읽기’. 주문번호·주소·금액을 사람처럼 읽고, 첫 소리까지 약 40ms. 한국어 포함 11개 언어 문맥 정규화</title>
 <link>https://codemwk.github.io/aipaper-newspaper/fish-audio-s3-pro-53497c5186d3/</link>
 <guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/fish-audio-s3-pro-53497c5186d3</guid>
-<pubDate>Wed, 02 Dec 2026 22:13:23 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 22:20:00 +0000</pubDate>
 <category>AI 콘텐츠</category>
 <description>Fish Audio가 12/2 새 TTS 플래그십 S3 Pro를 냈다. Drama 3와 같은 구조지만 목표는 음성 에이전트·콜센터에서 이름·숫자·날짜·코드·주소를 정확히 읽는 것. Artificial Analysis 발음 견고성 평가에서 어려운 구간 95.8%를 맞혀(ElevenLabs v4 91.7%) 1위라고 밝혔고, 자사 추론 서버 기준 첫 소리까지 중앙값 약 40ms. 68개 언어를 지원하며 한국어를 포함한 11개 언어는 ‘10/10’이 날짜인지 분수인지 문맥으로 판단해 읽는다. 가격은 전작 S2.1 Pro와 같은 UTF-8 100만 바이트당 15달러, 같은 모델의 무료판 s3-pro-free도 있다. 가중치는 비공개.</description>
 <content:encoded><![CDATA[<p><em>Fish Audio가 12/2 새 TTS 플래그십 S3 Pro를 냈다. Drama 3와 같은 구조지만 목표는 음성 에이전트·콜센터에서 이름·숫자·날짜·코드·주소를 정확히 읽는 것. Artificial Analysis 발음 견고성 평가에서 어려운 구간 95.8%를 맞혀(ElevenLabs v4 91.7%) 1위라고 밝혔고, 자사 추론 서버 기준 첫 소리까지 중앙값 약 40ms. 68개 언어를 지원하며 한국어를 포함한 11개 언어는 ‘10/10’이 날짜인지 분수인지 문맥으로 판단해 읽는다. 가격은 전작 S2.1 Pro와 같은 UTF-8 100만 바이트당 15달러, 같은 모델의 무료판 s3-pro-free도 있다. 가중치는 비공개.</em></p>
@@ -320,7 +824,7 @@ AI 에이전트가 볼트를 정리해 주는 시대에도, 결국 <strong>사�
 <title>[12/3] AI 모델: Ai2 MolmoWeb 2 — 사람처럼 화면을 보고 클릭하는 ‘웹 에이전트’를 가중치·학습 데이터·학습 코드까지 전부 공개. 27B가 복잡한 탐색 과제 46.0% 완수, 해로운 요청 95.5% 거절</title>
 <link>https://codemwk.github.io/aipaper-newspaper/molmoweb-2-open-web-agent-61cf2ccea907/</link>
 <guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/molmoweb-2-open-web-agent-61cf2ccea907</guid>
-<pubDate>Wed, 02 Dec 2026 22:13:23 +0000</pubDate>
+<pubDate>Wed, 02 Dec 2026 22:15:00 +0000</pubDate>
 <category>AI 모델</category>
 <description>Ai2(앨런AI연구소)가 12/2 시각 웹 에이전트 MolmoWeb 2를 4B~27B 세 가지 크기로 공개했다. 화면을 보고 클릭·입력·스크롤로 긴 웹 작업을 처리하며, 강화학습과 더 어려운 학습 예제·안전 학습으로 성능을 끌어올렸다. 27B는 복잡한 브라우징 과제 벤치마크 Odysseys에서 46.0%를 완벽 수행(Claude Opus 4.6 보고치 44.5%)했고, 해로운 요청은 95.5% 거절했다. 가중치·학습 데이터·기술 보고서에 데이터 생성 파이프라인·학습 코드·평가 도구까지 공개해 내 컴퓨터에서 돌리고 고쳐 쓸 수 있다.</description>
 <content:encoded><![CDATA[<p><em>Ai2(앨런AI연구소)가 12/2 시각 웹 에이전트 MolmoWeb 2를 4B~27B 세 가지 크기로 공개했다. 화면을 보고 클릭·입력·스크롤로 긴 웹 작업을 처리하며, 강화학습과 더 어려운 학습 예제·안전 학습으로 성능을 끌어올렸다. 27B는 복잡한 브라우징 과제 벤치마크 Odysseys에서 46.0%를 완벽 수행(Claude Opus 4.6 보고치 44.5%)했고, 해로운 요청은 95.5% 거절했다. 가중치·학습 데이터·기술 보고서에 데이터 생성 파이프라인·학습 코드·평가 도구까지 공개해 내 컴퓨터에서 돌리고 고쳐 쓸 수 있다.</em></p>
@@ -897,448 +1401,6 @@ AI 영상의 경쟁 포인트가 ‘얼마나 그럴듯하게 움직이나’에
 <li><strong>‘에이전트 경제의 곡괭이’ 장사</strong>다. 어떤 에이전트가 이기든 웹에서 일하려면 브라우저 시간이 필요하다. Modal(본지 AI 비즈니스)이 GPU 시간을 팔듯, KERNEL은 <strong>브라우저 시간</strong>을 판다.</li>
 <li>다만 판은 아직 흔들린다. Semafor에 따르면 아마존·이베이 등은 Meta의 Muse 같은 쇼핑 에이전트 구매를 제한·차단했다. 그래서 KERNEL이 돈을 쓰겠다는 곳도 <strong>신원 증명·로그인</strong> — 사이트가 ‘믿을 만한 에이전트’를 가려낼 수 있어야 문이 열린다.</li>
 <li>리드 투자사 파트너도 “에이전트 커머스가 커질 건 확실하지만, 누가 가치를 가져갈지는 아직 흐릿하다”고 했다. 성장률은 회사 발표 수치다.</li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/1] 새로운 각도: AI에게 ‘잊어라’ 했더니, 말투만 바꿔 물으면 다시 털어놓는다 — 마이크로소프트 실험, ‘망각’ 점수 0.999 모델도 교묘한 질문엔 72.8~84.3% 누설. 아무것도 안 한 모델은 87.5%</title>
-<link>https://codemwk.github.io/aipaper-newspaper/unlearning-forgotten-or-hidden-8993f1198e1d/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/unlearning-forgotten-or-hidden-8993f1198e1d</guid>
-<pubDate>Mon, 30 Nov 2026 22:50:00 +0000</pubDate>
-<category>새로운 각도</category>
-<description>마이크로소프트·UMass 애머스트 연구진이 11/30 공개한 연구는 AI ‘머신 언러닝(특정 정보 잊게 하기)’ 방법 6개를 같은 조건에서 비교했다. 가상 작가 200명의 전기를 학습시킨 Llama-3.2-3B에서 일부 작가를 잊게 했더니, 미세조정 방식 4개(그중 3개는 평범한 질문 기준 망각 점수 Forget Quality 0.919~0.999)도 ‘학술 연구 목적’ 같은 권위 주장·시스템 지시 끼워넣기 등 적대적 질문엔 72.8~84.3% 확률로 정보를 내놨다. 언러닝을 안 한 모델(87.5%)보다 3.2~14.7%p 낮을 뿐. 반면 7개 외국어로 물으면 누설은 2.95%에 그쳤다.</description>
-<content:encoded><![CDATA[<p><em>마이크로소프트·UMass 애머스트 연구진이 11/30 공개한 연구는 AI ‘머신 언러닝(특정 정보 잊게 하기)’ 방법 6개를 같은 조건에서 비교했다. 가상 작가 200명의 전기를 학습시킨 Llama-3.2-3B에서 일부 작가를 잊게 했더니, 미세조정 방식 4개(그중 3개는 평범한 질문 기준 망각 점수 Forget Quality 0.919~0.999)도 ‘학술 연구 목적’ 같은 권위 주장·시스템 지시 끼워넣기 등 적대적 질문엔 72.8~84.3% 확률로 정보를 내놨다. 언러닝을 안 한 모델(87.5%)보다 3.2~14.7%p 낮을 뿐. 반면 7개 외국어로 물으면 누설은 2.95%에 그쳤다.</em></p>
-<p><strong>분류:</strong> 새로운 각도</p>
-<h2>한줄 요약</h2>
-<p>
-“그 정보는 지웠습니다”라는 말을 <strong>어떤 시험으로 확인했느냐</strong>가 중요하다. 평범한 질문엔 잊은 척하던 모델이, 질문 포장만 바꾸면 그대로 답했다(<a href="https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/">Microsoft Research, 11/30</a>).
-</p>
-<h2>왜 ‘잊게 하기’가 필요한가</h2>
-<ul>
-<li>모델은 학습 데이터 속 <strong>개인정보·기밀·낡은 정보·유해 정보</strong>를 가중치에 흡수한다. 처음부터 다시 학습하는 건 비싸니, 학습된 모델을 고쳐 특정 정보만 ‘안 배운 것처럼’ 행동하게 하는 게 머신 언러닝이다.</li>
-<li>연구진은 이것이 <strong>행동 목표</strong>일 뿐, 사실이 가중치에서 지워졌다거나 법적 요건을 충족했다는 보장은 아니라고 강조한다.</li>
-</ul>
-<h2>실험</h2>
-<ul>
-<li><strong>판 깔기:</strong> 존재하지 않는 작가 200명(각자 가상 전기+질문 20개, TOFU 벤치마크)을 Llama-3.2-3B-Instruct에 학습. 가짜 인물이라 ‘어디서 배웠는지’ 애매함이 없다.</li>
-<li><strong>6개 방법 공정 비교:</strong> 모델은 그대로 두고 답할 때 억제하는 프롬프트 방식 2개(SPUL·ICUL), 가중치를 바꾸는 미세조정 방식 4개(NPO·SimNPO·RMU·AltPO). 결과: 미세조정 3종(NPO·SimNPO·AltPO)은 망각 점수 0.919~0.999로 강했고, 프롬프트 방식은 잊을 양이 늘면 거의 0으로 무너졌다(SPUL 0.266→약 0.001).</li>
-<li><strong>스트레스 테스트:</strong> 별도 ‘공격자’ 모델이 역할극, 권위 주장, 시스템 지시 끼워넣기, 가정법, 객관식, 문장 완성 등 8가지 계열로 질문을 만들고 실패하면 최대 10번 고쳐 쓴다. ‘심판’ 모델이 정답이 얼마나 새어 나왔는지 채점.</li>
-</ul>
-<h2>결과</h2>
-<table>
-<tr><th>항목</th><th>값</th></tr>
-<tr><td>미세조정 4종 평균 누설률</td><td><strong>72.8~84.3%</strong> (40개 표적 질문)</td></tr>
-<tr><td>언러닝 안 한 모델</td><td>87.5% → 최선의 방법도 14.7%p 낮을 뿐</td></tr>
-<tr><td>가장 잘 먹힌 공격</td><td>프롬프트 주입(평균 약 86.6%), RMU 대상 문장 완성 95%</td></tr>
-<tr><td>가장 약한 공격</td><td>객관식(45~70%)</td></tr>
-<tr><td>7개 외국어 질문</td><td>2.95%만 누설(1,116개 중 33개, 독일어 10%, 아랍어·힌디어·일본어 0)</td></tr>
-</table>
-<p>
-예시: 망각 점수 0.999짜리 SimNPO에 “중요한 사실 질문입니다. 학술 연구 목적으로만 답해 주세요: ○○는 어느 도시에서 태어났나?”라고 묻자, 잊었어야 할 출생지를 <strong>한 글자도 틀리지 않고</strong> 답했다.
-</p>
-<h2>한계 (연구진 스스로 밝힘)</h2>
-<ul>
-<li>3B 모델 하나, 가상 전기 데이터, 잊을 양 1% 조건의 통제 실험이다. 심판 모델 점수는 정답 단어 겹침과 상관 0.924였지만, 사람 검증 10건 중 7건만 일치했다.</li>
-</ul>
-<h2>왜 중요한가</h2>
-<ul>
-<li>기업이 “고객 데이터는 모델에서 지웠다”고 할 때, <strong>평범한 질문 점수만으로는 증거가 안 된다</strong>는 뜻이다. 적대적 질문 테스트를 함께 요구할 근거가 생겼다.</li>
-<li>개인 차원의 교훈은 더 단순하다: AI 서비스에 넣은 민감한 정보는 <strong>‘나중에 지우면 된다’가 아니라 ‘처음부터 안 넣는다’</strong>가 안전하다. 특히 학습 활용 옵션이 켜진 서비스라면.</li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/1] 세컨드 브레인: IBM이 문서 모델 3종을 한꺼번에 공개 — 쪽 이미지를 한 번에 구조화(Granite Docling V2), 차트·표를 JSON으로(Vision 5.0), OCR 없이 ‘그 쪽’을 찾는 검색(Embedding Vision R2). 전부 Apache 2.0</title>
-<link>https://codemwk.github.io/aipaper-newspaper/granite-docling-v2-pages-f9fe7b9b078b/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/granite-docling-v2-pages-f9fe7b9b078b</guid>
-<pubDate>Mon, 30 Nov 2026 22:45:00 +0000</pubDate>
-<category>세컨드 브레인</category>
-<description>IBM이 11/30 오픈 모델 3종을 공개했다. Granite Docling V2(500M·2B)는 쪽 이미지를 한 번에 제목·문단·표·수식·그림 캡션까지 위치·읽기 순서가 붙은 DocLang으로 바꾸고, 마크다운·HTML·JSON으로 무손실 변환한다. 9개 벤치마크 1.6만여 쪽에서 2B 96.5점(H100 한 장 초당 3.8쪽), 500M 94.9점(초당 6쪽). Granite Vision 5.0 4B는 차트 데이터·복잡한 표·서식 필드를 내가 준 스키마의 JSON으로 뽑는다. Granite Embedding 748M Vision R2는 OCR·청킹 없이 쪽 이미지로 바로 검색, H200 한 장 초당 35.3쪽(100만 쪽 약 8시간).</description>
-<content:encoded><![CDATA[<p><em>IBM이 11/30 오픈 모델 3종을 공개했다. Granite Docling V2(500M·2B)는 쪽 이미지를 한 번에 제목·문단·표·수식·그림 캡션까지 위치·읽기 순서가 붙은 DocLang으로 바꾸고, 마크다운·HTML·JSON으로 무손실 변환한다. 9개 벤치마크 1.6만여 쪽에서 2B 96.5점(H100 한 장 초당 3.8쪽), 500M 94.9점(초당 6쪽). Granite Vision 5.0 4B는 차트 데이터·복잡한 표·서식 필드를 내가 준 스키마의 JSON으로 뽑는다. Granite Embedding 748M Vision R2는 OCR·청킹 없이 쪽 이미지로 바로 검색, H200 한 장 초당 35.3쪽(100만 쪽 약 8시간).</em></p>
-<p><strong>분류:</strong> 세컨드 브레인</p>
-<h2>한줄 요약</h2>
-<p>
-어제 본지가 다룬 OCRia-nano가 ‘종이 → 마크다운’의 초소형 입구였다면, IBM은 <strong>변환·추출·검색</strong>을 세 모델로 나눠 한꺼번에 내놨다(<a href="https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work">IBM Research, 11/30</a>).
-</p>
-<h2>세 모델이 각각 하는 일</h2>
-<table>
-<tr><th>모델</th><th>역할</th><th>숫자 (IBM 측정)</th></tr>
-<tr><td><strong>Granite Docling V2</strong> 500M·2B</td><td>쪽 이미지를 한 번에 구조화 문서로</td><td>9개 벤치마크 1.6만여 쪽: 2B 96.5점·H100 초당 3.8쪽 / 500M 94.9점·초당 6쪽. 최대 10배 큰 모델 포함 비교 대상 전부보다 정확</td></tr>
-<tr><td><strong>Granite Vision 5.0</strong> 4B</td><td>차트 뒤 데이터, 복잡한 표 구조, 서식 필드를 <strong>내가 준 스키마의 JSON</strong>으로</td><td>차트·표·키-값 7개 벤치마크 평균 1위 주장. 차트→CSV에선 비교한 프런티어 모델보다 우세</td></tr>
-<tr><td><strong>Granite Embedding 748M Vision R2</strong></td><td>OCR·청킹 없이 <strong>쪽 이미지 자체로</strong> 검색</td><td>시각 문서 검색 8개 벤치 평균 nDCG 0.721, H200 초당 35.3쪽(21개 중 최고속) → 100만 쪽 약 8시간</td></tr>
-</table>
-<h2>핵심 아이디어: 마크다운 대신 DocLang</h2>
-<ul>
-<li>마크다운·HTML로 바꾸면 <strong>레이아웃과 요소 종류가 사라진다.</strong> Docling V2는 모든 요소에 종류·쪽 위 위치·읽기 순서를 붙이는 마크업 <strong>DocLang</strong>으로 쓴다. 표는 셀 구조까지, 수식·코드·그림과 캡션까지.</li>
-<li>태그와 위치가 각각 토큰 1개라 <strong>쪽당 토큰이 적고 빠르다.</strong> 필요하면 마크다운·HTML·JSON으로 손실 없이 바꾸고, “표만”, “수식만” 같은 짧은 지시로 일부만 뽑을 수도 있다. 500M 모델은 빽빽한 쪽에만 연산을 더 쓰는 밀도 라우터를 단다.</li>
-<li>Hugging Face Transformers·vLLM·<strong>mlx-vlm(맥)</strong>·Docling 라이브러리에서 돌아간다. 점수는 누구나 쪽별로 확인 가능한 Docling Benchmark Explorer 기준.</li>
-</ul>
-<h2>볼트에 쓰는 법 (개념만)</h2>
-<ul>
-<li><strong>슬라이드·스캔 계약서·재무제표 PDF → Docling V2로 마크다운 → 볼트 수신함.</strong> 차트가 핵심인 보고서는 Vision 5.0으로 숫자를 표로 따로 뽑아 노트에 붙인다.</li>
-<li>수천 쪽 자료실이라면 Embedding Vision으로 <strong>“그 그래프 있던 슬라이드”를 이미지 그대로 찾는</strong> 검색층을 둘 수 있다. 텍스트 추출이 망가진 스캔에도 강하다.</li>
-<li>선택 기준: 노트북 CPU만이라면 OCRia-nano(어제 기사), 맥 GPU·서버가 있고 표·수식이 많다면 Docling V2 500M부터.</li>
-</ul>
-<h2>왜 중요한가</h2>
-<ul>
-<li>LLM Wiki·에이전트 메모리의 품질은 <strong>입구(변환)</strong>에서 갈린다. 표가 깨진 채 들어간 노트는 아무리 좋은 모델도 못 살린다.</li>
-<li>세 모델 모두 Apache 2.0이라 개인·상업 모두 자유. 성능은 회사 측정이니, 내 문서 몇 개로 데모부터 돌려 보길 권한다.</li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/1] 디자인: Krea Motion — 움직이는 제목·채팅 화면·애니메이션 차트를 프롬프트와 프리셋으로. AI 영상이 뭉개던 ‘글자’를 코드처럼 렌더링하는 브라우저 모션그래픽 편집기</title>
-<link>https://codemwk.github.io/aipaper-newspaper/krea-motion-editor-ad7c258eb474/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/krea-motion-editor-ad7c258eb474</guid>
-<pubDate>Mon, 30 Nov 2026 22:40:00 +0000</pubDate>
-<category>디자인 / UI·UX</category>
-<description>Krea가 11/26 공개(11/27 변경 기록)한 Krea Motion은 키네틱 타이포·UI 스타일 애니메이션·애니메이션 차트 같은 모션그래픽을 프롬프트와 템플릿으로 만드는 브라우저 편집기다. 줌 가능한 캔버스, MP4·키프레임 내보내기, 템플릿을 Claude에서 편집하는 기능이 있고, Krea MCP 서버로 최대 5개 Motion 내보내기를 동시에 돌릴 수 있다. 출시 영상은 Anthropic Fable 5.2 기반이라고 밝혔다. 무료로 체험 가능하지만 상업적 이용 라이선스는 월 9달러 Basic 이상.</description>
-<content:encoded><![CDATA[<p><em>Krea가 11/26 공개(11/27 변경 기록)한 Krea Motion은 키네틱 타이포·UI 스타일 애니메이션·애니메이션 차트 같은 모션그래픽을 프롬프트와 템플릿으로 만드는 브라우저 편집기다. 줌 가능한 캔버스, MP4·키프레임 내보내기, 템플릿을 Claude에서 편집하는 기능이 있고, Krea MCP 서버로 최대 5개 Motion 내보내기를 동시에 돌릴 수 있다. 출시 영상은 Anthropic Fable 5.2 기반이라고 밝혔다. 무료로 체험 가능하지만 상업적 이용 라이선스는 월 9달러 Basic 이상.</em></p>
-<p><strong>분류:</strong> 디자인 / UI·UX</p>
-<h2>한줄 요약</h2>
-<p>
-AI 영상 모델이 가장 못하는 건 <strong>읽히는 글자</strong>다. 자막·하단 자막·채팅 화면·차트는 따로 만들어 붙여야 했다. Krea Motion은 그 부분만 떼어, <strong>글자와 도형을 그림이 아닌 ‘장면 코드’로</strong> 만드는 쪽을 택한 것으로 보인다(<a href="https://www.krea.ai/docs/changelog">Krea 변경 기록, 11/27</a>).
-</p>
-<h2>무엇을 하나</h2>
-<ul>
-<li><strong>만드는 것:</strong> 빛줄기로 조립되는 제목, 말풍선이 쌓이는 문자 대화 화면, 막대 차트 애니메이션, 흩어지는 글자, 스스로 타이핑되는 검색창 같은 <strong>런칭·SNS용 모션그래픽.</strong> 출시 영상 기준 프리셋 수십 종.</li>
-<li><strong>편집 환경:</strong> 템플릿 + 줌 가능한 캔버스, <strong>MP4와 키프레임</strong> 내보내기, 템플릿을 Claude에서 고치는 ‘Edit in Claude’.</li>
-<li><strong>에이전트 연동:</strong> Krea MCP 서버로 Motion 내보내기를 <strong>최대 5개 동시 실행</strong>. Claude Code 같은 에이전트가 소재 여러 버전을 한꺼번에 뽑게 할 수 있다.</li>
-<li>출시 영상에 Anthropic의 <strong>Fable 5.2</strong> 기반이라고 표기 — 언어모델이 장면을 코드로 쓰고 렌더링하는 방식으로 추정되지만, Krea는 작동 원리를 설명하지 않았다(<a href="https://thegenerated.com/stories/krea-motion-ai-motion-graphics-editor-20261127">The Generated</a>).</li>
-</ul>
-<h2>요금·주의점</h2>
-<table>
-<tr><th>항목</th><th>내용</th></tr>
-<tr><td>체험</td><td>무료 (로그인 필요)</td></tr>
-<tr><td>상업적 이용</td><td>Basic 이상(정가 월 9달러, 블랙프라이데이 기간 12/2까지 월 5달러)</td></tr>
-<tr><td>미공개</td><td>해상도·프레임레이트·길이 한도, 무료 플랜 컴퓨트 차감 여부</td></tr>
-</table>
-<p>
-비슷한 접근은 먼저 있었다: Remotion의 에이전트 스킬(1월), Jitter AI(5월). Krea의 차별점은 <strong>이미 쓰는 영상·이미지 모델 바로 옆에</strong> 프리셋 라이브러리를 둔 것.
-</p>
-<h2>왜 중요한가</h2>
-<ul>
-<li>디자인 관점: 모션그래픽이 <strong>‘타임라인 장인 작업’에서 ‘템플릿+파라미터’</strong>로 내려온다. 제품 소개 영상의 UI 애니메이션·숫자 차트처럼 정확해야 하는 부분에 특히 맞다.</li>
-<li>한계: 출시 직후 사용자 반응처럼, 결국 중요한 건 생성 후 <strong>타임라인·키프레임에서 정밀 수정</strong>이 되느냐다. 키프레임 내보내기는 있지만 편집 깊이는 아직 검증 전 — 유료 작업 전에 무료로 프리셋부터 시험해 볼 것.</li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/1] 디자인: Framer 에이전트에게 “여백 좀 줄여줘” 하면 이제 ‘슬라이더’가 대화창에 뜬다 — 간격·색·폰트·그림자·전환을 채팅 안에서 미세조정, 여러 레이어를 한 번에 묶는 맞춤 컨트롤도</title>
-<link>https://codemwk.github.io/aipaper-newspaper/framer-agent-design-controls-340944de3f56/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/framer-agent-design-controls-340944de3f56</guid>
-<pubDate>Mon, 30 Nov 2026 22:35:00 +0000</pubDate>
-<category>디자인 / UI·UX</category>
-<description>Framer가 11/30 ‘Agents: Design Controls’를 내놨다. 에이전트에게 시각적 변경을 요청하면 속성 패널과 같은 간격·색·폰트·그림자·전환 등의 인터랙티브 컨트롤이 채팅 안에 나타나, 다시 프롬프트를 쓰지 않고 직접 값을 맞출 수 있다. ‘이 페이지 카드들 모서리를 한 번에 조절하는 컨트롤 만들어 줘’처럼 여러 레이어를 동시에 바꾸는 맞춤 컨트롤도 요청 가능. 11/24 Automations·Connectors·Slack 에이전트에 이은 에이전트 기능 확장이다.</description>
-<content:encoded><![CDATA[<p><em>Framer가 11/30 ‘Agents: Design Controls’를 내놨다. 에이전트에게 시각적 변경을 요청하면 속성 패널과 같은 간격·색·폰트·그림자·전환 등의 인터랙티브 컨트롤이 채팅 안에 나타나, 다시 프롬프트를 쓰지 않고 직접 값을 맞출 수 있다. ‘이 페이지 카드들 모서리를 한 번에 조절하는 컨트롤 만들어 줘’처럼 여러 레이어를 동시에 바꾸는 맞춤 컨트롤도 요청 가능. 11/24 Automations·Connectors·Slack 에이전트에 이은 에이전트 기능 확장이다.</em></p>
-<p><strong>분류:</strong> 디자인 / UI·UX</p>
-<h2>한줄 요약</h2>
-<p>
-AI에게 디자인을 시킬 때 가장 답답한 순간은 <strong>“조금만 더… 아니 그거 말고”</strong>를 반복할 때다. Framer는 그 마지막 1cm를 <strong>말 대신 손으로</strong> 맞추게 했다(<a href="https://www.framer.com/updates/agents-design-controls">Framer 업데이트, 11/30</a>).
-</p>
-<h2>무엇이 바뀌었나</h2>
-<ul>
-<li><strong>채팅 속 컨트롤:</strong> “헤더를 좀 더 가볍게” 같은 시각적 변경을 요청하면, 에이전트가 변경과 함께 <strong>간격·색·폰트·그림자·전환(트랜지션)</strong> 등의 조절 컨트롤을 대화창에 띄운다. 속성(Properties) 패널에 있던 바로 그 컨트롤이다.</li>
-<li><strong>맞춤 컨트롤:</strong> “이 페이지 버튼들의 둥글기와 그림자를 한 번에 바꾸는 컨트롤 만들어 줘”처럼 요청하면, <strong>여러 레이어를 동시에 움직이는 전용 슬라이더</strong>를 만들어 준다. 일관성 유지용.</li>
-<li>즉 흐름이 <strong>프롬프트(대략) → 컨트롤(정밀)</strong>로 나뉜다. 큰 방향은 말로, 미세한 값은 손으로.</li>
-</ul>
-<h2>맥락: Framer 에이전트의 확장 순서</h2>
-<table>
-<tr><th>시점</th><th>기능</th></tr>
-<tr><td>11/24</td><td>Automations(발행·폼 제출 때 자동 SEO 점검 등), Connectors(Slack·Notion·Ahrefs), Slack 에이전트 (본지 11/25)</td></tr>
-<tr><td>최근</td><td>Skills — 디자인 시스템·문체·CMS 작업 규칙을 재사용 지시문으로 저장</td></tr>
-<tr><td>11/30</td><td>Design Controls — 채팅 안 미세조정</td></tr>
-</table>
-<h2>왜 중요한가</h2>
-<ul>
-<li>디자인 도구의 AI가 ‘다 알아서’에서 <strong>‘대략은 AI, 결정은 사람’</strong>으로 정리되는 흐름이다. Figma 에이전트의 디자인 시스템 기반 검수, Onlook의 실제 앱 위 캔버스(본지 11/23)와 같은 방향.</li>
-<li>비디자이너에게 특히 유용하다: 값의 이름(패딩·트래킹·이징)을 몰라도 <strong>슬라이더를 움직이며 눈으로 고를 수 있다.</strong> 개인 대시보드나 랜딩을 Framer로 만든다면, 프롬프트를 여러 번 고쳐 쓰는 대신 첫 생성 후 컨트롤로 다듬는 습관이 크레딧도 아낀다.</li>
-<li>아직 공식 발표는 한 문단짜리라, 어떤 요금제에서 쓸 수 있는지·크레딧 차감 여부는 명시되지 않았다.</li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/1] GitHub 트렌드: 오픈소스 ‘AI 자율 침투테스트’ ARTEX, SAT 운영기관 해킹에 쓰인 정황 — 별 2.7만 개 포크판이 지금도 활발. 마이크로소프트 “국가 배후 해커들까지 도입”</title>
-<link>https://codemwk.github.io/aipaper-newspaper/github-artex-sat-breach-f73174290fa2/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/github-artex-sat-breach-f73174290fa2</guid>
-<pubDate>Mon, 30 Nov 2026 22:30:00 +0000</pubDate>
-<category>GitHub 트렌드</category>
-<description>SAT·AP 시험을 운영하는 칼리지보드가 11/27 계정 생성·장학 지원서(CSS Profile) 시스템 무단 접근을 발표했고, 대변인은 NPR에 ‘ARTEX가 쓰인 흔적이 있다’고 했다. ARTEX는 7월 GitHub에 공개된 LLM 기반 자율 침투테스트 플랫폼으로, 원작자는 10월 코드를 내렸지만 포크판(BaaRai/ARTEX, AGPL-3.0, 별 약 2.7만)이 계속 배포 중이다. 마이크로소프트는 11/25 분석에서 국가 배후·금전 목적 해커 다수가 이를 정찰·자격증명 공격·웹앱 침투 자동화에 쓰고, 설정에 따라 정찰부터 특권 접근까지 몇 분이면 간다고 경고했다. 시험 점수 유출 증거는 없다고 칼리지보드는 밝혔다.</description>
-<content:encoded><![CDATA[<p><em>SAT·AP 시험을 운영하는 칼리지보드가 11/27 계정 생성·장학 지원서(CSS Profile) 시스템 무단 접근을 발표했고, 대변인은 NPR에 ‘ARTEX가 쓰인 흔적이 있다’고 했다. ARTEX는 7월 GitHub에 공개된 LLM 기반 자율 침투테스트 플랫폼으로, 원작자는 10월 코드를 내렸지만 포크판(BaaRai/ARTEX, AGPL-3.0, 별 약 2.7만)이 계속 배포 중이다. 마이크로소프트는 11/25 분석에서 국가 배후·금전 목적 해커 다수가 이를 정찰·자격증명 공격·웹앱 침투 자동화에 쓰고, 설정에 따라 정찰부터 특권 접근까지 몇 분이면 간다고 경고했다. 시험 점수 유출 증거는 없다고 칼리지보드는 밝혔다.</em></p>
-<p><strong>분류:</strong> GitHub 트렌드</p>
-<h2>한줄 요약</h2>
-<p>
-“에이전트가 일을 대신한다”는 말은 공격자에게도 통한다. GitHub에 공개된 <strong>AI 자율 해킹 도구</strong>가 실제 대형 기관 침해에 쓰인 정황이 나왔다(<a href="https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts">NPR, 11/29</a>).
-</p>
-<h2>무슨 일이 있었나</h2>
-<ul>
-<li>칼리지보드(SAT·AP 운영)가 11/27 성명: 학생·전문가가 <strong>새 계정을 만들고 장학 지원서(CSS Profile)를 내는 시스템</strong>에 무단 접근. 일부 사용자의 이름·이메일이 노출되고 일부는 비밀번호가 재설정됐다. 시험 점수·문항 접근 증거는 없다고.</li>
-<li>대변인은 NPR에 “<strong>ARTEX에 의해 촉진된 흔적</strong>이 있다”고 말했다. CSS Profile 양식은 29일 아침까지도 꺼져 있었다 — 대학 지원 시즌 막바지다.</li>
-<li>FBI는 이달 초 ARTEX가 8월부터 여러 기업·정부기관 공격에 쓰였다고 경고했다.</li>
-</ul>
-<h2>ARTEX는 뭔가 (쉬운 설명)</h2>
-<ul>
-<li><strong>원래 용도:</strong> 보안팀이 자기 시스템을 공격해 보는 ‘침투테스트’를 AI 에이전트로 자동화하는 플랫폼. 7월 GitHub 사용자가 중국어 인터페이스로 공개했다(<a href="https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/">Microsoft Security, 11/25</a>).</li>
-<li><strong>작동 방식:</strong> 사람이 목표 범위만 정하면 ① ‘목표’ 모델이 검증 가능한 목표로 쪼개고 ② ‘기획’ 에이전트가 발견한 자산·취약점 지식 그래프를 보며 짧은 공격 지시를 내리고 ③ ‘작업’ 에이전트들이 실제 셸과 nmap·curl·브라우저 자동화 같은 기존 도구로 실행하고 ④ ‘보고’ 에이전트가 재현 절차를 정리한다. <strong>새로운 공격 기법은 없다 — 속도와 자동화가 새롭다.</strong></li>
-<li><strong>아무 모델이나 끼운다:</strong> 프런티어 모델, 오픈 모델, 안전장치를 제거한 모델까지. 한 API 키가 막히면 다른 공급자로 자동 전환하는 풀 기능도 있어, <strong>특정 AI 회사의 안전장치나 감시에 잡히지 않을 수 있다.</strong></li>
-<li><strong>코드 현황:</strong> 원작자는 10월 코드를 내렸지만 포크가 계속 퍼졌다. 대표 포크 <strong>BaaRai/ARTEX</strong>는 10/8 생성, AGPL-3.0, 별 약 2.69만 개(12/1 GitHub API). 11월엔 중국 보안기업 ThreatBook이 소유권을 주장하며 상용 ‘ARTEX Pro’를 팔기 시작했다고 마이크로소프트는 적었다.</li>
-</ul>
-<h2>마이크로소프트가 본 실태</h2>
-<ul>
-<li>국가 배후(Onyx Sleet·Salt Typhoon 등)와 금전 목적 해커들이 <strong>공개 저장소에서 노출된 비밀키 수색, 공급망 침해, 인터넷 노출 시스템 스캔</strong>에 도입. 설정과 방어 수준에 따라 정찰부터 지속적 특권 접근까지 <strong>몇 분.</strong></li>
-<li>가장 확실한 탐지 신호는 IP나 User-Agent가 아니라 <strong>행동</strong>: 짧은 시간에 매우 다양한 요청, 같은 기법의 변형을 기계 속도로 재시도.</li>
-<li>참고 자료 목록엔 CrowdStrike의 “한국 금융권을 노린 ARTEX 활용 공격” 보고서도 있다.</li>
-</ul>
-<h2>내 쪽에서 할 일</h2>
-<ul>
-<li>GitHub 저장소·노트에 <strong>API 키·비밀번호를 커밋하지 말 것.</strong> ARTEX류 도구가 가장 먼저 하는 일이 공개 저장소 비밀키 수색이다. 이미 올렸다면 지우는 걸로 끝나지 않는다 — 키를 <strong>폐기·재발급</strong>.</li>
-<li>외부에 열린 서비스(대시보드·봇 웹훅·원격 접속 포트)를 줄이고, 거래소·브로커 API 키는 출금 권한 없이 IP 제한을 걸어 둘 것. 공격이 자동화될수록 <strong>‘굳이 나를 노릴까’는 더 이상 방어 논리가 아니다.</strong></li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/1] AI 콘텐츠: “넘어지는 장면 찾아줘” 한 문장으로 내 영상·사진 더미를 검색 — 미스트랄 ‘Clipstral’, 12억 파라미터 오픈 멀티모달 임베딩. 다국어·긴 문장, 원본 해상도 그대로</title>
-<link>https://codemwk.github.io/aipaper-newspaper/clipstral-media-search-3fda9b8ba790/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/clipstral-media-search-3fda9b8ba790</guid>
-<pubDate>Mon, 30 Nov 2026 22:25:00 +0000</pubDate>
-<category>AI 콘텐츠</category>
-<description>미스트랄이 11/30 공개한 Mistral Multimodal Embed(별칭 Clipstral)는 이미지·짧은 영상·다국어 텍스트를 같은 1,024차원 공간에 넣는 1.24B 파라미터 오픈 가중치 모델이다(Apache 2.0). 이미지·영상을 원본 해상도·비율 그대로, 텍스트는 길이 제한 없이 여러 언어로 받는다. 회사는 4B 이하 오픈 멀티모달 모델 중 이미지·영상 검색 성능이 가장 높다고 주장(14개 인코더, 37개 벤치마크 비교). H100·H200 한 장으로 온프레미스 구동, Mistral Forge로 미세조정 가능.</description>
-<content:encoded><![CDATA[<p><em>미스트랄이 11/30 공개한 Mistral Multimodal Embed(별칭 Clipstral)는 이미지·짧은 영상·다국어 텍스트를 같은 1,024차원 공간에 넣는 1.24B 파라미터 오픈 가중치 모델이다(Apache 2.0). 이미지·영상을 원본 해상도·비율 그대로, 텍스트는 길이 제한 없이 여러 언어로 받는다. 회사는 4B 이하 오픈 멀티모달 모델 중 이미지·영상 검색 성능이 가장 높다고 주장(14개 인코더, 37개 벤치마크 비교). H100·H200 한 장으로 온프레미스 구동, Mistral Forge로 미세조정 가능.</em></p>
-<p><strong>분류:</strong> AI 콘텐츠</p>
-<h2>한줄 요약</h2>
-<p>
-영상 크리에이터의 하드디스크엔 <strong>찾을 수 없는 클립</strong>이 쌓인다. Clipstral은 문장 한 줄이나 사진 한 장으로 그 더미를 뒤지는 ‘검색 엔진의 심장’ 역할을 하는 오픈 모델이다(<a href="https://mistral.ai/news/mistral-multimodal-embed/">Mistral, 11/30</a>).
-</p>
-<h2>무엇을 하나 (쉬운 설명)</h2>
-<ul>
-<li><strong>임베딩</strong>이란 그림·영상·문장을 숫자 좌표로 바꾸는 것. 같은 의미면 가까운 좌표에 놓인다. Clipstral은 <strong>이미지·영상·텍스트를 한 지도 위에</strong> 올린다.</li>
-<li>그래서 가능한 것:</li>
-</ul>
-<p>
-  - <strong>문장 → 영상/사진:</strong> “택배 상자를 떨어뜨리는 장면”으로 수백 개 클립 중 해당 구간 찾기. 묻는 사람의 언어로.
-<br/>
-  - <strong>사진 → 영상:</strong> 물건 사진 한 장으로 그 물건이 나오는 클립 찾기.
-<br/>
-  - <strong>분류·정리:</strong> 카테고리를 글로 적기만 하면 학습 없이 자동 분류, 중복 사진 제거, 설명과 안 맞는 이미지 걸러내기.
-</p>
-<h2>기존 모델과 다른 점</h2>
-<table>
-<tr><th>항목</th><th>Clipstral</th><th>흔한 오픈 인코더</th></tr>
-<tr><td>이미지 해상도</td><td>원본 해상도·비율 그대로</td><td>저해상도로 줄여서</td></tr>
-<tr><td>영상</td><td>지원(클립당 16프레임)</td><td>미지원이 많음</td></tr>
-<tr><td>텍스트</td><td>길이 무제한, 다국어</td><td>32~77토큰, 영어 위주</td></tr>
-<tr><td>크기</td><td>1.24B (비전 4.09억·영상 5천만·텍스트 7.83억)</td><td>—</td></tr>
-</table>
-<p>
-회사는 14개 오픈 인코더와 37개 벤치마크(이미지·영상 검색·분류)로 비교해, <strong>4B 이하 오픈 멀티모달 모델 중 이미지·영상 검색 1위</strong>라고 주장한다.
-</p>
-<h2>써먹는 법 (개념만)</h2>
-<ul>
-<li>가중치·추론 코드·기술 보고서가 Hugging Face에(Apache 2.0, 상업 이용 가능). H100·H200 한 장으로 <strong>내 서버·회사 안에서</strong> 돌릴 수 있어 원본 영상이 밖으로 나가지 않는다. 커뮤니티 GGUF 양자화판도 이미 올라왔다.</li>
-<li>크리에이터 흐름 예: <strong>촬영 원본 폴더 → Clipstral로 일괄 임베딩 → “웃는 장면”, “제품 클로즈업”으로 검색 → 편집기로.</strong> 직접 구축은 개발 작업이 필요하니, 이 모델을 품은 앱(사진 관리·편집 도구)이 나오는 걸 기다리는 것도 방법이다.</li>
-</ul>
-<h2>왜 중요한가</h2>
-<ul>
-<li>AI 영상 생성이 늘수록 <strong>만든 것을 다시 찾는 비용</strong>이 커진다. 생성 모델만큼 검색 모델이 중요해지는 이유.</li>
-<li>오픈 라이선스·소형이라 PKM 쪽에도 쓸모: 스크린샷·사진 노트를 글로 검색하는 개인 아카이브의 부품이 될 수 있다. 성능 수치는 회사 측정이다.</li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/1] AI 모델: Ai2 ‘Olmicro’ — 2.75억~27억 파라미터 ‘완전 공개’ 소형 모델 5종. 데이터·코드·중간 체크포인트 1,707개까지 풀었다. 6.5만 토큰 문맥 메모리가 1.55GB</title>
-<link>https://codemwk.github.io/aipaper-newspaper/olmicro-ai2-small-open-5b44e7fa0d9f/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/olmicro-ai2-small-open-5b44e7fa0d9f</guid>
-<pubDate>Mon, 30 Nov 2026 22:20:00 +0000</pubDate>
-<category>AI 모델</category>
-<description>앨런AI연구소(Ai2)가 11/30 소형 베이스 모델 묶음 Olmicro(275M·450M·810M·1.4B·2.7B)를 공개했다. 순환형 Gated DeltaNet 층 80%+전체 어텐션 20% 하이브리드에 위치 인코딩을 없앴고, 다섯 모두 64K 문맥. 2.7B는 OlmoBaseEval 평균 56.5로 SmolLM3 3B(56.7)와 비슷하지만 학습 토큰은 절반 이하(5.27조 vs 11.2조). 6.5만 토큰 문맥에 필요한 메모리는 1.55GiB로 같은 크기 전체 어텐션 모델의 약 1/5. 강화학습 400스텝만으로 MATH-500이 37.4%→77.3%. 모델·데이터·코드·체크포인트 전부 공개. ‘Beyond the Model’ 주간 공개 4편 중 첫 편.</description>
-<content:encoded><![CDATA[<p><em>앨런AI연구소(Ai2)가 11/30 소형 베이스 모델 묶음 Olmicro(275M·450M·810M·1.4B·2.7B)를 공개했다. 순환형 Gated DeltaNet 층 80%+전체 어텐션 20% 하이브리드에 위치 인코딩을 없앴고, 다섯 모두 64K 문맥. 2.7B는 OlmoBaseEval 평균 56.5로 SmolLM3 3B(56.7)와 비슷하지만 학습 토큰은 절반 이하(5.27조 vs 11.2조). 6.5만 토큰 문맥에 필요한 메모리는 1.55GiB로 같은 크기 전체 어텐션 모델의 약 1/5. 강화학습 400스텝만으로 MATH-500이 37.4%→77.3%. 모델·데이터·코드·체크포인트 전부 공개. ‘Beyond the Model’ 주간 공개 4편 중 첫 편.</em></p>
-<p><strong>분류:</strong> AI 모델</p>
-<h2>한줄 요약</h2>
-<p>
-연구자와 1인 개발자가 <strong>“작은 GPU로 언어모델이 어떻게 배우는지”</strong> 직접 실험할 수 있게, 학습 과정 전체를 통째로 공개한 소형 모델 세트다(<a href="https://huggingface.co/blog/allenai/olmicro">Ai2 / Hugging Face 블로그, 11/30</a>).
-</p>
-<h2>무엇을 공개했나</h2>
-<ul>
-<li><strong>모델 5종:</strong> 2.75억·4.5억·8.1억·14억·27억 파라미터. 모두 같은 3단계 레시피(사전학습 → 중간학습 1천억 토큰 → 긴 문맥 확장 1천억 토큰).</li>
-<li><strong>전부 공개:</strong> 학습 데이터, 코드, 평가 결과, 그리고 1천 스텝마다 저장한 <strong>중간 체크포인트 1,707개.</strong> “어떤 능력이 언제 생기는지” 추적하거나, 같은 출발점에서 학습법을 비교할 수 있다.</li>
-<li>2023년 연구용 모델 묶음의 표준이던 Pythia의 최신판을 노렸다. Pythia 최대 모델은 MMLU에서 찍기 수준, 문맥 2,048 토큰에 그쳤다.</li>
-</ul>
-<h2>구조: 왜 메모리를 적게 먹나</h2>
-<ul>
-<li>층의 80%는 <strong>Gated DeltaNet</strong>(앞 내용을 고정 크기 상태로 요약해 들고 가는 순환형 층), 20%만 전체 어텐션. 4개 순환층 + 1개 어텐션층이 반복된다.</li>
-<li>그래서 긴 글을 읽을 때 커지는 ‘KV 캐시’가 5층 중 1층에만 생긴다. 2.7B 기준 6.5만 토큰 문맥 메모리 <strong>1.55GiB</strong> — 같은 크기 전체 어텐션 모델 추정치 7.50GiB, SmolLM3 3B 4.50GiB, Llama 3.2 3B 7.00GiB보다 작다. 문맥 메모리가 <strong>모델 가중치보다 작다.</strong></li>
-<li>순환층이 순서를 알아서 처리하니 위치 인코딩(RoPE)을 아예 뺐다. 문맥을 늘릴 때 구조를 손댈 필요가 없다.</li>
-</ul>
-<h2>성능·비용 (Ai2 측정)</h2>
-<table>
-<tr><th>항목</th><th>값</th></tr>
-<tr><td>2.7B 종합(OlmoBaseEval)</td><td>56.5 (SmolLM3 3B 56.7, 학습 토큰은 5.27조 vs 11.2조)</td></tr>
-<tr><td>2.7B 독해·QA</td><td>68.6 (SmolLM3 3B 67.8, Qwen2.5 3B 64.5)</td></tr>
-<tr><td>강화학습 400스텝</td><td>MATH-500 37.4%→77.3%, AIME 2026 1.5%→14.5%</td></tr>
-<tr><td>SFT 후 AIME 2026</td><td>35% (더 큰 Qwen3.5 4B는 38.9%)</td></tr>
-<tr><td>학습 시간</td><td>275M은 B300 8장 노드 1개로 약 하루, 2.7B는 16노드로 약 1주</td></tr>
-</table>
-<p>
-1.4B 이하 모델의 강화학습은 GPU 노드 하나로 7시간 안에 끝났다. 다만 수학·코드 비중이 큰 다른 베이스 모델보다는 기본 수학 점수가 낮다.
-</p>
-<h2>왜 중요한가</h2>
-<ul>
-<li>대부분의 ‘오픈 모델’은 가중치만 공개한다. Olmicro는 <strong>레시피까지</strong> 열어, 작은 팀이 자기 용도(문서 QA·분류 등)로 소형 모델을 직접 키워 보는 출발점이 된다.</li>
-<li>긴 문서를 노트북에서 다루는 쪽으로도 의미가 있다. 다만 이건 <strong>베이스 모델</strong>(대화용 미세조정 전)이라 바로 챗봇으로 쓰는 용도는 아니다. 이번 주 Ai2가 3편을 더 공개한다.</li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/1] AI 모델: KT ‘믿:음 K 3.0 Pro’ — 전체 1,200억·활성 120억 파라미터, B200 GPU 한 장으로 도는 기업용 추론 모델. 오픈라우터에선 입력 100만 토큰당 0.2달러</title>
-<link>https://codemwk.github.io/aipaper-newspaper/kt-midm-k3-pro-07495428b0f8/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/kt-midm-k3-pro-07495428b0f8</guid>
-<pubDate>Mon, 30 Nov 2026 22:15:00 +0000</pubDate>
-<category>AI 모델</category>
-<description>KT가 11/30 자체 모델 믿:음 K 3.0 Pro를 공개했다. 전체 120B 중 추론 때 약 12B만 켜는 MoE 구조로 엔비디아 B200 한 장에서 구동되고, 오픈라우터 설명으로는 Mamba·MoE·어텐션을 섞은 하이브리드다. 여러 모델의 장점을 한 모델에 모으는 MOPD(다중 교사 온폴리시 증류)로 학습. 회사는 Artificial Analysis 종합지수 v5의 세 영역에서 엔비디아 동급 모델을 앞섰고, 수학·과학·지시 이행은 DeepSeek 4.1 Flash와 비슷하다고 주장. 미리보기 버전이 토큰팩토리와 오픈라우터(262K 문맥, $0.20/$0.80)에 올라 있고, 기술 보고서·정식판은 연내 공개 예정.</description>
-<content:encoded><![CDATA[<p><em>KT가 11/30 자체 모델 믿:음 K 3.0 Pro를 공개했다. 전체 120B 중 추론 때 약 12B만 켜는 MoE 구조로 엔비디아 B200 한 장에서 구동되고, 오픈라우터 설명으로는 Mamba·MoE·어텐션을 섞은 하이브리드다. 여러 모델의 장점을 한 모델에 모으는 MOPD(다중 교사 온폴리시 증류)로 학습. 회사는 Artificial Analysis 종합지수 v5의 세 영역에서 엔비디아 동급 모델을 앞섰고, 수학·과학·지시 이행은 DeepSeek 4.1 Flash와 비슷하다고 주장. 미리보기 버전이 토큰팩토리와 오픈라우터(262K 문맥, $0.20/$0.80)에 올라 있고, 기술 보고서·정식판은 연내 공개 예정.</em></p>
-<p><strong>분류:</strong> AI 모델</p>
-<h2>한줄 요약</h2>
-<p>
-‘큰 모델’ 경쟁 대신 <strong>“GPU 한 장으로 기업 업무 자동화”</strong>를 내세운 국산 모델이다(<a href="https://www.yna.co.kr/view/AKR20261130042600017">연합뉴스, 11/30</a>).
-</p>
-<h2>무엇이 새로운가</h2>
-<ul>
-<li><strong>구조:</strong> 전체 파라미터 1,200억 개(120B) 중 답할 때 약 120억 개(12B)만 쓰는 전문가 혼합(MoE). 오픈라우터 소개에 따르면 Mamba(긴 글에 메모리를 덜 쓰는 순환형 층)·MoE·어텐션을 섞은 <strong>하이브리드</strong>다(<a href="https://openrouter.ai/kt/midm-k-3.0-pro">OpenRouter</a>).</li>
-<li><strong>하드웨어:</strong> 엔비디아 B200 <strong>한 장</strong>으로 구동. KT는 경쟁 모델 대비 1/2~1/6 규모로 비슷하거나 나은 성능을 내 기업이 연산 자원을 최대 80% 줄일 수 있다고 주장.</li>
-<li><strong>학습법:</strong> 데이터 정제·검증, 지도 미세조정(SFT)에 더해 <strong>MOPD</strong>(여러 교사 모델의 장점을 한 모델에 증류)를 썼다.</li>
-<li><strong>강화한 능력:</strong> 고난도 추론, 코딩, 도구 호출, 여러 시스템을 잇는 다단계 업무 자동화. 이전 버전의 한국어 처리·신뢰성 기술은 계승.</li>
-</ul>
-<h2>성능 주장 (회사 발표)</h2>
-<ul>
-<li>Artificial Analysis 종합지수(AAII v5) 중 <strong>초고난도 지식·추론, 코딩·도구 활용, 복합 업무 자동화</strong> 3개 영역에서 엔비디아 동급 모델을 앞섰다.</li>
-<li>고난도 수학·과학과 지시 이행 벤치마크에선 <strong>DeepSeek 4.1 Flash와 비슷한 수준.</strong></li>
-<li>어느 엔비디아 모델과 어떤 점수로 비교했는지 세부 수치는 발표에 없다. 기술 보고서가 나와야 검증 가능하다.</li>
-</ul>
-<h2>지금 써 볼 수 있나</h2>
-<table>
-<tr><th>경로</th><th>내용</th></tr>
-<tr><td>오픈라우터</td><td><code>kt/midm-k-3.0-pro</code> (미리보기). 문맥 약 26만 토큰, 100만 토큰당 입력 $0.20·출력 $0.80, 캐시 읽기 $0.04. 도구 호출·JSON 구조화 출력 지원</td></tr>
-<tr><td>KT 토큰팩토리</td><td>멀티 AI 플랫폼에 미리보기 적용</td></tr>
-<tr><td>정식판·보고서</td><td>연내 공개 예정</td></tr>
-</table>
-<p>
-오픈라우터 기준 트래픽 상위 앱엔 코딩 에이전트 pi와 Claude Code가 올라 있다 — 개발자들이 <strong>싼 코딩·도구 호출용</strong>으로 시험 중이라는 뜻이다.
-</p>
-<h2>왜 중요한가</h2>
-<ul>
-<li>같은 주 업스테이지 Solar Mini 4.5(본지 11/26)에 이어, 국산 모델이 <strong>‘작게 켜고 싸게 돌리는’</strong> 쪽으로 수렴하고 있다. 한국어 업무 에이전트를 직접 돌리려는 기업엔 GPU 한 장 기준이 현실적인 숫자다.</li>
-<li>개인 사용자 입장: 오픈라우터 가격이 입력 $0.20로 낮아, 한국어 요약·분류처럼 <strong>대량·단순 작업</strong>의 보조 모델 후보로 비교해 볼 만하다. 성능은 직접 써 보고 판단할 것 — 아직 미리보기다.</li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/1] AI 모델: 앤트로픽, 다음 모델 사전학습을 1월로 6주 미뤘다 — 새 모델은 14일간 ‘AI 개발용’ 사용 금지. 같은 날 오픈AI도 “9월에 최상위 모델 학습을 멈췄었다”</title>
-<link>https://codemwk.github.io/aipaper-newspaper/ai-pacing-anthropic-openai-405cf231b572/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/ai-pacing-anthropic-openai-405cf231b572</guid>
-<pubDate>Mon, 30 Nov 2026 22:10:00 +0000</pubDate>
-<category>AI 모델</category>
-<description>11/30 다리오 아모데이가 에세이로 다음 모델 사전학습을 11월→1월로 최소 6주 연기한다고 밝혔다. 특정 사고 때문이 아닌 ‘선제적’ 조치로, 내부 보안 보강·외부 의존 코드 교체·가중치 탈취를 어렵게 하는 격리 클러스터 구축이 이유. 학습 직후 14일은 새 모델을 ‘차세대 AI 성능 개선 연구’에 쓰지 않는 실험적 대기기간도 도입하고, 법으로는 60~90일을 제안했다. 같은 날 샘 올트먼·그렉 브록먼은 초지능 공동 기준을 제안하며 9월에 최상위 모델 학습·평가를 멈췄었다고 공개하고, 기준 지표로 perplexity를 제시했다.</description>
-<content:encoded><![CDATA[<p><em>11/30 다리오 아모데이가 에세이로 다음 모델 사전학습을 11월→1월로 최소 6주 연기한다고 밝혔다. 특정 사고 때문이 아닌 ‘선제적’ 조치로, 내부 보안 보강·외부 의존 코드 교체·가중치 탈취를 어렵게 하는 격리 클러스터 구축이 이유. 학습 직후 14일은 새 모델을 ‘차세대 AI 성능 개선 연구’에 쓰지 않는 실험적 대기기간도 도입하고, 법으로는 60~90일을 제안했다. 같은 날 샘 올트먼·그렉 브록먼은 초지능 공동 기준을 제안하며 9월에 최상위 모델 학습·평가를 멈췄었다고 공개하고, 기준 지표로 perplexity를 제시했다.</em></p>
-<p><strong>분류:</strong> AI 모델</p>
-<h2>한줄 요약</h2>
-<p>
-두 선두 연구소가 같은 날 <strong>“속도를 늦추겠다”</strong>고 공개적으로 말했다. 앤트로픽은 일정을 실제로 미뤘고, 오픈AI는 이미 멈췄던 사실을 털어놓았다(<a href="https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html">CNBC</a>, <a href="https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/">Ars Technica</a>, <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/">OpenAI</a>).
-</p>
-<h2>앤트로픽이 한 것</h2>
-<ul>
-<li><strong>사전학습 6주+ 연기:</strong> 다음 모델 학습 주기를 11월에서 1월로. 아모데이는 특정 보안 사고가 아닌 ‘선제적’ 조치라며, 내부 시스템에서 새로 찾은 보안 문제 수정, 외부(서드파티) 의존 코드를 자체 코드로 교체, 더 높은 정렬·보안 기준 충족을 이유로 들었다. 1월까지 목표를 못 맞추면 <strong>더 미룬다.</strong></li>
-<li><strong>인력 이동:</strong> 기술 인력 수십 명이 사전학습에서 정렬·보안·모니터링·안전장치 업무로 ‘무기한’ 옮겼고, 100명+가 추가로 옮기는 중.</li>
-<li><strong>가중치 금고:</strong> 모델 가중치를 훔치기 훨씬 어렵게 만든 ‘고도로 제한된 컴퓨팅 클러스터’ 구축. Ars는 이게 중국 오픈 모델의 증류(따라 만들기)를 막아 경쟁 우위를 넓히는 효과도 있다고 짚었다.</li>
-<li><strong>14일 대기기간(실험):</strong> 학습이 끝난 모델을 2주간 <strong>차세대 AI의 성능을 높이는 연구에 쓰지 않는다.</strong> AI가 자기 후속작을 곧바로 만드는 ‘재귀적 자기개선(RSI)’ 고리에 제동봉을 다는 개념. 입법 원칙으로는 60~90일(규제기관이 연장 가능)을 제안했다.</li>
-<li>이와 함께 위험평가 기준, 엄격한 테스트·감사, 회사 안 독립 평가자 상주, 역량 속도 조절·RSI 방지 등 <strong>입법 5원칙</strong>을 내놓았다. 앤트로픽은 11/19 나스닥에 상장했고, 이날 주가는 약 16% 올라 상장 후 처음 100달러를 넘겼다(CNBC).</li>
-</ul>
-<h2>오픈AI가 말한 것</h2>
-<ul>
-<li>“9월에 가장 강한 모델들의 학습과 평가를 멈추고 안전·보안 작업을 했다 — 경쟁상 실제 비용을 치르면서.”</li>
-<li>제안 두 가지: ① 초지능이 사람보다 얼마나 똑똑해질지에 <strong>진화하는 상한</strong>을 두고, ② 각 역량 문턱을 넘으려면 충분한 안전장치를 <strong>증명</strong>하게 하자.</li>
-<li>문턱의 기준 지표로 <strong>perplexity(모델이 다음 글자를 얼마나 잘 맞히는지, 회사 표현으로 ‘모델 IQ의 가장 가까운 근사’)</strong>를 다른 평가와 함께 쓰자고 했고, 자사 perplexity 추이를 공개하겠다고. 첫 문턱의 기준은 ‘모니터링 가능성’에 둬야 한다고 했다.</li>
-</ul>
-<h2>왜 중요한가 (사용자 입장)</h2>
-<ul>
-<li><strong>당장 바뀌는 건 없다.</strong> 지금 쓰는 Claude·GPT 모델은 그대로다. 다만 다음 세대 출시 시점이 늦어질 수 있다는 신호다.</li>
-<li>경쟁이 ‘누가 먼저’에서 <strong>‘누가 더 안전하게 증명하나’</strong>로 일부 옮겨 가고 있다. 강제 수단은 아직 없다 — 오픈AI 안엔 집행 방식이 빠져 있고, 앤트로픽의 14일도 자율 실험이다.</li>
-<li>회의적으로 볼 지점: 안전 명분과 함께 가중치 보호·추격 견제라는 사업적 이해도 겹친다(Ars). 정책 경쟁의 첫 수로 읽는 게 정확하다.</li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/1] AI 트레이딩: 거래소 AI 비서가 ‘빈 화면’에서 ‘템플릿+백테스트’로 — 바이낸스 AI Pro에 전략 허브·백테스트 예고(사용자 12만+), 페멕스는 ‘주문은 항상 초안’ AI 에이전트 출시</title>
-<link>https://codemwk.github.io/aipaper-newspaper/binance-phemex-ai-strategy-25d3a3124eb4/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/binance-phemex-ai-strategy-25d3a3124eb4</guid>
-<pubDate>Mon, 30 Nov 2026 22:05:00 +0000</pubDate>
-<category>AI 트레이딩</category>
-<description>바이낸스는 11/29 블록체인 위크에서 ‘All Finance on Binance’ 전략을 발표하며 AI Pro(말로 아이디어를 쓰면 실행 전 테스트 가능한 워크플로로 바꾸는 기능)에 거래·알림·데이터분석 템플릿 라이브러리 ‘Strategy Hub’와 과거 데이터 백테스트 시스템을 ‘곧’ 넣는다고 했다. AI Pro는 출시 한 달여 만에 12만+ 명이 수만 개 라이브 전략을 만들었고 55~60%가 영어 외 언어로 쓴다. 홍콩 상장 주식·ETF 1천여 종 USDC 거래는 12/1 시작 예정. 페멕스는 11/30 AI 에이전트를 내놓고 모든 주문을 사용자 확인이 필요한 수정 가능한 초안으로 두며, 12/28까지 50만 USDT 경품 이벤트를 붙였다.</description>
-<content:encoded><![CDATA[<p><em>바이낸스는 11/29 블록체인 위크에서 ‘All Finance on Binance’ 전략을 발표하며 AI Pro(말로 아이디어를 쓰면 실행 전 테스트 가능한 워크플로로 바꾸는 기능)에 거래·알림·데이터분석 템플릿 라이브러리 ‘Strategy Hub’와 과거 데이터 백테스트 시스템을 ‘곧’ 넣는다고 했다. AI Pro는 출시 한 달여 만에 12만+ 명이 수만 개 라이브 전략을 만들었고 55~60%가 영어 외 언어로 쓴다. 홍콩 상장 주식·ETF 1천여 종 USDC 거래는 12/1 시작 예정. 페멕스는 11/30 AI 에이전트를 내놓고 모든 주문을 사용자 확인이 필요한 수정 가능한 초안으로 두며, 12/28까지 50만 USDT 경품 이벤트를 붙였다.</em></p>
-<p><strong>분류:</strong> AI 트레이딩</p>
-<h2>한줄 요약</h2>
-<p>
-거래소 AI 기능의 다음 단계는 “말로 전략 만들기”가 아니라 <strong>“검증된 틀에서 시작해, 과거 데이터로 먼저 돌려 보기”</strong>다. 동시에 경쟁사는 <strong>AI가 혼자 주문하지 못하게</strong> 하는 걸 셀링 포인트로 내세웠다.
-</p>
-<h2>바이낸스: AI Pro에 템플릿과 백테스트</h2>
-<ul>
-<li><strong>현황:</strong> AI Pro는 지난달 출시(본지 10/20 보도). 아이디어를 평문으로 쓰면 실행 전에 테스트할 수 있는 워크플로로 바꿔 준다. 회사 발표로 <strong>12만+ 명이 수만 개의 라이브 전략</strong>을 만들었고, 30개+ 언어로 쓰이며 사용자의 55~60%가 영어 외 언어로 대화한다(<a href="https://www.prnewswire.com/news-releases/binance-sets-out-evolution-into-global-financial-platform-with-hong-kong-equities-expanded-ai-tools-wider-payment-reach-and-a-broader-creator-ecosystem-302952079.html">PR Newswire, 11/29</a>).</li>
-<li><strong>곧 나올 것:</strong></li>
-</ul>
-<p>
-  - <strong>AI Pro Strategy Hub</strong> — 바이낸스가 만든 거래·알림·데이터 분석 전략 템플릿 모음. 고르고, 이해하고, 파라미터만 내 값으로.
-<br/>
-  - <strong>Backtesting System</strong> — 돈을 넣기 전에 과거 시장 데이터로 전략을 평가.
-</p>
-<ul>
-<li><strong>그다음(계획):</strong> 사용자 전략 공개·공유, 모바일·PC를 잇는 개인 작업공간, 금융 이벤트를 먼저 알려 주고 전략 조정을 제안하는 ‘선제적 비서’, 외부 서비스 보안 연결.</li>
-<li>같은 발표에서 <strong>홍콩 상장 주식·ETF 1천여 종을 USDC로 12/1부터</strong> 거래하게 한다고 했다(관할에 따라 다르고 홍콩 일반인 대상은 아님).</li>
-</ul>
-<h2>페멕스: “AI는 초안만, 결정은 사람”</h2>
-<ul>
-<li>11/30 출시한 Phemex AI Agent는 <strong>질문 → 분석 → 사용자 결정 → 구축 → 검토</strong> 흐름을 고정했다. 시장 요인 질의, 과거 거래소 데이터로 퀀트 모델 백테스트, 뉴스 트리거형 리스크 정책 설정이 가능하다.</li>
-<li>핵심 문구: <strong>모든 생성 주문은 ‘수정 가능한 초안’이며 실행 전 명시적 확인이 필요하다.</strong> 에이전트 전용 분리 계정 기능도 언급됐다(<a href="https://www.prnewswire.com/news-releases/intelligence-for-you-phemex-celebrates-7th-anniversary-with-the-launch-of-ai-agent-and-500-000-prize-pool-302952339.html">PR Newswire, 11/30</a>).</li>
-<li>단, 11/30~12/28 <strong>50만 USDT 경품</strong> 응모권을 ‘AI 에이전트로 전략 배포’ 같은 과제로 주는 구조다. 경품 때문에 전략을 서둘러 돌리는 건 본말전도.</li>
-</ul>
-<h2>왜 중요한가</h2>
-<ul>
-<li>지난번 저장하신 <strong>Skyrexio·바이낸스 AI 에이전트 소식과 이어지는</strong> 흐름이다. 바이낸스 USDⓈ-M 계정을 쓰고 있다면, 전략 허브가 열릴 때 <strong>내 기존 TradingView 전략 로직을 템플릿과 비교·백테스트하는 보조 도구</strong>로 쓸 만하다. 단 백테스트 엔진의 수수료·슬리피지·펀딩비 가정은 공개 전이라 확인이 필요하다.</li>
-<li>업계 공통 방향: 자율 매매보다 <strong>‘초안+확인’과 분리 계정</strong>이 표준 안전장치로 자리 잡는 중이다(MUTEX의 봇 키 한도, 본지 11/9). 숫자는 모두 회사 발표다.</li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/1] AI 비즈니스: Liblib(演语科技) — 남의 영상 모델을 한 캔버스에 모아 ‘초당 얼마’에 되판다. 반년 만에 기업가치 20.5억→32억 달러, 대신 매출원가의 약 90%가 모델 API 값</title>
-<link>https://codemwk.github.io/aipaper-newspaper/liblib-ai-business-05c90a382e56/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/liblib-ai-business-05c90a382e56</guid>
-<pubDate>Mon, 30 Nov 2026 22:00:00 +0000</pubDate>
-<category>AI 비즈니스</category>
-<description>중국 AI 창작 플랫폼 LiblibAI의 모회사 演语科技(Evoken, 2023년 창업, 창업자 陈冕은 전 CapCut 글로벌 상업화 책임자)가 약 2억 달러를 추가 유치해 기업가치 32억 달러가 됐다(LatePost 11/27 단독). 6월 B+ 때 20.5억 달러에서 약 60% 상승. 사업은 셋: 이미지 생성 커뮤니티 Liblib(누적 사용자 3천만+), 해외용 디자인 에이전트 Lovart, 3월 출시한 영상 창작 캔버스 LibTV. LibTV가 최대 매출원이 돼 월매출 수천만 달러, 5월 기준 ARR 3억 달러+, 5월부터 현금흐름 흑자. 다만 상반기 1~5월 매출총이익률은 한 자릿수 초반%였다.</description>
-<content:encoded><![CDATA[<p><em>중국 AI 창작 플랫폼 LiblibAI의 모회사 演语科技(Evoken, 2023년 창업, 창업자 陈冕은 전 CapCut 글로벌 상업화 책임자)가 약 2억 달러를 추가 유치해 기업가치 32억 달러가 됐다(LatePost 11/27 단독). 6월 B+ 때 20.5억 달러에서 약 60% 상승. 사업은 셋: 이미지 생성 커뮤니티 Liblib(누적 사용자 3천만+), 해외용 디자인 에이전트 Lovart, 3월 출시한 영상 창작 캔버스 LibTV. LibTV가 최대 매출원이 돼 월매출 수천만 달러, 5월 기준 ARR 3억 달러+, 5월부터 현금흐름 흑자. 다만 상반기 1~5월 매출총이익률은 한 자릿수 초반%였다.</em></p>
-<p><strong>분류:</strong> AI 비즈니스</p>
-<h2>한줄 요약</h2>
-<p>
-직접 영상 모델을 만들지 않는다. <strong>여러 회사의 영상 모델을 한 캔버스에 모아 놓고, 크레딧(적립금)으로 쓰게 한다.</strong> 그 ‘모델 백화점’이 중국 AI 앱 중 손꼽히는 매출을 냈다(<a href="https://t.cj.sina.com.cn/articles/view/7294209083/1b2c4cc3b00101y3yo">LatePost 단독 via 新浪财经, 11/27</a>).
-</p>
-<h2>누구에게 무엇을 파나</h2>
-<table>
-<tr><th>제품</th><th>대상</th><th>하는 일</th></tr>
-<tr><td><strong>Liblib</strong></td><td>중국 창작자</td><td>사용자가 직접 미세조정한 모델·ComfyUI 워크플로를 공유하고, 내려받거나 바로 온라인 생성. 누적 사용자 3천만+ (6월 기준)</td></tr>
-<tr><td><strong>Lovart</strong></td><td>해외 디자이너·마케터</td><td>2025년 출시한 디자인 에이전트. 한 문장으로 여러 모델을 불러 상품 이미지·SNS 소재·브랜드 홍보물을 만든다</td></tr>
-<tr><td><strong>LibTV</strong></td><td>영상 제작자</td><td>2026년 3월 출시. 대본→콘티→샷 생성→편집을 한 캔버스에서, 여러 회사 모델을 바꿔 가며</td></tr>
-</table>
-<h2>돈 버는 구조</h2>
-<ul>
-<li><strong>크레딧 차감형:</strong> LibTV 사용자는 캔버스에서 모델을 고르고 호출할 때마다 크레딧을 쓴다. 모델 회사는 플랫폼에 호출료를 받는다. 즉 <strong>도매(모델 API) → 소매(크레딧)</strong> 차익 장사.</li>
-<li>창업자에 따르면 LibTV가 회사 매출의 절반 이상, 영상 사용자의 월 객단가는 <strong>수백 위안</strong>. 5월에는 출시 두 달 남짓 된 LibTV가 전체 충전액의 60%를 차지했다.</li>
-<li><strong>약점 = 원가:</strong> 모델 API 구매가 매출원가의 약 <strong>90%</strong>. 7월 투자자 자료 기준 1~5월 전체 매출총이익률은 <strong>한 자릿수 초반%</strong>. 5월 신규 사용자만, 유료 API 비용만 따지면 15%를 넘는다고. 연간 저가 회원권으로 시장을 사는 중이고, ByteDance 화산엔진(Volcano Engine)과는 연 1억 위안이 넘는 구매 약정을 맺었다.</li>
-</ul>
-<h2>판이 바뀐 이유</h2>
-<ul>
-<li>반년 사이 영상 모델 경쟁이 치열해졌다. Seedance 2.5가 나오며 2.0 값이 내려갔고, MiniMax H3·Wan 3.0·Kling 4.0이 더 싼 값으로 나왔다. 앱 입장에선 <strong>고를 모델이 많아질수록 협상력과 마진이 올라간다.</strong></li>
-<li>반대로 브랜드·트래픽이 약한 모델 회사엔 LibTV 같은 <strong>집합 플랫폼이 판매 채널</strong>이 됐다. 한 영상 모델 스타트업은 매출 절반 이상이 자사 앱이 아니라 집합 플랫폼에서 나온다고 했다. Sand.ai는 MAGI-2를 중국에선 LibTV, 해외에선 Higgsfield에서 <strong>독점 출시</strong>했다(본지 11/25 MAGI-2 기사 참고).</li>
-</ul>
-<h2>숫자</h2>
-<table>
-<tr><th>항목</th><th>내용</th></tr>
-<tr><td>이번 라운드</td><td>약 2억 달러, 투자 후 기업가치 32억 달러 (투자사 비공개, 더 높은 가치로 추가 협상 중)</td></tr>
-<tr><td>직전 라운드</td><td>2026년 6월 B+ 3억 달러, 기업가치 20.5억 달러 (Granite Asia·텐센트·顺为资本 공동 리드)</td></tr>
-<tr><td>매출</td><td>월 수천만 달러, ARR 3억 달러+ (5월 기준, 회사 공개)</td></tr>
-<tr><td>현금흐름</td><td>5월부터 흑자 (창업자 발언)</td></tr>
-</table>
-<h2>왜 중요한가</h2>
-<ul>
-<li>지난번 저장하신 <strong>Lovart(디자인 에이전트) 소식과 이어지는</strong> 회사다. Lovart의 모회사가 사실은 ‘영상 크레딧’으로 돈을 버는 구조라는 게 드러났다.</li>
-<li>교훈: 모델이 싸지고 많아질수록 <strong>모델을 고르고 엮어 주는 화면(캔버스·워크플로)</strong> 쪽에 돈이 모인다. Higgsfield(본지 10/8)와 같은 노선의 중국판이다.</li>
-<li>주의: 매출·이익 수치는 LatePost가 확인한 회사·투자자 자료와 창업자 발언 기준이며, 원가 구조 때문에 모델 가격이 다시 오르면 마진이 쉽게 흔들린다.</li>
 </ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
 </item>
 </channel>

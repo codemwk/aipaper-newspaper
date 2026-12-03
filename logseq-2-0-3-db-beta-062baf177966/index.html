@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/4] 세컨드 브레인: Logseq 2.0.3 베타 — 마크다운 폴더를 DB 그래프로 옮기기 전 ‘미리보기’, 그래프별 REST API 토큰(암호화 그래프 포함), 200MiB 첨부 동기화 — AiPaper 뉴스</title>
+  <meta name="description" content="오픈소스 PKM 앱 Logseq가 12/3 DB 버전 베타 2.0.3을 냈다(2.0.2 이후 약 두 달 만). 기존 Logseq 파일 그래프나 일반 마크다운 폴더를 가져올 때 페이지·저널·블록 수를 먼저 보여주고, 건너뛴 항목 보고서를 내려받게 했다. 설정에서 Logseq REST API용 ‘그래프 단위’ 개인 액세스 토큰을 만들 수 있고 종단간 암호화 그래프도 지원한다. DB 그래프 동기화 첨부 한도는 200MiB로 커졌다. 반복 할 일 규칙 유지, 블록 순서 보존, 셀프호스팅 서버 스냅샷 다운로드 등 데이터 안전 수정도 많다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 세컨드 브레인 · 2026-12-04 07:45 KST</div>
+    <h1>[12/4] 세컨드 브레인: Logseq 2.0.3 베타 — 마크다운 폴더를 DB 그래프로 옮기기 전 ‘미리보기’, 그래프별 REST API 토큰(암호화 그래프 포함), 200MiB 첨부 동기화</h1>
+  </header>
+  <article>
+<p><em>오픈소스 PKM 앱 Logseq가 12/3 DB 버전 베타 2.0.3을 냈다(2.0.2 이후 약 두 달 만). 기존 Logseq 파일 그래프나 일반 마크다운 폴더를 가져올 때 페이지·저널·블록 수를 먼저 보여주고, 건너뛴 항목 보고서를 내려받게 했다. 설정에서 Logseq REST API용 ‘그래프 단위’ 개인 액세스 토큰을 만들 수 있고 종단간 암호화 그래프도 지원한다. DB 그래프 동기화 첨부 한도는 200MiB로 커졌다. 반복 할 일 규칙 유지, 블록 순서 보존, 셀프호스팅 서버 스냅샷 다운로드 등 데이터 안전 수정도 많다.</em></p>
+<p><strong>분류:</strong> 세컨드 브레인</p>
+<h2>한줄 요약</h2>
+<p>
+세컨드 브레인을 옮길 때 가장 무서운 건 <strong>“뭐가 빠졌는지 모르는 것”</strong>이다. Logseq 2.0.3은 가져오기 전에 숫자로 확인시켜 주고, 에이전트가 붙을 API 문은 <strong>그래프 단위로</strong> 좁혔다(<a href="https://github.com/logseq/logseq/releases">Logseq 2.0.3 릴리스, 12/3</a>).
+</p>
+<h2>새 기능</h2>
+<table>
+<tr><th>기능</th><th>내용</th><th>의미</th></tr>
+<tr><td>가져오기 미리보기</td><td>Logseq 파일 그래프·일반 마크다운 폴더를 DB 그래프로 가져오기 전 예상 페이지·저널·블록 수 확인, 건너뛴 항목 보고서 다운로드</td><td>Obsidian 볼트 같은 마크다운 폴더도 손실 여부를 보고 옮길 수 있음</td></tr>
+<tr><td>그래프별 개인 액세스 토큰</td><td>설정에서 REST API 토큰 관리, 종단간 암호화 그래프도 지원</td><td>AI 도구에 <strong>전체 대신 특정 그래프만</strong> 열어줄 수 있음</td></tr>
+<tr><td>큰 첨부 동기화</td><td>DB 그래프 동기화 자산 최대 200MiB</td><td>PDF·녹음 파일 보관이 수월</td></tr>
+</table>
+<h2>눈여겨볼 개선·수정</h2>
+<ul>
+<li>검색이 페이지 제목 <strong>앞부분 일치</strong>를 더 잘 올려주고, 슬래시 명령은 그룹 이름으로도 찾고 Tab으로 완성.</li>
+<li>데스크톱 <strong>마크다운 미러</strong>(DB 내용을 마크다운 파일로도 저장)는 블록 하나 고치면 그 부분만 다시 씀.</li>
+<li>반복 할 일의 날짜를 지워도 <strong>반복 규칙 유지</strong>, 사용자 지정 저널 날짜 형식에서도 저널 정체성 유지.</li>
+<li>선택 블록 순서가 EDN 내보내기·가져오기에서 유지, 페이지를 블록으로 바꿔도 하위 블록이 안 떨어짐.</li>
+<li>셀프호스팅 동기화 서버에서 스냅샷 다운로드, 공개 페이지 LaTeX 렌더, ‘모두 공개’ 내보내기에서 비공개 블록 제외.</li>
+<li>참고: 2.0.x는 DB 그래프 베타 라인이다. 운영 중인 그래프는 복사본으로 먼저 시험할 것.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>LLM Wiki·Obsidian 에이전트 흐름을 쓰는 사람에게 Logseq DB는 <strong>‘블록 단위 데이터베이스 + 마크다운 미러’</strong>라는 다른 선택지다. 이번 미리보기 덕에 “일단 복사해서 비교해 보기”가 훨씬 안전해졌다.</li>
+<li>토큰을 그래프 단위로 쪼갠 건, 업무 그래프와 개인 일기를 <strong>에이전트 권한에서 분리</strong>하는 가장 단순한 방법이다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
