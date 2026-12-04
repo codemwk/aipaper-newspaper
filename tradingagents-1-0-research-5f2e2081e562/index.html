@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/5] AI 트레이딩: TradingAgents 1.0 — ‘매매 봇’에서 ‘금융 리서치 터미널’로. 주식·매크로·퀀트·리스크 에이전트가 병렬 조사, 모든 숫자에 출처, 12/4 v1.0.2는 한도 초과 시 ‘지금까지 근거로 답’ — AiPaper 뉴스</title>
+  <meta name="description" content="GitHub 인기 프로젝트 TradingAgents(Tauric Research)가 11/24 1.0을 내며 ‘Towards Agentic Finance Research’로 방향을 바꿨다. 주식 리서치·매크로 전략·퀀트·리스크 분석 에이전트가 동시에 조사해 보고하고, DCF 밸류에이션·실적 리뷰 등 16가지 내장 리서치 방법(스킬)을 쓴다. 숫자마다 데이터 출처를 달고, 계획을 먼저 검토하는 플랜 모드, PDF 보고서, 스크립트 실행을 지원한다. 12/4 v1.0.2는 시간·단계·토큰 한도에 닿으면 무엇이 빠졌는지 밝히고 그때까지의 근거로 답하게 고쳤다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 트레이딩 · 2026-12-05 07:10 KST</div>
+    <h1>[12/5] AI 트레이딩: TradingAgents 1.0 — ‘매매 봇’에서 ‘금융 리서치 터미널’로. 주식·매크로·퀀트·리스크 에이전트가 병렬 조사, 모든 숫자에 출처, 12/4 v1.0.2는 한도 초과 시 ‘지금까지 근거로 답’</h1>
+  </header>
+  <article>
+<p><em>GitHub 인기 프로젝트 TradingAgents(Tauric Research)가 11/24 1.0을 내며 ‘Towards Agentic Finance Research’로 방향을 바꿨다. 주식 리서치·매크로 전략·퀀트·리스크 분석 에이전트가 동시에 조사해 보고하고, DCF 밸류에이션·실적 리뷰 등 16가지 내장 리서치 방법(스킬)을 쓴다. 숫자마다 데이터 출처를 달고, 계획을 먼저 검토하는 플랜 모드, PDF 보고서, 스크립트 실행을 지원한다. 12/4 v1.0.2는 시간·단계·토큰 한도에 닿으면 무엇이 빠졌는지 밝히고 그때까지의 근거로 답하게 고쳤다.</em></p>
+<p><strong>분류:</strong> AI 트레이딩</p>
+<h2>한줄 요약</h2>
+<p>
+‘AI가 매수·매도를 정해 준다’던 TradingAgents가 1.0에서 <strong>‘AI 리서치 팀이 근거 달린 보고서를 써 준다’</strong>로 정체성을 바꿨다(<a href="https://github.com/TauricResearch/TradingAgents/releases">릴리스 노트</a>). 오늘 GitHub 일간 트렌딩에도 다시 올랐다(하루 +212, 누적 약 12.5만 스타, <a href="https://github.com/trending?since=daily">GitHub Trending 12/5</a>).
+</p>
+<h2>1.0에서 바뀐 것 (11/24)</h2>
+<ul>
+<li><strong>병렬 리서치:</strong> 주식 리서치·매크로 전략·퀀트 리서치·리스크 분석 에이전트가 동시에 조사해 리더 에이전트에게 보고.</li>
+<li><strong>스킬 16종:</strong> 실적 리뷰부터 DCF 밸류에이션까지. 내 에이전트·스킬을 <strong>마크다운 파일</strong>로 추가 가능.</li>
+<li><strong>플랜 모드:</strong> 조사 계획을 먼저 보고 고친 뒤 실행.</li>
+<li><strong>출처:</strong> 모든 수치를 읽어 온 데이터에 인용.</li>
+<li><strong>데이터·모델:</strong> Tauric API 키로 시세·재무·공시·뉴스·경제 시계열·예측시장 확률. 모델은 Tauric AI·OpenAI·Anthropic·Google·DeepSeek·OpenRouter·ChatGPT 구독·자체 호스팅 중 선택.</li>
+<li><strong>출력:</strong> PDF·마크다운 보고서, 한 줄 질문 실행(<code>-p</code>), 이벤트 스트림(<code>--json</code>), 시간·토큰·단계 상한(<code>--limit</code>).</li>
+</ul>
+<h2>12/4 v1.0.2 포인트</h2>
+<ul>
+<li>한도(시간·단계·토큰)에 닿으면 <strong>멈추지 않고 “여기까지의 근거로 답, 빠진 건 이것”</strong>이라고 쓴다.</li>
+<li>전문 에이전트 보고서가 잘리지 않고 리더에게 통째로 전달, 잘릴 땐 어디서 이어 읽을지 표시.</li>
+<li>뉴스 목록에서 <strong>게재 시각과 수집(리스팅) 시각을 구분</strong> 표시 — 백테스트·리서치에서 시점 착오를 줄이는 수정.</li>
+<li>Gemini 기본 모델 변경 등 의존성 업데이트.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>지난번 저장하신 <strong>TradingAgents 소식과 이어지는</strong> 후속이다. 9월에 본지가 소개한 ‘토론하는 매매 에이전트’가 이제 <strong>매매 결정이 아니라 리서치 보조</strong>로 자리를 옮겼다. 자동매매 엔진 옆에 붙인다면 “신호 생성기”가 아니라 <strong>전략 점검·종목 조사용 보고서 생성기</strong>로 쓰는 게 맞는 그림이다.</li>
+<li>주의: 데이터 상당 부분이 Tauric 유료 API 키에 묶여 있고, 리서치 품질은 고른 모델에 좌우된다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
