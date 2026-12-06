@@ -6,14 +6,367 @@
 <link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
 <link href="https://codemwk.github.io/aipaper-newspaper/" rel="alternate" type="text/html"/>
 <id>https://codemwk.github.io/aipaper-newspaper</id>
-<updated>2026-12-05T22:08:54Z</updated>
+<updated>2026-12-06T22:16:33Z</updated>
 <author><name>AiPaper 뉴스</name></author>
+<entry>
+<title>[12/7] 새로운 각도: AI끼리 수백 번 대화시키면 ‘말은 화려해지는데 생각은 하나로 모인다’ — Nature 자매지 논문 ‘의미 붕괴’, 13가지 처방을 써도 다양성은 잘 돌아오지 않았다</title>
+<id>https://codemwk.github.io/aipaper-newspaper/multi-llm-semantic-collapse-a193e6a0253a</id>
+<link href="https://codemwk.github.io/aipaper-newspaper/multi-llm-semantic-collapse-a193e6a0253a/" rel="alternate" type="text/html"/>
+<updated>2026-12-06T22:16:33Z</updated>
+<published>2026-12-06T22:16:33Z</published>
+<category term="새로운 각도"/>
+<summary>Nature Machine Intelligence에 12/1 실린 논문은 여러 LLM이 서로 주고받으며 열린 대화를 이어 가는 ‘닫힌 루프’에서 의미 붕괴(semantic collapse)가 일관되게 나타난다고 보고했다. 쓰는 단어는 오히려 다양해지는데(어휘 폭발), 의미 표현은 한쪽으로 수렴한다. 재학습이나 가중치 변경 없이 생기며, 여러 모델 계열과 200~1,000라운드에서 반복됐다. 디코딩 설정·프롬프트·에이전트 구성·활성화 조작·강화학습 등 13가지 개입을 시험했지만 의미 다양성을 안정적으로 회복하지 못했다. 저자들은 정렬이나 동조 편향만으로는 설명되지 않고, 자기회귀 생성의 본성과 맞닿아 있을 수 있다고 본다.</summary>
+<content type="html">&lt;p&gt;&lt;em&gt;Nature Machine Intelligence에 12/1 실린 논문은 여러 LLM이 서로 주고받으며 열린 대화를 이어 가는 ‘닫힌 루프’에서 의미 붕괴(semantic collapse)가 일관되게 나타난다고 보고했다. 쓰는 단어는 오히려 다양해지는데(어휘 폭발), 의미 표현은 한쪽으로 수렴한다. 재학습이나 가중치 변경 없이 생기며, 여러 모델 계열과 200~1,000라운드에서 반복됐다. 디코딩 설정·프롬프트·에이전트 구성·활성화 조작·강화학습 등 13가지 개입을 시험했지만 의미 다양성을 안정적으로 회복하지 못했다. 저자들은 정렬이나 동조 편향만으로는 설명되지 않고, 자기회귀 생성의 본성과 맞닿아 있을 수 있다고 본다.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; 새로운 각도&lt;/p&gt;
+&lt;h2&gt;한줄 요약&lt;/h2&gt;
+&lt;p&gt;
+“AI 여러 대가 토론하면 새로운 아이디어가 나온다”는 기대에 대한 반대 증거다. &lt;strong&gt;오래 굴릴수록 표현은 다채로워지지만, 내용은 같은 곳으로 미끄러진다&lt;/strong&gt;(&lt;a href="https://www.nature.com/articles/s42256-026-01345-2"&gt;Nature Machine Intelligence, 12/1&lt;/a&gt;).
+&lt;/p&gt;
+&lt;h2&gt;실험은 이렇게&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;연구진(Weiyi Kong, Shiyang Lai, Jinghua Piao, James Evans)은 LLM 3개가 열린 주제로 계속 대화하는 시뮬레이션을 수백~1,000라운드 돌렸다.&lt;/li&gt;
+&lt;li&gt;두 가지를 따로 쟀다: &lt;strong&gt;어휘 다양성&lt;/strong&gt;(얼마나 다양한 단어를 쓰나)과 &lt;strong&gt;의미 다양성&lt;/strong&gt;(문장 임베딩이 얼마나 퍼져 있나). 사람 대화의 기준선으로 Reddit 토론 데이터를 비교에 썼다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;결과&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;어휘 폭발 + 의미 붕괴:&lt;/strong&gt; 단어는 점점 다양해지는데, 의미 표현은 체계적으로 한쪽으로 수렴했다. 겉보기엔 활발한 토론이 속으론 같은 말을 돌려 하는 셈.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;강건함:&lt;/strong&gt; 모델 계열이 달라도, 200~1,000라운드 어디서든 같은 패턴. 재학습·가중치 수정이 전혀 없는데도 생긴다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;처방이 안 듣는다:&lt;/strong&gt; 온도 등 디코딩 설정, 프롬프트 설계, 서로 다른 모델 섞기, 활성화 조작, 강화학습까지 &lt;strong&gt;13가지 개입 구현&lt;/strong&gt;을 시험했지만 의미 다양성을 안정적으로 되살리지 못했다. 표면 조정은 어휘 다양성만 흔들었다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;원인 추정:&lt;/strong&gt; 정렬(alignment)이나 서로 맞장구치는 동조 편향만으로는 설명되지 않았다. 드문 토큰이 점점 사라지고 특정 어텐션 헤드가 강해지는 등, &lt;strong&gt;자기회귀 생성 자체의 성질&lt;/strong&gt;과 맞닿아 있을 수 있다는 게 저자들 해석.&lt;/li&gt;
+&lt;li&gt;코드는 MIT 라이선스로 공개됐다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;왜 중요한가&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;요즘 유행하는 ‘AI 연구원 팀’, ‘에이전트끼리 브레인스토밍’, ‘AI가 만든 데이터로 AI 학습’은 모두 닫힌 루프다. 이 논문은 그런 구조가 &lt;strong&gt;외부 입력 없이는 탐색 폭이 줄어들 수 있다&lt;/strong&gt;고 경고한다. 어제 본지 ‘Waiting for Gödel’(자기개선 에이전트가 더 나은 개선자가 되진 않았다)과 같은 방향의 신호.&lt;/li&gt;
+&lt;li&gt;실무 교훈: 에이전트 여럿을 돌릴 땐 &lt;strong&gt;새 정보(웹 검색, 사람 피드백, 실제 데이터)를 주기적으로 주입&lt;/strong&gt;하라. 모델을 섞거나 온도를 올리는 것만으로는 ‘생각의 다양성’이 지켜지지 않는다.&lt;/li&gt;
+&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>[12/7] AI 콘텐츠: 어도비 프리미어의 AI 비서가 애프터 이펙트의 AI 비서에게 ‘일을 넘긴다’ — 자막 바·타이틀 카드를 말로 시키면 AE에서 만들어 편집 타임라인에 자동으로. 생성 픽셀이 아니라 진짜 모션그래픽(베타)</title>
+<id>https://codemwk.github.io/aipaper-newspaper/premiere-after-effects-agents-fae06ad85384</id>
+<link href="https://codemwk.github.io/aipaper-newspaper/premiere-after-effects-agents-fae06ad85384/" rel="alternate" type="text/html"/>
+<updated>2026-12-06T22:16:33Z</updated>
+<published>2026-12-06T22:16:33Z</published>
+<category term="AI 콘텐츠"/>
+<summary>어도비가 12/4(현지) 프리미어·애프터 이펙트 베타에서 두 앱의 AI 어시스턴트가 협업하는 기능을 공개했다. 프리미어 어시스턴트에게 모션그래픽을 요청하면 AE 어시스턴트가 컴포지션을 만들어 저장하고, 프리미어가 그 연결된 컴포지션을 시퀀스에 가져온다. 수정도 프리미어에서 말하면 AE가 고쳐 실시간 반영된다. 결과는 생성 이미지가 아니라 도형·텍스트·효과 레이어로 된 편집 가능한 모션그래픽이다. 27.1x66 이상 베타 빌드와 생성 크레딧이 필요하고, AE→프리미어 방향 위임은 아직 안 된다.</summary>
+<content type="html">&lt;p&gt;&lt;em&gt;어도비가 12/4(현지) 프리미어·애프터 이펙트 베타에서 두 앱의 AI 어시스턴트가 협업하는 기능을 공개했다. 프리미어 어시스턴트에게 모션그래픽을 요청하면 AE 어시스턴트가 컴포지션을 만들어 저장하고, 프리미어가 그 연결된 컴포지션을 시퀀스에 가져온다. 수정도 프리미어에서 말하면 AE가 고쳐 실시간 반영된다. 결과는 생성 이미지가 아니라 도형·텍스트·효과 레이어로 된 편집 가능한 모션그래픽이다. 27.1x66 이상 베타 빌드와 생성 크레딧이 필요하고, AE→프리미어 방향 위임은 아직 안 된다.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; AI 콘텐츠&lt;/p&gt;
+&lt;h2&gt;한줄 요약&lt;/h2&gt;
+&lt;p&gt;
+AI 에이전트끼리 일을 주고받는 ‘멀티 에이전트’가 개발 도구가 아니라 &lt;strong&gt;영상 편집 앱 사이&lt;/strong&gt;에서 현실이 됐다. 편집자는 프리미어를 떠나지 않고 AE 작업을 시킨다(&lt;a href="https://community.adobe.com/announcements-732/now-in-beta-agentic-collaboration-in-premiere-between-premiere-and-after-effects-ai-assistants-1659190"&gt;Adobe 커뮤니티 공지, 12/4&lt;/a&gt;).
+&lt;/p&gt;
+&lt;h2&gt;어떻게 동작하나&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;프리미어 어시스턴트에게 요청 → &lt;strong&gt;AE로 위임&lt;/strong&gt; → AE 어시스턴트가 컴포지션을 만들고 프로젝트를 저장 → 프리미어가 연결된(linked) 컴포지션을 시퀀스에 넣는다.&lt;/li&gt;
+&lt;li&gt;후속 수정도 프리미어에서 말하면 AE 어시스턴트가 고치고, 결과가 프리미어 시퀀스에 바로 반영된다.&lt;/li&gt;
+&lt;li&gt;예시 요청: “After Effects로 4초짜리 하단 자막을 만들어 줘. 주황색 바가 미끄러져 들어오고 굵은 흰 글씨로 LIVE DEMO, 재생 헤드 위치 영상 위에.”&lt;/li&gt;
+&lt;li&gt;만들 수 있는 것: 하단 자막(로어서드), 타이틀·엔드 카드, 커스텀 전환, 복잡한 MOGRT(모션그래픽 템플릿)까지.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;포인트: ‘생성 픽셀’이 아니다&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;결과물은 &lt;strong&gt;도형·텍스트·효과 레이어&lt;/strong&gt;로 된 진짜 모션그래픽이다. 프롬프트에 따로 요청하지 않는 한 Firefly 등 이미지·영상 생성 모델을 쓰지 않는다. 즉 나중에 사람이 AE에서 키프레임 하나까지 고칠 수 있다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;제약 (베타)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;프리미어·AE &lt;strong&gt;둘 다 27.1x66 이상의 같은 베타 빌드&lt;/strong&gt;, 어도비 로그인, 충분한 생성 크레딧 필요. 시퀀스가 있는 저장된 프리미어 프로젝트에서 시작.&lt;/li&gt;
+&lt;li&gt;위임받은 AE 채팅은 읽기 전용이고, 후속 요청마다 새 채팅이 생긴다(대화가 이어지지 않음). &lt;strong&gt;AE→프리미어 방향 위임은 아직 불가.&lt;/strong&gt; 두 앱 중 한쪽에 결제 배너가 뜨면 가져오기가 막힐 수 있다.&lt;/li&gt;
+&lt;li&gt;텍스트·타이밍·레이아웃·애니메이션 세부를 처음에 다 주라는 게 어도비의 조언.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;왜 중요한가&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;영상 제작에서 가장 시간을 잡아먹는 게 &lt;strong&gt;앱 사이 왕복&lt;/strong&gt;(프리미어 ↔ AE)이다. 그 왕복을 에이전트 위임으로 바꾼 첫 공식 사례라는 점이 크다.&lt;/li&gt;
+&lt;li&gt;‘생성 AI가 그린 그림’이 아니라 &lt;strong&gt;편집 가능한 원본 파일&lt;/strong&gt;을 만들어 주는 방향은, 같은 날 Canva Craft의 ‘레이어로 되돌리기’와도 겹친다. 전문가 도구의 AI는 결과물보다 &lt;strong&gt;고칠 수 있는 결과물&lt;/strong&gt;을 판다.&lt;/li&gt;
+&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>[12/7] 디자인: Canva Craft에 ‘내 사진 12장’을 넣으면 — 사진을 다시 칠하는 게 아니라, 병·잔·무늬를 부품으로 뜯어 배치를 먼저 짜고 그린다. 결과는 레이어로 분해해 편집</title>
+<id>https://codemwk.github.io/aipaper-newspaper/canva-craft-image-references-0f369a606dd0</id>
+<link href="https://codemwk.github.io/aipaper-newspaper/canva-craft-image-references-0f369a606dd0/" rel="alternate" type="text/html"/>
+<updated>2026-12-06T22:16:33Z</updated>
+<published>2026-12-06T22:16:33Z</published>
+<category term="디자인 / UI·UX"/>
+<summary>Canva가 12/4 자체 디자인 생성 모델 Craft에 참조 이미지 기능을 넣었다. 제품 사진·인물·스케치·색 팔레트 등 최대 12장을 붙이면, Craft가 먼저 구도(무엇이 어디에, 얼마나 크게, 문구는 무엇)를 짜고 각 이미지를 제품·로고·글자·배경 같은 부품으로 나눠 ‘유지/수정/삭제’를 정한 뒤 렌더링한다. 그래서 배경만 바꿔 달라고 하면 나머지는 그대로 남는다. Magic Layers로 결과를 편집 가능한 요소로 분해할 수 있고, 전 세계 모든 사용자와 공개 API에 열렸다.</summary>
+<content type="html">&lt;p&gt;&lt;em&gt;Canva가 12/4 자체 디자인 생성 모델 Craft에 참조 이미지 기능을 넣었다. 제품 사진·인물·스케치·색 팔레트 등 최대 12장을 붙이면, Craft가 먼저 구도(무엇이 어디에, 얼마나 크게, 문구는 무엇)를 짜고 각 이미지를 제품·로고·글자·배경 같은 부품으로 나눠 ‘유지/수정/삭제’를 정한 뒤 렌더링한다. 그래서 배경만 바꿔 달라고 하면 나머지는 그대로 남는다. Magic Layers로 결과를 편집 가능한 요소로 분해할 수 있고, 전 세계 모든 사용자와 공개 API에 열렸다.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; 디자인 / UI·UX&lt;/p&gt;
+&lt;h2&gt;한줄 요약&lt;/h2&gt;
+&lt;p&gt;
+대부분 이미지 AI는 참조 사진을 &lt;strong&gt;‘스타일만 바꿔 다시 그리는’&lt;/strong&gt; 데 쓴다. Craft는 참조 사진을 &lt;strong&gt;‘디자인 재료’&lt;/strong&gt;로 쓴다 — 레이아웃을 먼저 계획하고, 사진에서 필요한 부품만 가져와 제자리에 놓는다(&lt;a href="https://www.canva.com/newsroom/news/canva-craft-image-references/"&gt;Canva 뉴스룸, 12/4&lt;/a&gt;).
+&lt;/p&gt;
+&lt;h2&gt;무엇이 되나&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;최대 12장 참조:&lt;/strong&gt; 제품 사진, 인물, 손 스케치, 색 팔레트 등. 예: 한 사진의 병, 다른 사진의 잔, 세 번째 사진의 무늬를 가져와 &lt;strong&gt;병을 기울여 잔에 따르는 장면&lt;/strong&gt;으로 합친다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;부분만 바꾸기:&lt;/strong&gt; 이미지를 부품 단위로 읽고 ‘유지·변경·삭제’를 표시해 두기 때문에, “배경을 가을 느낌으로”라고 하면 지정한 영역만 다시 그리고 나머지는 원본 위치에 묶여 남는다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;스케치 → 완성 포스터:&lt;/strong&gt; 대충 그린 캠페인 포스터 스케치를 넣으면 완성 디자인으로, 거기에 신제품 머그 사진을 붙이면 &lt;strong&gt;그 머그 그대로&lt;/strong&gt; 들어간 포스터로. 같은 포스터를 광고·SNS 게시물로 이어서 변형.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;편집으로 이어짐:&lt;/strong&gt; 결과는 Canva에서 열리고, Magic Layers로 텍스트·요소를 분리해 직접 옮기고 고칠 수 있다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;어떻게 만들었나&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Craft는 Canva 사내 AI 연구소(Canva Research)가 처음부터 만든 모델로, 사람이 만든 템플릿 수백만 개(포스터·프레젠테이션·인포그래픽·메뉴·타이포 중심 레이아웃)로 학습했다고 밝혔다.&lt;/li&gt;
+&lt;li&gt;사전학습 후 Canva 디자이너들이 주요 모델들과의 &lt;strong&gt;이미지 2만5천 쌍 이상 맞대결&lt;/strong&gt;을 판정했고, 자동 평가와 디자이너 판단이 다르면 디자이너 쪽을 따랐다고 한다.&lt;/li&gt;
+&lt;li&gt;이용: Canva의 Dream Lab → Craft에서 참조 이미지 추가. 개발자는 공개 API로.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;왜 중요한가&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;디자인 AI의 승부처가 &lt;strong&gt;‘예쁜 한 장’에서 ‘내 자산(제품 사진·로고)을 망가뜨리지 않고 배치하는 능력’&lt;/strong&gt;으로 옮겨 가고 있다. 쇼핑몰·소상공인 실무에선 제품이 조금이라도 변형되면 못 쓰기 때문이다.&lt;/li&gt;
+&lt;li&gt;‘먼저 계획, 나중에 렌더’는 UI 생성 도구들이 와이어프레임을 먼저 잡는 방식과 같은 철학이다. 디자인 결과물을 &lt;strong&gt;레이어로 되돌릴 수 있느냐&lt;/strong&gt;가 전문 도구와 장난감을 가르는 기준이 되고 있다.&lt;/li&gt;
+&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>[12/7] 디자인: 에이전트가 그린 화면이 ‘폰에서도 무너지지 않게’ — Kite, AI가 만든 데스크톱 시안 옆에 태블릿·폰 버전을 자동으로. 크기별로 고친 건 그 크기에만</title>
+<id>https://codemwk.github.io/aipaper-newspaper/kite-responsive-agent-canvas-bc42b071ae49</id>
+<link href="https://codemwk.github.io/aipaper-newspaper/kite-responsive-agent-canvas-bc42b071ae49/" rel="alternate" type="text/html"/>
+<updated>2026-12-06T22:16:33Z</updated>
+<published>2026-12-06T22:16:33Z</published>
+<category term="디자인 / UI·UX"/>
+<summary>사람과 AI 에이전트가 같은 보드에서 작업하는 브라우저 디자인 도구 Kite가 12/2 업데이트에서, 에이전트가 그린 화면마다 태블릿·폰 레이아웃을 옆에 자동 생성하게 했다. 줄은 쌓이고 여백은 좁아지고 제목은 작아지며, 원래 데스크톱 시안은 그대로 남는다. 태블릿·폰 프레임에서 바꾼 내용은 그 크기에만 적용된다. 페이지 폭을 바꾸면 섹션·카드가 함께 늘고 줄며, 웹사이트 일부를 골라 레이어로 끌어오는 기능도 추가됐다. Kite는 MCP 서버로 Claude·ChatGPT·Cursor·Codex와 연결된다.</summary>
+<content type="html">&lt;p&gt;&lt;em&gt;사람과 AI 에이전트가 같은 보드에서 작업하는 브라우저 디자인 도구 Kite가 12/2 업데이트에서, 에이전트가 그린 화면마다 태블릿·폰 레이아웃을 옆에 자동 생성하게 했다. 줄은 쌓이고 여백은 좁아지고 제목은 작아지며, 원래 데스크톱 시안은 그대로 남는다. 태블릿·폰 프레임에서 바꾼 내용은 그 크기에만 적용된다. 페이지 폭을 바꾸면 섹션·카드가 함께 늘고 줄며, 웹사이트 일부를 골라 레이어로 끌어오는 기능도 추가됐다. Kite는 MCP 서버로 Claude·ChatGPT·Cursor·Codex와 연결된다.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; 디자인 / UI·UX&lt;/p&gt;
+&lt;h2&gt;한줄 요약&lt;/h2&gt;
+&lt;p&gt;
+AI 디자인 도구가 &lt;strong&gt;‘첫 장 잘 뽑기’&lt;/strong&gt;에서 &lt;strong&gt;‘여러 화면 크기에서 버티기’&lt;/strong&gt;로 숙제를 옮기고 있다. Kite는 반응형을 에이전트 출력의 기본값으로 만들었다(&lt;a href="https://kite.new/changelog"&gt;Kite 변경 기록, 12/2&lt;/a&gt;).
+&lt;/p&gt;
+&lt;h2&gt;무엇이 바뀌었나&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;태블릿·폰 자동 생성:&lt;/strong&gt; 에이전트가 그린 화면 옆에 태블릿·폰 프레임이 붙는다. 가로 줄은 세로로 쌓이고, 여백이 좁아지고, 제목 크기가 줄어든다. 데스크톱 원본은 그대로.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;크기별 편집:&lt;/strong&gt; 폰 프레임에서 숨기거나 문구를 바꾸면 &lt;strong&gt;그 크기에서만&lt;/strong&gt; 바뀐다. 크기를 추가하거나 폭을 지정할 수 있고, 발표(Present) 모드는 보는 창 크기에 맞는 버전을 연다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;진짜처럼 늘고 주는 화면:&lt;/strong&gt; 페이지 폭을 바꾸면 섹션·줄·카드가 함께 늘고 준다. 그려진 폭에 고정된 ‘그림’이 아니라 레이아웃이 된 것.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;웹에서 끌어오기:&lt;/strong&gt; 브라우저 프레임에서 웹사이트 일부를 골라 보드로 끌면 레이어로 들어온다. 웹사이트로 디자인 시스템을 만든 뒤 디자인을 시키면 &lt;strong&gt;그 시스템과 라이브러리를 쓰도록&lt;/strong&gt; 고쳤다(전엔 제멋대로 스타일을 썼다).&lt;/li&gt;
+&lt;li&gt;하루 전(12/1)엔 Kite 파일을 웹사이트·Notion에 실시간으로 임베드하는 기능도 나왔다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Kite는 어떤 도구인가&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;컴포넌트·변형·변수·오토 레이아웃·벡터·댓글·버전 기록·실시간 협업을 갖춘 브라우저 디자인 앱이다. &lt;strong&gt;MCP 서버&lt;/strong&gt;로 Claude·ChatGPT·Cursor·Codex 등이 디자인을 읽고 고치며, 댓글이 에이전트 작업 요청이 된다(&lt;a href="https://indapp.io/en/kite-responsive-screens-ai-design-canvas/"&gt;IndApp, 12/6&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+&amp;gt; 지난번 저장하신 Figma Agent·Studiolo 같은 ‘AI 디자인 에이전트 캔버스’와 이어지는 소식 — 경쟁 포인트가 ‘생성’에서 ‘제약을 지키는 생성’으로 옮겨 가는 사례.
+&lt;/p&gt;
+&lt;h2&gt;왜 중요한가&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;반응형은 화면을 줄이는 일이 아니라 &lt;strong&gt;정보 우선순위를 다시 정하는 일&lt;/strong&gt;이다(짧은 라벨, 큰 터치 영역, 다른 내비게이션). 크기별 버전을 나란히 보여 주면 그 판단이 프롬프트 기록 속이 아니라 &lt;strong&gt;눈앞에&lt;/strong&gt; 드러난다.&lt;/li&gt;
+&lt;li&gt;실무 팁: AI 시안을 받으면 데스크톱만 보지 말고, 폰 폭에서 &lt;strong&gt;제목 줄바꿈·버튼 크기·카드 순서&lt;/strong&gt;부터 확인하라. 요즘 도구들이 자동으로 해 주는 부분과 사람이 판단해야 할 부분이 정확히 거기서 갈린다.&lt;/li&gt;
+&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>[12/7] 세컨드 브레인: ‘저장하는 걸 깜빡해도’ 볼트가 기억한다 — obsidian-second-brain 0.21 ‘조용해지면 자동 저장’, Claude Obsidian 3.1은 ‘노트 속 문장이 AI 명령이 되지 않게’ 잠금 강화</title>
+<id>https://codemwk.github.io/aipaper-newspaper/obsidian-idle-save-vault-safety-6f49bf0f1b8f</id>
+<link href="https://codemwk.github.io/aipaper-newspaper/obsidian-idle-save-vault-safety-6f49bf0f1b8f/" rel="alternate" type="text/html"/>
+<updated>2026-12-06T22:16:33Z</updated>
+<published>2026-12-06T22:16:33Z</published>
+<category term="세컨드 브레인"/>
+<summary>Claude Code와 Obsidian을 잇는 두 오픈소스 플러그인이 같은 주에 업데이트됐다. obsidian-second-brain 0.21.0(12/5)은 채팅이 5분간 조용하면 아직 저장 안 된 부분만 백그라운드로 볼트에 저장하는 ‘Idle Save’를 넣었다(기본 꺼짐, 저장 1회마다 Claude 실행 1회). Claude Obsidian 3.1.0(12/4)은 노트 내용을 모델 지시문 밖으로 빼고, 숨은 제어문자를 지우고, 수집·검사 작업자의 셸 실행을 막았다. 자동으로 들어오는 기억이 늘수록 ‘안전한 기억’이 같이 필요해졌다.</summary>
+<content type="html">&lt;p&gt;&lt;em&gt;Claude Code와 Obsidian을 잇는 두 오픈소스 플러그인이 같은 주에 업데이트됐다. obsidian-second-brain 0.21.0(12/5)은 채팅이 5분간 조용하면 아직 저장 안 된 부분만 백그라운드로 볼트에 저장하는 ‘Idle Save’를 넣었다(기본 꺼짐, 저장 1회마다 Claude 실행 1회). Claude Obsidian 3.1.0(12/4)은 노트 내용을 모델 지시문 밖으로 빼고, 숨은 제어문자를 지우고, 수집·검사 작업자의 셸 실행을 막았다. 자동으로 들어오는 기억이 늘수록 ‘안전한 기억’이 같이 필요해졌다.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; 세컨드 브레인&lt;/p&gt;
+&lt;h2&gt;한줄 요약&lt;/h2&gt;
+&lt;p&gt;
+AI 세컨드 브레인의 두 숙제 — &lt;strong&gt;“기록이 빠지는 문제”&lt;/strong&gt;와 &lt;strong&gt;“기록이 독이 되는 문제”&lt;/strong&gt; — 를 두 플러그인이 각각 한 칸씩 풀었다.
+&lt;/p&gt;
+&lt;h2&gt;obsidian-second-brain 0.21.0 ‘Idle Save’ (12/5)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;문제:&lt;/strong&gt; 지금까진 사용자가 &lt;code&gt;/obsidian-save&lt;/code&gt;를 직접 쳐야 볼트가 그 세션의 작업을 알았다. 깜빡하면 다음 세션은 그 일을 전혀 모른다(&lt;a href="https://github.com/eugeniughelbur/obsidian-second-brain/releases"&gt;GitHub 릴리스&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;해결:&lt;/strong&gt; 답변이 끝나고 &lt;strong&gt;5분간 조용하면&lt;/strong&gt; 백그라운드 Claude가 아직 저장 안 된 부분만 볼트에 저장한다. 새 메시지가 오면 타이머 리셋, 채팅을 닫으면 즉시 저장.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;안전 설계:&lt;/strong&gt; 저장용 실행은 읽기·쓰기·편집·검색 도구만 쓰고 셸·MCP·사용자 훅은 끈다. 대화에서 도구 출력·주입된 문맥은 빼고 사용자와 에이전트의 말만 넘기며, 비밀번호처럼 생긴 문자열은 먼저 가린다. 같은 대목을 두 번 보내지 않고, 저장은 한 번에 하나만 돌아 같은 데일리 노트를 동시에 고치지 않는다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;비용:&lt;/strong&gt; 기본은 꺼짐(&lt;code&gt;OBSIDIAN_IDLE_SAVE_ENABLED=1&lt;/code&gt;로 켬). 저장 1회 = Claude 실행 1회로 내 요금제 사용량을 쓴다. 기본 모델은 Sonnet.&lt;/li&gt;
+&lt;li&gt;덤: 근거가 ‘추측’인 출처는 기존 노트를 스스로 덮어쓰지 못하게 막았다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Claude Obsidian 3.1.0 (12/4)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;신뢰할 수 없는 내용 격리:&lt;/strong&gt; 노트에서 가져온 텍스트를 모델의 지시문(system) 밖에 두고, 숨은 제어문자·방향 전환 문자를 제거한다. 수집(ingest)·검사(lint) 작업자는 &lt;strong&gt;더 이상 셸 명령을 못 돌린다&lt;/strong&gt;(&lt;a href="https://github.com/AgriciDaniel/claude-obsidian/releases/tag/v3.1.0"&gt;GitHub 릴리스&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;세션 시작 문맥 축소:&lt;/strong&gt; 매 세션 자동으로 읽히는 ‘hot’ 메모 한도를 32KB에서 &lt;strong&gt;8KB&lt;/strong&gt;로 줄였다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;튼튼함:&lt;/strong&gt; 충돌·동기화 폴더(iCloud 등)에서 저장이 깨지지 않게 하고, 수천 건 쌓인 작업 기록을 정리하는 명령 추가. macOS·iCloud에서 흔한 한글 등 유니코드 파일명 표기 차이(NFC/NFD) 때문에 링크가 안 열리던 문제도 고쳤다.&lt;/li&gt;
+&lt;li&gt;Google Antigravity·ZCode 지원 추가.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+&amp;gt; 지난번 저장하신 claude-mem·기억 신선도(enquire-mcp) 이야기와 이어지는 소식 — 자동 저장이 늘수록 ‘무엇을, 어떤 권한으로’ 저장하나가 관건이 된다.
+&lt;/p&gt;
+&lt;h2&gt;왜 중요한가&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;자동 기억은 편하지만, 볼트가 에이전트의 &lt;strong&gt;장기 문맥&lt;/strong&gt;이 되는 순간 노트 한 줄이 ‘명령’으로 오인될 수 있다(프롬프트 인젝션). 두 업데이트는 같은 결론을 가리킨다: &lt;strong&gt;기억 쓰기는 자동으로, 권한은 최소로.&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Obsidian + Claude Code로 LLM Wiki를 꾸리는 사람이라면, iCloud 동기화 볼트의 유니코드 링크 수정만으로도 3.1 업데이트 가치가 있다.&lt;/li&gt;
+&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>[12/7] GitHub 이번 주: ‘에이전트용 블렌더’를 1.7MB로 — forma, 공개 닷새 만에 별 1만1천 개. AI가 3D 모델을 만들 때 무거운 블렌더 대신 쓰는 초경량 엔진</title>
+<id>https://codemwk.github.io/aipaper-newspaper/github-forma-3d-agents-4962cbcb2547</id>
+<link href="https://codemwk.github.io/aipaper-newspaper/github-forma-3d-agents-4962cbcb2547/" rel="alternate" type="text/html"/>
+<updated>2026-12-06T22:16:33Z</updated>
+<published>2026-12-06T22:16:33Z</published>
+<category term="GitHub 트렌드"/>
+<summary>12/2(한국시간 12/3) 만들어진 wrong-nebula/forma가 12/7 기준 별 1만1천여 개를 모았다. AI 에이전트가 3D 모델을 만들 때 쓰던 ‘헤드리스 블렌더 + 파이썬 스크립트’를 1.7MB짜리 Rust 프로그램 하나로 대체하겠다는 프로젝트다. 도형을 파이프처럼 이어 붙이는 짧은 언어, ‘윗면 테두리’처럼 이름으로 고르는 선택자, GPU 없는 미리보기 렌더, GLB·STEP·STL 내보내기, 도구 4개짜리 MCP 서버를 제공한다. 블렌더 대비 77~89배 빠르고 토큰 3.5배 절약이라는 비교표는 프로젝트 자체 측정이다. 라이선스 GPL-3.0.</summary>
+<content type="html">&lt;p&gt;&lt;em&gt;12/2(한국시간 12/3) 만들어진 wrong-nebula/forma가 12/7 기준 별 1만1천여 개를 모았다. AI 에이전트가 3D 모델을 만들 때 쓰던 ‘헤드리스 블렌더 + 파이썬 스크립트’를 1.7MB짜리 Rust 프로그램 하나로 대체하겠다는 프로젝트다. 도형을 파이프처럼 이어 붙이는 짧은 언어, ‘윗면 테두리’처럼 이름으로 고르는 선택자, GPU 없는 미리보기 렌더, GLB·STEP·STL 내보내기, 도구 4개짜리 MCP 서버를 제공한다. 블렌더 대비 77~89배 빠르고 토큰 3.5배 절약이라는 비교표는 프로젝트 자체 측정이다. 라이선스 GPL-3.0.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; GitHub 트렌드&lt;/p&gt;
+&lt;h2&gt;한줄 요약&lt;/h2&gt;
+&lt;p&gt;
+에이전트에게 3D를 시키면 지금까진 &lt;strong&gt;953MB짜리 블렌더&lt;/strong&gt;를 화면 없이 띄우고 파이썬 코드를 쓰게 했다. forma는 “에이전트가 쓰기 쉬운 3D 도구를 처음부터 다시 만들자”는 발상이다(&lt;a href="https://github.com/wrong-nebula/forma"&gt;GitHub&lt;/a&gt;).
+&lt;/p&gt;
+&lt;h2&gt;무엇을 하나 (쉽게)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;짧은 조립 언어:&lt;/strong&gt; “상자 → 모서리 깎기 → 속 비우기 → 구멍 뚫기”를 한 줄로 잇는다. 꼭짓점 번호 대신 ‘세로 모서리’, ‘윗면 테두리’처럼 &lt;strong&gt;이름으로 부위를 고른다&lt;/strong&gt; — 에이전트가 번호를 헷갈려 망가뜨리는 일을 줄이려는 설계.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;스스로 검사:&lt;/strong&gt; 부품끼리 겹치는지·벽 두께가 너무 얇은지 등을 규칙으로 점검해 알려 준다(문제가 없으면 추가 출력 0).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;눈으로 확인:&lt;/strong&gt; GPU 없이 4방향 미리보기 PNG를 몇 ms 만에 만들고, 치수가 들어간 도면 SVG도 뽑는다. 에이전트가 “보고 고치는” 반복이 빨라진다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;내보내기:&lt;/strong&gt; GLB(웹·게임), STEP(CAD), STL·3MF(3D 프린팅) 등. 단위(mm 등)를 선언하면 파일에 반영.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;연결:&lt;/strong&gt; MCP 서버(도구 4개, 스키마 약 900토큰)로 Claude Code·Codex·Cursor 등에 붙인다. npm으로 설치 없이 돌릴 수도 있다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;숫자 (프로젝트 자체 비교)&lt;/h2&gt;
+&lt;table&gt;
+&lt;tr&gt;&lt;th&gt;항목&lt;/th&gt;&lt;th&gt;헤드리스 블렌더&lt;/th&gt;&lt;th&gt;forma&lt;/th&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;첫 실행+내보내기&lt;/td&gt;&lt;td&gt;약 1.3초&lt;/td&gt;&lt;td&gt;약 15ms&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;12개 모델 생성 토큰&lt;/td&gt;&lt;td&gt;약 29만&lt;/td&gt;&lt;td&gt;약 8.5만&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;통과율&lt;/td&gt;&lt;td&gt;79.1%&lt;/td&gt;&lt;td&gt;95.5~100%&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;설치 크기&lt;/td&gt;&lt;td&gt;953MB&lt;/td&gt;&lt;td&gt;약 1.7MB&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;h2&gt;왜 뜨나&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;이번 주 GitHub는 여전히 &lt;strong&gt;‘에이전트에게 기존 소프트웨어를 쥐여 주는 도구’&lt;/strong&gt;가 강세다(여러 코딩 에이전트를 병렬로 돌리는 orca, 기존 프로그램을 CLI로 감싸는 CLI-Anything 등). forma는 그 방향을 3D로 옮기되, 감싸는 대신 &lt;strong&gt;에이전트 전용으로 새로 짰다&lt;/strong&gt;는 점이 다르다.&lt;/li&gt;
+&lt;li&gt;3D 프린팅 부품, 제품 목업, 게임 소품을 말로 만드는 흐름이 실용권에 들어오고 있다. 다만 만든 지 일주일 된 프로젝트이고 GPL-3.0이라 상업 제품에 넣을 땐 라이선스를 확인해야 한다.&lt;/li&gt;
+&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>[12/7] AI 모델: OpenBMB ‘MiniCPM5-15B-A2.5B’ — 전체 150억·활성 25억짜리 MoE를 아이폰에서. 메모리 약 3GB로 초당 30토큰, Claude Code·Codex 같은 하네스에 붙는 ‘온디바이스 에이전트’용 Apache-2.0</title>
+<id>https://codemwk.github.io/aipaper-newspaper/minicpm5-on-device-moe-7207981e34cd</id>
+<link href="https://codemwk.github.io/aipaper-newspaper/minicpm5-on-device-moe-7207981e34cd/" rel="alternate" type="text/html"/>
+<updated>2026-12-06T22:15:00Z</updated>
+<published>2026-12-06T22:15:00Z</published>
+<category term="AI 모델"/>
+<summary>중국 OpenBMB가 12/3 MiniCPM5-15B-A2.5B를 Apache-2.0으로 공개했다. 전체 15B, 한 번에 2.5B만 쓰는 MoE로 ‘폰·PC에서 도는 에이전트’를 겨냥했다. 회사 발표로는 아이폰 18 Pro Max에서 메모리 제약 없이 초당 52토큰, 약 3GB 메모리로 초당 30토큰. 전문가 미리 불러오기(prefetch) 예측을 학습에 넣어 정확도를 평균 약 11% 올렸다고 한다. Codex·Claude Code·DeepSeek Harness 호환을 내세우고, GGUF·MLX·LiteRT 등 변환본을 함께 냈다. 수치는 모두 제작사 주장이다.</summary>
+<content type="html">&lt;p&gt;&lt;em&gt;중국 OpenBMB가 12/3 MiniCPM5-15B-A2.5B를 Apache-2.0으로 공개했다. 전체 15B, 한 번에 2.5B만 쓰는 MoE로 ‘폰·PC에서 도는 에이전트’를 겨냥했다. 회사 발표로는 아이폰 18 Pro Max에서 메모리 제약 없이 초당 52토큰, 약 3GB 메모리로 초당 30토큰. 전문가 미리 불러오기(prefetch) 예측을 학습에 넣어 정확도를 평균 약 11% 올렸다고 한다. Codex·Claude Code·DeepSeek Harness 호환을 내세우고, GGUF·MLX·LiteRT 등 변환본을 함께 냈다. 수치는 모두 제작사 주장이다.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; AI 모델&lt;/p&gt;
+&lt;h2&gt;한줄 요약&lt;/h2&gt;
+&lt;p&gt;
+‘작은 모델’ 경쟁이 &lt;strong&gt;‘폰에서 에이전트 일을 끝까지 하는 모델’&lt;/strong&gt; 경쟁으로 옮겨 가고 있다. MiniCPM5-15B-A2.5B는 그 목표를 이름부터 내걸었다(&lt;a href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B"&gt;Hugging Face 모델 카드&lt;/a&gt;).
+&lt;/p&gt;
+&lt;h2&gt;무엇인가&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;구조:&lt;/strong&gt; 전체 150억 파라미터 중 토큰마다 25억만 쓰는 희소 MoE. 생각 모드 지원. 라이선스 Apache-2.0.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;속도(제작사 측정):&lt;/strong&gt; 아이폰 18 Pro Max에서 메모리 제약이 없을 때 초당 52토큰, &lt;strong&gt;메모리 약 3GB&lt;/strong&gt;로 줄여도 초당 30토큰. 비결로 ‘필요한 전문가를 미리 불러오는’ 경로 예측을 학습 단계부터 넣은 점(native prefetch-routing)을 들었다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;에이전트 호환:&lt;/strong&gt; Codex, Claude Code, DeepSeek Harness, WorkBuddy 같은 에이전트 하네스에 붙여 업무·코딩 에이전트로 쓰는 걸 전제로 했다. “개인 데이터를 기기 밖으로 내보내지 않는다”가 핵심 메시지.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;수학:&lt;/strong&gt; 2026 중국 수학올림피아드(CMO) 결선에 공식 참가해 126점 중 123점으로 금메달 인증을 받았다고 밝혔다. IMO 2026 점수(32점)는 &lt;strong&gt;자체 채점&lt;/strong&gt;이라 별개로 봐야 한다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;바로 써 보려면&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;같은 날 GGUF(llama.cpp·Ollama·LM Studio), &lt;strong&gt;MLX 4비트(애플 실리콘)&lt;/strong&gt;, GPTQ, LiteRT 버전과 SFT·미드트레인·베이스 체크포인트까지 함께 올렸다. 아이폰은 TestFlight 데모 앱으로 약 6.8GB짜리 Q3 GGUF를 돌린다(iOS 16 이상, 램 8GB 이상, 12GB 권장).&lt;/li&gt;
+&lt;li&gt;2B짜리 형제 모델(MiniCPM5-2B)도 같은 시리즈로 나왔다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;왜 중요한가&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Mac 로컬 LLM 붐(어제 본지 oMLX 기사)과 같은 흐름이다. &lt;strong&gt;활성 파라미터 2~3B급&lt;/strong&gt;이 노트북·폰에서 하네스를 돌릴 만큼 쓸 만해지면, 개인 비서·메모·자동화 일부는 클라우드 요금 없이 로컬로 넘어온다.&lt;/li&gt;
+&lt;li&gt;다만 벤치마크와 속도는 전부 제작사 수치다. 실제 에이전트 작업(도구 호출이 수십 번 이어지는 일)에서 얼마나 버티는지는 직접 돌려 봐야 안다.&lt;/li&gt;
+&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>[12/7] AI 콘텐츠: ElevenLabs ‘API 한 번 호출에 완성 영상’ — 이미지·영상·목소리·음악·효과음·립싱크를 캔버스에서 한 번 짜 두면, 새 제품 사진만 넣어 계속 찍어 낸다</title>
+<id>https://codemwk.github.io/aipaper-newspaper/elevenlabs-flows-api-fefb0f7cf360</id>
+<link href="https://codemwk.github.io/aipaper-newspaper/elevenlabs-flows-api-fefb0f7cf360/" rel="alternate" type="text/html"/>
+<updated>2026-12-06T22:10:00Z</updated>
+<published>2026-12-06T22:10:00Z</published>
+<category term="AI 콘텐츠"/>
+<summary>ElevenLabs가 12/4 이미지·영상 API로 ElevenCreative Flows 전체 파이프라인을 실행할 수 있게 했다. 캔버스에서 노드로 짠 흐름(제품 사진→영상 클립→내레이션→음악→발표자 립싱크→타임라인 편집)을 API로 호출하면 완성 파일이 돌아온다. 캐릭터 이미지나 글로 만든 목소리가 매번 같은 소리로 나오고, Studio 편집기가 노드로 들어왔다. Seedance 2.5 4K, Kling 4, GPT Image 2.6, FLUX 3 Max 등이 쓰이며 MCP로도 열린다. Pro 요금제 이상.</summary>
+<content type="html">&lt;p&gt;&lt;em&gt;ElevenLabs가 12/4 이미지·영상 API로 ElevenCreative Flows 전체 파이프라인을 실행할 수 있게 했다. 캔버스에서 노드로 짠 흐름(제품 사진→영상 클립→내레이션→음악→발표자 립싱크→타임라인 편집)을 API로 호출하면 완성 파일이 돌아온다. 캐릭터 이미지나 글로 만든 목소리가 매번 같은 소리로 나오고, Studio 편집기가 노드로 들어왔다. Seedance 2.5 4K, Kling 4, GPT Image 2.6, FLUX 3 Max 등이 쓰이며 MCP로도 열린다. Pro 요금제 이상.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; AI 콘텐츠&lt;/p&gt;
+&lt;h2&gt;한줄 요약&lt;/h2&gt;
+&lt;p&gt;
+생성 AI 영상 제작의 귀찮은 부분은 &lt;strong&gt;생성이 아니라 이어 붙이기&lt;/strong&gt;였다. ElevenLabs는 그 ‘이어 붙이기’를 템플릿으로 저장하고 API로 반복 실행하게 만들었다(&lt;a href="https://elevenlabs.io/blog/image-video-api"&gt;ElevenLabs 블로그, 12/4&lt;/a&gt;).
+&lt;/p&gt;
+&lt;h2&gt;무엇이 바뀌었나&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;완성본을 돌려주는 API:&lt;/strong&gt; 예를 들어 ‘제품 이미지 → 영상 클립 → TTS 내레이션 → 음악 → 발표자 립싱크’ 흐름을 만들어 두고, 새 제품 사진과 대본만 넣어 호출하면 &lt;strong&gt;완성 영상&lt;/strong&gt;이 나온다. 결과가 준비되면 웹훅으로 알림.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;역할 분담:&lt;/strong&gt; 마케팅팀이 캔버스에서 템플릿을 한 번 만들고, 개발팀이 SKU(상품)마다 돌린다. 결과물은 다시 캔버스로 열어 수정·재시도·단계 추가가 가능.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;흐름을 말로 짜기:&lt;/strong&gt; 노드를 직접 연결하거나, 원하는 걸 설명하면 Flows Agent가 파이프라인을 조립한다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;같은 목소리 유지:&lt;/strong&gt; Voice Design 노드가 글 설명이나 &lt;strong&gt;캐릭터 이미지&lt;/strong&gt;로 새 목소리를 만들고, 그 목소리가 흐름 안 모든 대본을 읽는다. 시리즈물 캐릭터의 일관성 문제를 오디오 쪽에서 푼다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;편집까지 노드로:&lt;/strong&gt; Studio 영상 편집기가 Studio 노드로 들어와, 연결된 영상·이미지·오디오·텍스트가 멀티트랙 타임라인에 놓인다. 원하는 영상 설명만으로 Flows Agent가 타임라인을 짜기도 한다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;모델 선택:&lt;/strong&gt; 최근 추가된 Seedance 2.5 4K, Kling 4, GPT Image 2.6, FLUX 3 Max 등. Topaz 업스케일 세부 조절, 기본 모델·비율·해상도 설정을 팀과 에이전트가 공유.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;어떻게 쓰나&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;API는 &lt;strong&gt;Pro 요금제 이상&lt;/strong&gt;. 같은 모델과 노드는 ElevenLabs MCP로 Claude·ChatGPT·Cursor에서도 쓸 수 있고, OAuth 한 번이면 API 키 관리가 필요 없다고 회사는 설명한다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;왜 중요한가&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;영상 생성 모델 경쟁은 이미 ‘누가 더 예쁘게’보다 &lt;strong&gt;‘누가 반복 생산 라인을 쥐나’&lt;/strong&gt;로 넘어가고 있다. 오디오(목소리·음악·효과음)를 자체 보유한 ElevenLabs가 영상 모델은 외부 것을 끌어다 &lt;strong&gt;조립 공장&lt;/strong&gt; 역할을 노리는 구도.&lt;/li&gt;
+&lt;li&gt;개인 콘텐츠 자동화 관점에선, 숏폼·상품 소개처럼 &lt;strong&gt;형식이 정해진 영상&lt;/strong&gt;을 매일 찍어 내는 데 ‘템플릿 + API’ 조합이 가장 현실적인 경로다. 단, 요금은 Pro 이상이고 외부 모델 사용량이 함께 붙는다는 점은 계산에 넣어야 한다.&lt;/li&gt;
+&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>[12/7] AI 트레이딩: ‘건별 승인’ 다음 단계가 왔다 — Coinbase Wallet MCP, 하루 한도만 정하면 에이전트 지갑이 승인 없이 거래. Reya는 ‘금리 인하 확률 40% 아래면 롱 절반 축소’ 같은 조건 자동매매</title>
+<id>https://codemwk.github.io/aipaper-newspaper/coinbase-wallet-headless-reya-38cff96ba413</id>
+<link href="https://codemwk.github.io/aipaper-newspaper/coinbase-wallet-headless-reya-38cff96ba413/" rel="alternate" type="text/html"/>
+<updated>2026-12-06T22:05:00Z</updated>
+<published>2026-12-06T22:05:00Z</published>
+<category term="AI 트레이딩"/>
+<summary>Coinbase Wallet MCP가 12/3 v0.3.4에서 ‘헤드리스’ 모드를 추가했다. 사용자의 본 지갑과 분리된 에이전트 전용 지갑이, 사용자가 저장한 24시간 달러 한도 안에서 거래마다 승인 없이 서명한다. 한도를 저장하기 전엔 한 푼도 못 쓰고, 기본값은 여전히 건별 승인 모드다. 같은 주 온체인 거래소 Reya는 Polymarket 예측시장 확률을 자동매매 조건으로 쓰게 했다. 전용 계좌엔 출금 권한이 없고, 손실 한도에 닿으면 포지션을 닫고 멈춘다.</summary>
+<content type="html">&lt;p&gt;&lt;em&gt;Coinbase Wallet MCP가 12/3 v0.3.4에서 ‘헤드리스’ 모드를 추가했다. 사용자의 본 지갑과 분리된 에이전트 전용 지갑이, 사용자가 저장한 24시간 달러 한도 안에서 거래마다 승인 없이 서명한다. 한도를 저장하기 전엔 한 푼도 못 쓰고, 기본값은 여전히 건별 승인 모드다. 같은 주 온체인 거래소 Reya는 Polymarket 예측시장 확률을 자동매매 조건으로 쓰게 했다. 전용 계좌엔 출금 권한이 없고, 손실 한도에 닿으면 포지션을 닫고 멈춘다.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; AI 트레이딩&lt;/p&gt;
+&lt;h2&gt;한줄 요약&lt;/h2&gt;
+&lt;p&gt;
+12/2 본지가 정리한 ‘에이전트 브레이크 3종’(읽기 전용·주문마다 2FA·서버쪽 한도) 중, 시장은 &lt;strong&gt;‘한도 안에서는 사람 승인 없이’&lt;/strong&gt; 쪽으로 한 걸음 더 갔다. 대신 &lt;strong&gt;돈 주머니 자체를 분리&lt;/strong&gt;하는 방식이다.
+&lt;/p&gt;
+&lt;h2&gt;Coinbase Wallet MCP 헤드리스 모드 (12/3)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;이전 버전 스킬 문서는 쓰기 도구에 &lt;strong&gt;승인 모드 하나뿐&lt;/strong&gt;이라고 명시했다. 사용자가 링크로 거래마다 승인하는 방식. v0.3.4(12/3 Coinbase agents 저장소 병합)가 에이전트가 &lt;strong&gt;자기 지갑으로 직접 서명&lt;/strong&gt;하는 모드를 더했다(&lt;a href="https://onchainbeat.com/news/2026/12/coinbase-wallet-mcp-lets-ai-agents-trade-on-a-daily-budget/"&gt;OnchainBeat, 12/4&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;에이전트 지갑은 별도 주소·별도 잔고.&lt;/strong&gt; 사용자가 하루 달러 한도를 저장하기 전엔 쓸 수 없다(“기본 제공 한도 없음”). 한도는 &lt;strong&gt;24시간 롤링&lt;/strong&gt;이고 체인·앱 전체에 합산되며, Coinbase 서버쪽 최대치가 그 위에 또 걸린다. 송금·토큰 승인·스왑 투입액·유료 API 결제가 모두 한도에서 차감.&lt;/li&gt;
+&lt;li&gt;자율 거래는 Base 중심(일부 배포에서 Arbitrum·Polygon). 스킬엔 Hyperliquid 무기한 선물과 Polymarket 도구도 올라 있지만 ‘사용자별로 켜질 수 있음’ 표시이고, &lt;strong&gt;에이전트 지갑에서만&lt;/strong&gt; 주문된다. 첫 Hyperliquid 주문 때 Coinbase 빌더 수수료 승인이 붙을 수 있으나 금액은 명시되지 않았다.&lt;/li&gt;
+&lt;li&gt;노출을 늘리는 Hyperliquid 주문과 Polymarket 주문은 매번 지역 검사를 거치고, 웹 채팅 커넥터·클라우드 호스트·VPN 접속에선 거부된다. Coinbase는 “에이전트 행동의 정확성을 보장하지 않는다”고 문서에 적었다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;Reya Agentic × Polymarket (12/4)&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;온체인 ‘에이전트 거래소’ Reya가 Polymarket 확률을 자동매매 조건으로 쓰게 했다. 예: “다음 회의 미국 금리 인하 확률이 40% 아래로 떨어지면 비트코인 롱을 절반 줄여라” → 사용자가 전략을 승인하면 에이전트가 24시간 감시하다 주문(&lt;a href="https://en.bloomingbit.io/feed/news/125865"&gt;Bloomingbit, 12/3&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;안전장치: &lt;strong&gt;모의매매 먼저&lt;/strong&gt;, 자동매매 전용 계좌엔 &lt;strong&gt;출금 권한 없음&lt;/strong&gt;, 사용자가 정한 손실 한도에 닿으면 포지션 청산 후 정지.&lt;/li&gt;
+&lt;li&gt;Reya 스스로 한계도 말했다: 주가가 예측시장 확률보다 먼저 움직일 수 있고, 거래가 얇은 시장은 큰 주문 하나로 확률이 크게 흔들린다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+&amp;gt; 지난번 저장하신 MT5·RiskGate(에이전트 매매 안전장치)와 이어지는 소식 — 이번엔 ‘승인 버튼’ 대신 &lt;strong&gt;분리된 지갑·출금 금지·일일 한도&lt;/strong&gt;가 안전장치 역할을 한다.
+&lt;/p&gt;
+&lt;h2&gt;왜 중요한가&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;‘건별 승인’은 안전하지만 자동매매와 양립하기 어렵다. 업계 답은 &lt;strong&gt;“권한을 줄이는 대신 승인을 없앤다”&lt;/strong&gt;로 모이는 중: 전용 계좌, 출금 금지, 롤링 한도, 손실 시 자동 정지. 개인 전략 계좌를 거래소 서브계정으로 나눠 운영하는 방식과 같은 원리다.&lt;/li&gt;
+&lt;li&gt;다만 예측시장 확률 같은 &lt;strong&gt;새 신호원&lt;/strong&gt;은 조작·유동성 리스크가 크다. 신호가 얇으면 한도와 정지 규칙이 더 보수적이어야 한다.&lt;/li&gt;
+&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
+</entry>
+<entry>
+<title>[12/7] AI 비즈니스: Augment — 물류 회사에 ‘AI 직원 Augie’를 팔되, 좌석도 토큰도 아닌 ‘끝낸 일 한 건’마다 돈을 받는다. 시리즈 B 1억 달러, 매출은 올해 초의 20배</title>
+<id>https://codemwk.github.io/aipaper-newspaper/augment-ai-business-4d3abea4e4f2</id>
+<link href="https://codemwk.github.io/aipaper-newspaper/augment-ai-business-4d3abea4e4f2/" rel="alternate" type="text/html"/>
+<updated>2026-12-06T22:00:00Z</updated>
+<published>2026-12-06T22:00:00Z</published>
+<category term="AI 비즈니스"/>
+<summary>샌프란시스코의 Augment가 12/1 Generation Investment Management 주도로 1억 달러 시리즈 B를 받았다(누적 2억1천만 달러, 기업가치 비공개). 화물 중개사·운송사·도매 유통사에서 전화·이메일·포털·사내 시스템을 오가며 배차, 운송 추적, 서류 회수, 견적, 고객 응대를 하는 AI 에이전트 Augie를 판다. 가격은 ‘완료된 작업 단위’ 과금으로, 약속 시간이 상대 시스템에 확정되고 내 TMS에 기록돼야 1건으로 친다. 매출은 2026년 초 대비 20배라고 밝혔지만 금액은 공개하지 않았다.</summary>
+<content type="html">&lt;p&gt;&lt;em&gt;샌프란시스코의 Augment가 12/1 Generation Investment Management 주도로 1억 달러 시리즈 B를 받았다(누적 2억1천만 달러, 기업가치 비공개). 화물 중개사·운송사·도매 유통사에서 전화·이메일·포털·사내 시스템을 오가며 배차, 운송 추적, 서류 회수, 견적, 고객 응대를 하는 AI 에이전트 Augie를 판다. 가격은 ‘완료된 작업 단위’ 과금으로, 약속 시간이 상대 시스템에 확정되고 내 TMS에 기록돼야 1건으로 친다. 매출은 2026년 초 대비 20배라고 밝혔지만 금액은 공개하지 않았다.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; AI 비즈니스&lt;/p&gt;
+&lt;h2&gt;한줄 요약&lt;/h2&gt;
+&lt;p&gt;
+Augment는 AI를 ‘소프트웨어’가 아니라 &lt;strong&gt;‘일한 만큼 받는 외주 인력’&lt;/strong&gt;처럼 판다. 계약서에 “무엇이 완료인가”를 업무별로 정의하고, 그 기준을 못 채우면 청구하지 않는다(&lt;a href="https://www.goaugment.com/pricing"&gt;Augment 가격 페이지&lt;/a&gt;).
+&lt;/p&gt;
+&lt;h2&gt;누구에게 무엇을 파나&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;고객:&lt;/strong&gt; 화물 중개사(브로커), FTL·LTL 운송사, 자가 차량 운영사, B2B 도매 유통사. 물류 고객으로 Arrive Logistics, Echo Global Logistics, Werner, Penske Logistics, Schneider를 들었고, 이들이 관리하는 화물 규모를 합치면 1천억 달러라고 밝혔다. 유통 쪽은 ABC Supply, Watsco, ADI Global Distribution 등(합산 매출 1,600억 달러)(&lt;a href="https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution"&gt;FreightWaves, 12/1&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Augie가 하는 일:&lt;/strong&gt; 이메일·EDI·포털로 들어온 운송 의뢰를 읽어 운송관리시스템(TMS)에 화물을 만들고(Load Building), 운송사를 찾아 운임을 비교해 예약하고, 창고에 &lt;strong&gt;전화를 걸거나 포털에 로그인해&lt;/strong&gt; 상하차 약속을 잡고, 정기 위치 확인 전화를 돌리고, 인수증(POD)·선하증권(BOL)을 받아 정리한다. 도매 유통사에선 주문 처리·매입 채무·고객 문의까지.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;회사가 든 사례(자체 발표):&lt;/strong&gt; Armstrong Transport는 직원 1명당 처리 화물 2~3배, Nolan Transportation은 추적 작업 55% 감소, Ewing Outdoor Supply는 견적 시간 80% 단축.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;돈 버는 구조&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;완료 단위 과금:&lt;/strong&gt; 업무(워크플로)마다 따로 단가를 매기고, ‘완료 1건’마다 청구. 예: 약속은 상대 시설 시스템에서 확정되고 TMS에 기록돼야 ‘완료’, POD는 파일링·분류까지 돼야 ‘완료’. 공개 단가표는 없다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;최소 계약 없음 + 자동 구간 할인:&lt;/strong&gt; 성수기엔 늘고 비수기엔 줄어든다. 업무를 더 켤수록 단가가 내려간다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;작게 시작해 넓히기:&lt;/strong&gt; 대부분 약속 잡기나 추적 한두 업무로 시작해 한 분기 안에 ROI를 증명한 뒤 늘린다. 업무 추가는 “재협상이 아니라 스위치”라는 게 회사 설명. CEO는 몇몇 고객이 한두 달 만에 3~4개에서 16개 업무로 늘렸다고 말했다.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;예외 하나:&lt;/strong&gt; 팀이 같이 쓰는 지식 저장소(Knowledge Hub)는 &lt;strong&gt;좌석 과금&lt;/strong&gt;. 사람이 읽고 쓰는 도구는 좌석, AI가 대신 하는 일은 건당이라는 구분이다.&lt;/li&gt;
+&lt;li&gt;계약마다 고객성공 전담팀이 붙어 분기마다 업무 절차를 손본다. 순수 SaaS보다 &lt;strong&gt;서비스가 섞인&lt;/strong&gt; 구조다.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;숫자&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;이번 시리즈 B 1억 달러(누적 2억1천만 달러), 15개월 전 시리즈 A는 8,500만 달러(Redpoint 주도). 기존 투자자 Redpoint, 8VC, Shopify Ventures 등 참여.&lt;/li&gt;
+&lt;li&gt;매출 20배 성장(2026년 초 대비)과 “올해 150만 시간 절약”은 회사 주장. 시간 절약은 Augie가 쓴 시간을 사람이 같은 일을 할 때 걸릴 시간으로 환산해 더한 추정치다.&lt;/li&gt;
+&lt;li&gt;CEO Harish Abbott는 2022년 Shopify에 21억 달러에 팔린 풀필먼트 회사 Deliverr 공동창업자.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2&gt;왜 중요한가&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;물류는 아직도 &lt;strong&gt;전화·이메일·포털 로그인&lt;/strong&gt;으로 굴러가는 업종이다. API가 없는 곳에서 사람 대신 ‘연락하고 기록하는’ 에이전트는 모델 성능보다 &lt;strong&gt;업무 정의와 연동&lt;/strong&gt;이 경쟁력이다.&lt;/li&gt;
+&lt;li&gt;비즈니스 모델로 보면 Sierra(해결된 문의당 과금)에 이은 &lt;strong&gt;‘결과 과금’&lt;/strong&gt;의 B2B 물류판이다. 단, ‘완료’ 정의를 계약서에 박아 넣었다는 점이 핵심 — 결과 과금은 측정 기준을 누가 쥐느냐의 싸움이다.&lt;/li&gt;
+&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
+</entry>
 <entry>
 <title>[12/6] AI 모델: 딥마인드 AlphaTensor·FunSearch 주역들의 Hiverge, 4천만 달러 — ‘코드를 짜는’ 에이전트가 아니라 ‘더 나은 알고리즘을 찾는’ 에이전트 떼. 에어버스 위성 촬영 계획을 개선</title>
 <id>https://codemwk.github.io/aipaper-newspaper/hiverge-algorithm-discovery-7593e999d0e8</id>
 <link href="https://codemwk.github.io/aipaper-newspaper/hiverge-algorithm-discovery-7593e999d0e8/" rel="alternate" type="text/html"/>
-<updated>2026-12-05T22:08:54Z</updated>
-<published>2026-12-05T22:08:54Z</published>
+<updated>2026-12-05T22:45:00Z</updated>
+<published>2026-12-05T22:45:00Z</published>
 <category term="AI 모델"/>
 <summary>영국 케임브리지의 Hiverge가 12/3 Plural 주도, NVIDIA 참여로 4천만 달러를 조달했다고 밝혔다. 제품 ‘Hive’는 AI 연구 에이전트 여러 개가 알고리즘 후보를 제안·시험·진화시키며, 고객이 정한 지표(속도·지연·처리량·비용)로 직접 채점한다. 에이전트는 격리된 샌드박스에서 돌고 결과는 사람이 읽을 수 있는 코드로 나온다. 에어버스 디펜스 앤 스페이스는 관측위성의 촬영 계획 알고리즘을 개선했다. 창업자는 AlphaTensor·FunSearch를 이끈 알후세인 파우지, 베르나르디노 로메라-파레데스와 케임브리지 수학과 교수 함자 파우지.</summary>
 <content type="html">&lt;p&gt;&lt;em&gt;영국 케임브리지의 Hiverge가 12/3 Plural 주도, NVIDIA 참여로 4천만 달러를 조달했다고 밝혔다. 제품 ‘Hive’는 AI 연구 에이전트 여러 개가 알고리즘 후보를 제안·시험·진화시키며, 고객이 정한 지표(속도·지연·처리량·비용)로 직접 채점한다. 에이전트는 격리된 샌드박스에서 돌고 결과는 사람이 읽을 수 있는 코드로 나온다. 에어버스 디펜스 앤 스페이스는 관측위성의 촬영 계획 알고리즘을 개선했다. 창업자는 AlphaTensor·FunSearch를 이끈 알후세인 파우지, 베르나르디노 로메라-파레데스와 케임브리지 수학과 교수 함자 파우지.&lt;/em&gt;&lt;/p&gt;
@@ -43,8 +396,8 @@
 <title>[12/6] 새로운 각도: ‘스스로 고치는 AI는 고치는 실력도 늘까?’ — 자기개선 에이전트 실험 결과, 점수는 다 올랐지만 ‘더 나은 개선자’가 됐다는 증거는 일관되지 않았다. 대신 수정당 토큰은 줄었다</title>
 <id>https://codemwk.github.io/aipaper-newspaper/waiting-for-godel-rsi-0d7af0e09e53</id>
 <link href="https://codemwk.github.io/aipaper-newspaper/waiting-for-godel-rsi-0d7af0e09e53/" rel="alternate" type="text/html"/>
-<updated>2026-12-05T22:08:54Z</updated>
-<published>2026-12-05T22:08:54Z</published>
+<updated>2026-12-05T22:40:00Z</updated>
+<published>2026-12-05T22:40:00Z</published>
 <category term="새로운 각도"/>
 <summary>Inherent Laboratories·EPFL 연구진의 arXiv 논문 ‘Waiting for Gödel’은 ‘재귀적 자기개선(RSI)’을 측정하는 새 방법을 제안했다. 수정하는 쪽(editor)과 수정당하는 쪽(target)을 분리해, 처음 에이전트와 진화한 에이전트에게 같은 대상을 같은 예산으로 고치게 하고 결과를 비교한다. 5개 모델·3개 벤치마크(Polyglot, Terminal-Bench 2.0, ARC-AGI-3 커뮤니티 과제)에서 자기수정은 모든 모델의 과제 점수를 올렸지만, 진화한 editor가 처음 editor보다 일관되게 더 좋은 수정을 하진 못했다. 선행 연구의 ‘진화 효과’ 상당 부분은 시작 프롬프트를 조금 고치자 크게 줄었다.</summary>
 <content type="html">&lt;p&gt;&lt;em&gt;Inherent Laboratories·EPFL 연구진의 arXiv 논문 ‘Waiting for Gödel’은 ‘재귀적 자기개선(RSI)’을 측정하는 새 방법을 제안했다. 수정하는 쪽(editor)과 수정당하는 쪽(target)을 분리해, 처음 에이전트와 진화한 에이전트에게 같은 대상을 같은 예산으로 고치게 하고 결과를 비교한다. 5개 모델·3개 벤치마크(Polyglot, Terminal-Bench 2.0, ARC-AGI-3 커뮤니티 과제)에서 자기수정은 모든 모델의 과제 점수를 올렸지만, 진화한 editor가 처음 editor보다 일관되게 더 좋은 수정을 하진 못했다. 선행 연구의 ‘진화 효과’ 상당 부분은 시작 프롬프트를 조금 고치자 크게 줄었다.&lt;/em&gt;&lt;/p&gt;
@@ -82,8 +435,8 @@
 <title>[12/6] 디자인: Figma 에이전트에 ‘영상’을 첨부한다 — MP4(최대 50MB)를 레퍼런스로 화면을 만들거나 Figma Motion 애니메이션 참고로. 오디오·캔버스 위 영상은 아직 못 읽는다</title>
 <id>https://codemwk.github.io/aipaper-newspaper/figma-agent-video-reference-e1d1d06653fd</id>
 <link href="https://codemwk.github.io/aipaper-newspaper/figma-agent-video-reference-e1d1d06653fd/" rel="alternate" type="text/html"/>
-<updated>2026-12-05T22:08:54Z</updated>
-<published>2026-12-05T22:08:54Z</published>
+<updated>2026-12-05T22:35:00Z</updated>
+<published>2026-12-05T22:35:00Z</published>
 <category term="디자인 / UI·UX"/>
 <summary>Figma가 12/4 Figma 에이전트 채팅에 MP4 영상(최대 50MB)을 첨부하는 기능을 추가했다. 영상을 시각 레퍼런스로 삼아 디자인을 새로 만들거나 고치고, Figma Motion(애니메이션) 작업의 참고 자료로 쓴다. 제한도 분명하다: Figma Design에서만 되고, 오디오는 지원하지 않으며, 원본 영상을 편집하거나 디자인에 영상을 배치할 수 없고, 캔버스에 놓인 영상은 에이전트가 보지 못한다(채팅에 첨부해야 함). 같은 날 GitHub 트렌딩엔 figma/mcp-server-guide가 올라 있었다.</summary>
 <content type="html">&lt;p&gt;&lt;em&gt;Figma가 12/4 Figma 에이전트 채팅에 MP4 영상(최대 50MB)을 첨부하는 기능을 추가했다. 영상을 시각 레퍼런스로 삼아 디자인을 새로 만들거나 고치고, Figma Motion(애니메이션) 작업의 참고 자료로 쓴다. 제한도 분명하다: Figma Design에서만 되고, 오디오는 지원하지 않으며, 원본 영상을 편집하거나 디자인에 영상을 배치할 수 없고, 캔버스에 놓인 영상은 에이전트가 보지 못한다(채팅에 첨부해야 함). 같은 날 GitHub 트렌딩엔 figma/mcp-server-guide가 올라 있었다.&lt;/em&gt;&lt;/p&gt;
@@ -119,8 +472,8 @@
 <title>[12/6] 디자인: MagicPath Juice-1 — ‘디자인 감각’만 학습한 27B 모델. 브리프 하나로 사진까지 생성한 완성 HTML 페이지, 코딩 에이전트 밑에 ‘디자인 자문’으로 꽂는 플러그인. 자체 평가 ‘슬롭 없음’ 92% vs 67%</title>
 <id>https://codemwk.github.io/aipaper-newspaper/magicpath-juice-1-taste-5aa3f2242403</id>
 <link href="https://codemwk.github.io/aipaper-newspaper/magicpath-juice-1-taste-5aa3f2242403/" rel="alternate" type="text/html"/>
-<updated>2026-12-05T22:08:54Z</updated>
-<published>2026-12-05T22:08:54Z</published>
+<updated>2026-12-05T22:30:00Z</updated>
+<published>2026-12-05T22:30:00Z</published>
 <category term="디자인 / UI·UX"/>
 <summary>MagicPath CEO 피에트로 스키라노가 12/4(미국 시간) Juice-1을 ‘최초의 디자인 감각 모델’로 공개했다. 27B 모델로, 브리프를 주면 자체 생성한 사진을 포함한 완성 HTML 페이지 하나를 돌려준다. 리서치 프리뷰 앱·API·코딩 에이전트용 플러그인(MCP+스킬 파일)으로 제공된다. 자체 벤치마크 Slop Off에서 Juice 페이지의 92%가 ‘뻔한 AI 티(slop)’ 없이 나왔고 차점 모델은 67%였다고 주장한다. 다만 프롬프트·심사 모델·점수 모두 MagicPath가 만들었고, 독립 실사용 테스트에선 호출마다 결과 편차가 컸고 페이지당 0.64~2.21달러가 들었다.</summary>
 <content type="html">&lt;p&gt;&lt;em&gt;MagicPath CEO 피에트로 스키라노가 12/4(미국 시간) Juice-1을 ‘최초의 디자인 감각 모델’로 공개했다. 27B 모델로, 브리프를 주면 자체 생성한 사진을 포함한 완성 HTML 페이지 하나를 돌려준다. 리서치 프리뷰 앱·API·코딩 에이전트용 플러그인(MCP+스킬 파일)으로 제공된다. 자체 벤치마크 Slop Off에서 Juice 페이지의 92%가 ‘뻔한 AI 티(slop)’ 없이 나왔고 차점 모델은 67%였다고 주장한다. 다만 프롬프트·심사 모델·점수 모두 MagicPath가 만들었고, 독립 실사용 테스트에선 호출마다 결과 편차가 컸고 페이지당 0.64~2.21달러가 들었다.&lt;/em&gt;&lt;/p&gt;
@@ -155,8 +508,8 @@
 <title>[12/6] 세컨드 브레인: Obsidian Copilot 4.1.1 — 에이전트 답변의 ‘이 부분’을 골라 인용·코멘트로 되묻기, 자주 쓰는 팀원 고정, Claude가 크롬까지. 노트 인용 링크는 해당 제목으로 바로</title>
 <id>https://codemwk.github.io/aipaper-newspaper/obsidian-copilot-4-1-1-comments-44d33c03eae3</id>
 <link href="https://codemwk.github.io/aipaper-newspaper/obsidian-copilot-4-1-1-comments-44d33c03eae3/" rel="alternate" type="text/html"/>
-<updated>2026-12-05T22:08:54Z</updated>
-<published>2026-12-05T22:08:54Z</published>
+<updated>2026-12-05T22:25:00Z</updated>
+<published>2026-12-05T22:25:00Z</published>
 <category term="세컨드 브레인"/>
 <summary>Obsidian 안에서 Claude Code·Codex·OpenCode 같은 에이전트를 돌리는 Obsidian Copilot이 12/2 4.1.1을 냈다. 긴 답변의 원하는 구절을 선택해 Quote/Comment를 달고 여러 개를 한 번에 보내면 각 코멘트가 해당 구절에 붙어 전달된다. 자주 쓰는 ‘팀원(teammate)’ 에이전트를 앞줄에 고정하고, Claude 채팅은 Claude in Chrome으로 브라우저 작업까지 한다. 에이전트가 노트를 인용하면 해당 섹션 제목으로 열리고, 설정 파일을 못 읽으면 기본값으로 덮어쓰지 않고 백업을 남긴다. 12/4 EchoInk 2.9.7은 Obsidian 1.16 모바일 호환을 맞췄다.</summary>
 <content type="html">&lt;p&gt;&lt;em&gt;Obsidian 안에서 Claude Code·Codex·OpenCode 같은 에이전트를 돌리는 Obsidian Copilot이 12/2 4.1.1을 냈다. 긴 답변의 원하는 구절을 선택해 Quote/Comment를 달고 여러 개를 한 번에 보내면 각 코멘트가 해당 구절에 붙어 전달된다. 자주 쓰는 ‘팀원(teammate)’ 에이전트를 앞줄에 고정하고, Claude 채팅은 Claude in Chrome으로 브라우저 작업까지 한다. 에이전트가 노트를 인용하면 해당 섹션 제목으로 열리고, 설정 파일을 못 읽으면 기본값으로 덮어쓰지 않고 백업을 남긴다. 12/4 EchoInk 2.9.7은 Obsidian 1.16 모바일 호환을 맞췄다.&lt;/em&gt;&lt;/p&gt;
@@ -192,8 +545,8 @@
 <title>[12/6] GitHub 트렌드: jundot/omlx — ‘맥 메뉴바에서 켜는 로컬 LLM 서버’가 2.4만 스타. 대화 맥락을 SSD에 저장해 재시작 후에도 재계산 없이, 12/4 v0.8.5는 Qwen4 지원과 ‘MLX 변환 전 모델도 첫날 실행’</title>
 <id>https://codemwk.github.io/aipaper-newspaper/github-omlx-mac-local-llm-fe4fb1508d1e</id>
 <link href="https://codemwk.github.io/aipaper-newspaper/github-omlx-mac-local-llm-fe4fb1508d1e/" rel="alternate" type="text/html"/>
-<updated>2026-12-05T22:08:54Z</updated>
-<published>2026-12-05T22:08:54Z</published>
+<updated>2026-12-05T22:20:00Z</updated>
+<published>2026-12-05T22:20:00Z</published>
 <category term="GitHub 트렌드"/>
 <summary>애플 실리콘 맥용 LLM 추론 서버 oMLX가 GitHub 일간 트렌딩에 올랐다(약 2.44만 스타, Apache-2.0). 메뉴바 앱으로 켜고, 자주 쓰는 모델은 메모리에 고정·무거운 모델은 필요할 때 교체, KV 캐시를 RAM(핫)과 SSD(콜드) 두 층에 저장해 같은 앞부분을 가진 요청은 서버 재시작 뒤에도 재계산하지 않는다. 12/4 v0.8.5는 Qwen4-35B-A3B 지원, Hugging Face Transformers 실험 엔진(MLX 포팅 전 모델 실행), Qwen3.6·3.8 디코딩 최대 20% 가속을 담았다.</summary>
 <content type="html">&lt;p&gt;&lt;em&gt;애플 실리콘 맥용 LLM 추론 서버 oMLX가 GitHub 일간 트렌딩에 올랐다(약 2.44만 스타, Apache-2.0). 메뉴바 앱으로 켜고, 자주 쓰는 모델은 메모리에 고정·무거운 모델은 필요할 때 교체, KV 캐시를 RAM(핫)과 SSD(콜드) 두 층에 저장해 같은 앞부분을 가진 요청은 서버 재시작 뒤에도 재계산하지 않는다. 12/4 v0.8.5는 Qwen4-35B-A3B 지원, Hugging Face Transformers 실험 엔진(MLX 포팅 전 모델 실행), Qwen3.6·3.8 디코딩 최대 20% 가속을 담았다.&lt;/em&gt;&lt;/p&gt;
@@ -227,8 +580,8 @@
 <title>[12/6] AI 모델: 인도 Soket AI의 EKA-1 오픈 웨이트 — 26B 중 토큰당 3.6B만 쓰는 Mamba-2·MoE 하이브리드. 6만4천 토큰 생성까지 속도 저하 23%, 캐시는 0.26GiB</title>
 <id>https://codemwk.github.io/aipaper-newspaper/soket-eka-1-open-391643f96a01</id>
 <link href="https://codemwk.github.io/aipaper-newspaper/soket-eka-1-open-391643f96a01/" rel="alternate" type="text/html"/>
-<updated>2026-12-05T22:08:54Z</updated>
-<published>2026-12-05T22:08:54Z</published>
+<updated>2026-12-05T22:15:00Z</updated>
+<published>2026-12-05T22:15:00Z</published>
 <category term="AI 모델"/>
 <summary>인도 정부 IndiaAI Mission이 주도한 2,700만 달러 시드를 받은 벵갈루루의 Soket AI가 12/3 EKA-1 사후학습 체크포인트를 Hugging Face에 공개했다(Apache-2.0, 약관 동의 후 다운로드). 26.3B 파라미터 중 토큰당 3.6B만 활성, 52층 중 어텐션은 6층뿐이라 64K 토큰 시퀀스의 캐시·상태가 약 0.26GiB다. H100 한 장·동시 100요청에서 64K 생성 시 초당 3,087토큰으로 비교 모델 중 최고였다고 회사는 밝혔다. RL 전(SFT만) 버전이고 지시 따르기(IFEval)는 8개 중 꼴찌다.</summary>
 <content type="html">&lt;p&gt;&lt;em&gt;인도 정부 IndiaAI Mission이 주도한 2,700만 달러 시드를 받은 벵갈루루의 Soket AI가 12/3 EKA-1 사후학습 체크포인트를 Hugging Face에 공개했다(Apache-2.0, 약관 동의 후 다운로드). 26.3B 파라미터 중 토큰당 3.6B만 활성, 52층 중 어텐션은 6층뿐이라 64K 토큰 시퀀스의 캐시·상태가 약 0.26GiB다. H100 한 장·동시 100요청에서 64K 생성 시 초당 3,087토큰으로 비교 모델 중 최고였다고 회사는 밝혔다. RL 전(SFT만) 버전이고 지시 따르기(IFEval)는 8개 중 꼴찌다.&lt;/em&gt;&lt;/p&gt;
@@ -264,8 +617,8 @@ EKA-1은 “더 똑똑한 모델”보다 &lt;strong&gt;“에이전트가 수�
 <title>[12/6] AI 콘텐츠: 이미지 모델 ‘속도·대량 일관성’ 경쟁 — FLUX 3.1은 1메가픽셀 3초·장당 1.5센트, 클링 이미지 4.0은 프롬프트 하나로 같은 인물·제품 10장을 8K까지. 즈푸 칭잉은 4K 60프레임 10초 영상</title>
 <id>https://codemwk.github.io/aipaper-newspaper/flux-3-1-kling-image-4-65dd17e613f7</id>
 <link href="https://codemwk.github.io/aipaper-newspaper/flux-3-1-kling-image-4-65dd17e613f7/" rel="alternate" type="text/html"/>
-<updated>2026-12-05T22:08:54Z</updated>
-<published>2026-12-05T22:08:54Z</published>
+<updated>2026-12-05T22:10:00Z</updated>
+<published>2026-12-05T22:10:00Z</published>
 <category term="AI 콘텐츠"/>
 <summary>Black Forest Labs가 12/3 FLUX 3.1 Image를 냈다. 1MP 이미지를 약 3초에 생성·편집하고 16MP(4K)도 15초 안. fast 모드 장당 0.015달러, quality 모드 0.03달러(입력 이미지 포함). 마스크 편집, 색상 헥스코드 지정, 바운딩 박스 배치, 최대 여러 장 참조 일관성이 핵심이다. 12/5 Kling은 네이티브 2K·4K·8K의 Kling Image 4.0을 공개, 한 프롬프트로 스타일·인물을 유지한 이미지 최대 10장을 만든다. 12/4 즈푸(Zhipu)는 영상 서비스 칭잉을 10초·4K·60fps로 올리고 이달 안 ‘영상에서 효과음 생성’ 모델을 예고했다.</summary>
 <content type="html">&lt;p&gt;&lt;em&gt;Black Forest Labs가 12/3 FLUX 3.1 Image를 냈다. 1MP 이미지를 약 3초에 생성·편집하고 16MP(4K)도 15초 안. fast 모드 장당 0.015달러, quality 모드 0.03달러(입력 이미지 포함). 마스크 편집, 색상 헥스코드 지정, 바운딩 박스 배치, 최대 여러 장 참조 일관성이 핵심이다. 12/5 Kling은 네이티브 2K·4K·8K의 Kling Image 4.0을 공개, 한 프롬프트로 스타일·인물을 유지한 이미지 최대 10장을 만든다. 12/4 즈푸(Zhipu)는 영상 서비스 칭잉을 10초·4K·60fps로 올리고 이달 안 ‘영상에서 효과음 생성’ 모델을 예고했다.&lt;/em&gt;&lt;/p&gt;
@@ -806,522 +1159,6 @@ Cognition은 &lt;strong&gt;“개발자 한 명 몫의 일을 하는 에이전�
 &lt;ul&gt;
 &lt;li&gt;본지가 다룬 Cursor·Replit이 &lt;strong&gt;사람이 쓰는 편집기&lt;/strong&gt;를 팔았다면, Cognition은 &lt;strong&gt;사람 대신 일하는 동료&lt;/strong&gt;를 판다. 과금도 ‘좌석’에서 ‘일한 양’으로 옮겨 가는 중이다(Teams 좌석 요금이 사라진 게 그 신호).&lt;/li&gt;
 &lt;li&gt;쓰는 쪽 체크포인트: 저장소 하나·작업 유형 하나로 시작해 &lt;strong&gt;재작업 없이 머지된 PR 비율&lt;/strong&gt;을 재 보는 것. 사용 크레딧 단가는 반드시 서면 견적으로 받을 것.&lt;/li&gt;
-&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[12/4] 새로운 각도: AI는 ‘사람이 변했다’는 걸 잘 못 본다 — KAIST가 찾은 ‘임베딩 관성’, 오판의 76%가 옛 상태로 회귀. 보정 모듈 CHASE로 변화 탐지 최대 202.5%↑</title>
-<id>https://codemwk.github.io/aipaper-newspaper/kaist-chase-embedding-inertia-b35ec7d8cf98</id>
-<link href="https://codemwk.github.io/aipaper-newspaper/kaist-chase-embedding-inertia-b35ec7d8cf98/" rel="alternate" type="text/html"/>
-<updated>2026-12-03T22:55:00Z</updated>
-<published>2026-12-03T22:55:00Z</published>
-<category term="새로운 각도"/>
-<summary>KAIST 박찬영 교수팀이 계정·사용자·기업의 관계망을 보는 AI 7종을 시험해 보니, 상태가 바뀐 대상(성실하던 계정이 사기에 탈취됨, 건실하던 기업이 부실화)을 모두 더 못 맞혔다. 격차는 최대 55.1%p, 오답의 최대 76%가 ‘예전 상태’를 가리켰다. 주변 관계가 옛 모습 그대로라 AI의 숫자 표현(임베딩)이 과거에 묶이는 ‘임베딩 관성’ 때문이다. 팀이 만든 CHASE는 기존 시스템 마지막 분류 단계에 붙이는 모듈로, 변화 대상 탐지를 최대 202.5% 끌어올리고 격차를 최대 73% 줄였다. 12월 NeurIPS 2026 발표 예정, 금융 사기 데이터 검증은 아직이다.</summary>
-<content type="html">&lt;p&gt;&lt;em&gt;KAIST 박찬영 교수팀이 계정·사용자·기업의 관계망을 보는 AI 7종을 시험해 보니, 상태가 바뀐 대상(성실하던 계정이 사기에 탈취됨, 건실하던 기업이 부실화)을 모두 더 못 맞혔다. 격차는 최대 55.1%p, 오답의 최대 76%가 ‘예전 상태’를 가리켰다. 주변 관계가 옛 모습 그대로라 AI의 숫자 표현(임베딩)이 과거에 묶이는 ‘임베딩 관성’ 때문이다. 팀이 만든 CHASE는 기존 시스템 마지막 분류 단계에 붙이는 모듈로, 변화 대상 탐지를 최대 202.5% 끌어올리고 격차를 최대 73% 줄였다. 12월 NeurIPS 2026 발표 예정, 금융 사기 데이터 검증은 아직이다.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; 새로운 각도&lt;/p&gt;
-&lt;h2&gt;한줄 요약&lt;/h2&gt;
-&lt;p&gt;
-이직한 사람을 두고 “주변에 옛 회사 동료가 많으니 아직 거기 다니겠지”라고 판단하는 것. KAIST가 찾아낸 AI의 맹점이 딱 이 모양이다(&lt;a href="https://www.ajupress.com/view/20261203100403711"&gt;아주경제 영문판, 12/3&lt;/a&gt;).
-&lt;/p&gt;
-&lt;h2&gt;무엇을 발견했나&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;대상:&lt;/strong&gt; 누가 누구와 거래·소통하는지 &lt;strong&gt;관계망(그래프)&lt;/strong&gt;으로 보고 계정·기업이 정상인지 위험한지 판정하는 AI. 금융 이상거래·부도 탐지의 기본 구조다.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;실험:&lt;/strong&gt; 대표 모델 7종 모두, 상태가 바뀐 대상(연구팀 용어 ‘시프터’)에서 성적이 떨어졌다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;항목&lt;/th&gt;&lt;th&gt;수치&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;바뀐 대상 vs 그대로인 대상 성능 격차&lt;/td&gt;&lt;td&gt;최대 55.1%p&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;오답 중 ‘옛 상태’를 가리킨 비율&lt;/td&gt;&lt;td&gt;최대 76%&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;원인 ‘임베딩 관성’:&lt;/strong&gt; AI는 각 계정을 활동·관계로 만든 숫자 묶음(임베딩)으로 기억한다. 계정이 탈취돼도 &lt;strong&gt;주변 관계는 예전 그대로&lt;/strong&gt;라, 숫자가 과거에 닻을 내린 채 옛 판정을 반복한다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;CHASE는 어떻게 고치나&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;대상이 &lt;strong&gt;얼마나 변했는지&lt;/strong&gt; 재서 상태 변화 확률을 추정하고, 그 신호를 최종 판정에 넣어 옛 판정을 뒤집을 수 있게 한다.&lt;/li&gt;
-&lt;li&gt;학습 땐 변한 대상의 표현을 옛 상태에서 &lt;strong&gt;떼어 놓는다&lt;/strong&gt;. 이웃이 옛 상태와 닮았을수록 더 세게.&lt;/li&gt;
-&lt;li&gt;기존 시스템 구조를 바꾸지 않고 &lt;strong&gt;마지막 분류 단계에 덧붙이는&lt;/strong&gt; 방식. 학습 라운드당 추가 시간 0.14~0.5초(100만 대상 합성 데이터에선 약 15.2초), 실제 탐지 시점엔 부담 없음.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;결과&lt;/th&gt;&lt;th&gt;수치&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;변한 대상 탐지&lt;/td&gt;&lt;td&gt;최대 202.5% 향상&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;변한/안 변한 대상 격차&lt;/td&gt;&lt;td&gt;최대 73% 축소&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;안 변한 대상 성능&lt;/td&gt;&lt;td&gt;유지 또는 개선&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;h2&gt;한계&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;기존 데이터셋엔 의미 있는 상태 변화가 없어, 학술 협업·가짜뉴스 소비·음악 감상 실제 행동으로 데이터 3종을 새로 만들었다. &lt;strong&gt;금융 사기 데이터로는 아직 검증 전.&lt;/strong&gt;&lt;/li&gt;
-&lt;li&gt;변화를 ‘예/아니오’로 정해진 시점에만 본다. 다음 목표는 변화 강도 측정, 변화 예측, 실시간 추적.&lt;/li&gt;
-&lt;li&gt;논문: “Chasing Label Shifters” (NeurIPS 2026, arXiv 2610.17582). 금융기관과의 부도 탐지 프로젝트에서 “부도 → 회복 → 재부도” 기업을 본 것이 출발점.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;왜 중요한가&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;트레이딩·리스크 쪽에서 쓰는 AI도 &lt;strong&gt;“과거에 괜찮았던 것은 계속 괜찮다”&lt;/strong&gt;는 편향을 품을 수 있다는 경고다. 거래 상대·종목 평판을 관계망으로 판단하는 시스템이라면, 바뀐 상태를 따로 감시하는 장치가 필요하다.&lt;/li&gt;
-&lt;li&gt;개인 지식 관리에도 같은 교훈이 있다. 오래 쌓인 링크가 많은 노트일수록 &lt;strong&gt;내용이 바뀌어도 옛 맥락으로 읽힌다&lt;/strong&gt;. AI 메모리에 ‘최근 변경’ 신호를 따로 주는 이유다.&lt;/li&gt;
-&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[12/4] GitHub 트렌드: cursor/plugins 일간 +287 — 코딩 에이전트용 ‘앱스토어’에 회계(BILL·Xero)·소셜 예약(Publer)·Reddit까지. 서드파티 148개</title>
-<id>https://codemwk.github.io/aipaper-newspaper/github-cursor-plugins-saas-d678ad0f7612</id>
-<link href="https://codemwk.github.io/aipaper-newspaper/github-cursor-plugins-saas-d678ad0f7612/" rel="alternate" type="text/html"/>
-<updated>2026-12-03T22:50:00Z</updated>
-<published>2026-12-03T22:50:00Z</published>
-<category term="GitHub 트렌드"/>
-<summary>Cursor의 공식 플러그인 저장소 cursor/plugins가 12/4 GitHub 일간 트렌딩에 +287로 올랐다(약 2.1만 스타). 이번 주에만 BILL(매입·매출·지급), Xero(송장·은행 거래·재무 보고서), Publer(소셜 게시물 예약·분석), lemlist(아웃리치), Reddit(검색·읽기), Apero(퀘벡 식당 예약) 플러그인이 추가됐고, third_party 폴더는 148개가 됐다. 대부분 각 회사의 원격 MCP 서버에 OAuth로 붙는다. 코딩 도구가 회계·마케팅 같은 업무 앱의 실행 창구로 넓어지는 흐름이다. BILL 플러그인은 ‘실제 돈이 움직이니 지급 승인 전 반드시 검토’라고 적었다.</summary>
-<content type="html">&lt;p&gt;&lt;em&gt;Cursor의 공식 플러그인 저장소 cursor/plugins가 12/4 GitHub 일간 트렌딩에 +287로 올랐다(약 2.1만 스타). 이번 주에만 BILL(매입·매출·지급), Xero(송장·은행 거래·재무 보고서), Publer(소셜 게시물 예약·분석), lemlist(아웃리치), Reddit(검색·읽기), Apero(퀘벡 식당 예약) 플러그인이 추가됐고, third_party 폴더는 148개가 됐다. 대부분 각 회사의 원격 MCP 서버에 OAuth로 붙는다. 코딩 도구가 회계·마케팅 같은 업무 앱의 실행 창구로 넓어지는 흐름이다. BILL 플러그인은 ‘실제 돈이 움직이니 지급 승인 전 반드시 검토’라고 적었다.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; GitHub 트렌드&lt;/p&gt;
-&lt;h2&gt;한줄 요약&lt;/h2&gt;
-&lt;p&gt;
-“코딩 에이전트”라는 이름이 점점 안 맞는다. Cursor 플러그인 목록에 &lt;strong&gt;회계·결제·소셜 마케팅&lt;/strong&gt; 앱이 줄줄이 들어오고 있다(&lt;a href="https://github.com/cursor/plugins"&gt;cursor/plugins&lt;/a&gt;).
-&lt;/p&gt;
-&lt;h2&gt;평이하게 풀면&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;무엇:&lt;/strong&gt; Cursor 에이전트에 설치하는 플러그인 묶음과 그 규격. 플러그인 하나 = 해당 서비스의 &lt;strong&gt;MCP 서버 연결 + 사용법(스킬)&lt;/strong&gt;. 설정 화면에서 검색 후 설치하거나 채팅에 &lt;code&gt;/add-plugin 이름&lt;/code&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Cursor가 만든 것:&lt;/strong&gt; PR을 중요도별 ‘리뷰 캔버스’로 보여주기, 큰 작업을 병렬 클라우드 에이전트로 나누기(Orchestrate), 막힐 때 더 강한 모델에 묻기(Advisor) 등.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;서드파티:&lt;/strong&gt; Gmail·구글 드라이브·HubSpot·Salesforce·Zoom·Docusign 등 148개.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;이번 주 새로 들어온 것&lt;/h2&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;플러그인&lt;/th&gt;&lt;th&gt;할 수 있는 일&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;BILL&lt;/td&gt;&lt;td&gt;청구서·거래처·송장·고객·지급 관리 (OAuth, API 키 불필요)&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Xero&lt;/td&gt;&lt;td&gt;송장·연락처·지급·은행 거래·재무 보고서 읽기&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Publer&lt;/td&gt;&lt;td&gt;소셜 게시물 작성·예약·발행, 초안·미디어 관리, 성과·경쟁사 분석&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;lemlist&lt;/td&gt;&lt;td&gt;멀티채널 아웃리치 캠페인·시퀀스, 리드 보강, 발송 도메인 점검&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Reddit&lt;/td&gt;&lt;td&gt;게시물·댓글·커뮤니티·프로필 검색·읽기&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Apero&lt;/td&gt;&lt;td&gt;퀘벡 식당 예약 플랫폼 공식 MCP&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;h2&gt;함께 볼 숫자&lt;/h2&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;항목&lt;/th&gt;&lt;th&gt;내용&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;스타&lt;/td&gt;&lt;td&gt;약 2.14만, 일간 +287 (12/4 확인)&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;생성&lt;/td&gt;&lt;td&gt;2026년 1월&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;서드파티&lt;/td&gt;&lt;td&gt;148개 (12/4 기준)&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;h2&gt;왜 중요한가&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;에이전트가 &lt;strong&gt;돈을 움직이는 앱&lt;/strong&gt;(BILL·Xero)까지 닿기 시작했다. BILL 플러그인 문서는 “BILL은 실제 돈을 옮긴다. 청구서 생성·승인·지급 호출은 승인 전에 검토하라”고 적었다. 참고로 현재 저장소의 BILL 연결 주소는 &lt;code&gt;preprod&lt;/code&gt;(사전 운영) 게이트웨이로 표기돼 있다.&lt;/li&gt;
-&lt;li&gt;콘텐츠 운영자 입장에선 Publer·Reddit 조합이 흥미롭다. &lt;strong&gt;반응 조사 → 게시물 초안 → 예약&lt;/strong&gt;까지 한 대화에서 처리하는 그림이 가능해졌다. 단, 예약 발행은 되돌리기 어려우니 ‘초안까지만’ 맡기는 습관을 권한다.&lt;/li&gt;
-&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[12/4] 세컨드 브레인: Logseq 2.0.3 베타 — 마크다운 폴더를 DB 그래프로 옮기기 전 ‘미리보기’, 그래프별 REST API 토큰(암호화 그래프 포함), 200MiB 첨부 동기화</title>
-<id>https://codemwk.github.io/aipaper-newspaper/logseq-2-0-3-db-beta-062baf177966</id>
-<link href="https://codemwk.github.io/aipaper-newspaper/logseq-2-0-3-db-beta-062baf177966/" rel="alternate" type="text/html"/>
-<updated>2026-12-03T22:45:00Z</updated>
-<published>2026-12-03T22:45:00Z</published>
-<category term="세컨드 브레인"/>
-<summary>오픈소스 PKM 앱 Logseq가 12/3 DB 버전 베타 2.0.3을 냈다(2.0.2 이후 약 두 달 만). 기존 Logseq 파일 그래프나 일반 마크다운 폴더를 가져올 때 페이지·저널·블록 수를 먼저 보여주고, 건너뛴 항목 보고서를 내려받게 했다. 설정에서 Logseq REST API용 ‘그래프 단위’ 개인 액세스 토큰을 만들 수 있고 종단간 암호화 그래프도 지원한다. DB 그래프 동기화 첨부 한도는 200MiB로 커졌다. 반복 할 일 규칙 유지, 블록 순서 보존, 셀프호스팅 서버 스냅샷 다운로드 등 데이터 안전 수정도 많다.</summary>
-<content type="html">&lt;p&gt;&lt;em&gt;오픈소스 PKM 앱 Logseq가 12/3 DB 버전 베타 2.0.3을 냈다(2.0.2 이후 약 두 달 만). 기존 Logseq 파일 그래프나 일반 마크다운 폴더를 가져올 때 페이지·저널·블록 수를 먼저 보여주고, 건너뛴 항목 보고서를 내려받게 했다. 설정에서 Logseq REST API용 ‘그래프 단위’ 개인 액세스 토큰을 만들 수 있고 종단간 암호화 그래프도 지원한다. DB 그래프 동기화 첨부 한도는 200MiB로 커졌다. 반복 할 일 규칙 유지, 블록 순서 보존, 셀프호스팅 서버 스냅샷 다운로드 등 데이터 안전 수정도 많다.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; 세컨드 브레인&lt;/p&gt;
-&lt;h2&gt;한줄 요약&lt;/h2&gt;
-&lt;p&gt;
-세컨드 브레인을 옮길 때 가장 무서운 건 &lt;strong&gt;“뭐가 빠졌는지 모르는 것”&lt;/strong&gt;이다. Logseq 2.0.3은 가져오기 전에 숫자로 확인시켜 주고, 에이전트가 붙을 API 문은 &lt;strong&gt;그래프 단위로&lt;/strong&gt; 좁혔다(&lt;a href="https://github.com/logseq/logseq/releases"&gt;Logseq 2.0.3 릴리스, 12/3&lt;/a&gt;).
-&lt;/p&gt;
-&lt;h2&gt;새 기능&lt;/h2&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;기능&lt;/th&gt;&lt;th&gt;내용&lt;/th&gt;&lt;th&gt;의미&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;가져오기 미리보기&lt;/td&gt;&lt;td&gt;Logseq 파일 그래프·일반 마크다운 폴더를 DB 그래프로 가져오기 전 예상 페이지·저널·블록 수 확인, 건너뛴 항목 보고서 다운로드&lt;/td&gt;&lt;td&gt;Obsidian 볼트 같은 마크다운 폴더도 손실 여부를 보고 옮길 수 있음&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;그래프별 개인 액세스 토큰&lt;/td&gt;&lt;td&gt;설정에서 REST API 토큰 관리, 종단간 암호화 그래프도 지원&lt;/td&gt;&lt;td&gt;AI 도구에 &lt;strong&gt;전체 대신 특정 그래프만&lt;/strong&gt; 열어줄 수 있음&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;큰 첨부 동기화&lt;/td&gt;&lt;td&gt;DB 그래프 동기화 자산 최대 200MiB&lt;/td&gt;&lt;td&gt;PDF·녹음 파일 보관이 수월&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;h2&gt;눈여겨볼 개선·수정&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;검색이 페이지 제목 &lt;strong&gt;앞부분 일치&lt;/strong&gt;를 더 잘 올려주고, 슬래시 명령은 그룹 이름으로도 찾고 Tab으로 완성.&lt;/li&gt;
-&lt;li&gt;데스크톱 &lt;strong&gt;마크다운 미러&lt;/strong&gt;(DB 내용을 마크다운 파일로도 저장)는 블록 하나 고치면 그 부분만 다시 씀.&lt;/li&gt;
-&lt;li&gt;반복 할 일의 날짜를 지워도 &lt;strong&gt;반복 규칙 유지&lt;/strong&gt;, 사용자 지정 저널 날짜 형식에서도 저널 정체성 유지.&lt;/li&gt;
-&lt;li&gt;선택 블록 순서가 EDN 내보내기·가져오기에서 유지, 페이지를 블록으로 바꿔도 하위 블록이 안 떨어짐.&lt;/li&gt;
-&lt;li&gt;셀프호스팅 동기화 서버에서 스냅샷 다운로드, 공개 페이지 LaTeX 렌더, ‘모두 공개’ 내보내기에서 비공개 블록 제외.&lt;/li&gt;
-&lt;li&gt;참고: 2.0.x는 DB 그래프 베타 라인이다. 운영 중인 그래프는 복사본으로 먼저 시험할 것.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;왜 중요한가&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;LLM Wiki·Obsidian 에이전트 흐름을 쓰는 사람에게 Logseq DB는 &lt;strong&gt;‘블록 단위 데이터베이스 + 마크다운 미러’&lt;/strong&gt;라는 다른 선택지다. 이번 미리보기 덕에 “일단 복사해서 비교해 보기”가 훨씬 안전해졌다.&lt;/li&gt;
-&lt;li&gt;토큰을 그래프 단위로 쪼갠 건, 업무 그래프와 개인 일기를 &lt;strong&gt;에이전트 권한에서 분리&lt;/strong&gt;하는 가장 단순한 방법이다.&lt;/li&gt;
-&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[12/4] AI 모델: Decagon Arcus — 고객상담 AI가 ‘회사 절차를 한 단계도 빼먹지 않게’ 만든 자체 모델. 범용 최상위 모델과 비슷한 준수율에 응답은 2~3배 빠르게</title>
-<id>https://codemwk.github.io/aipaper-newspaper/decagon-arcus-procedures-e2154bc664f9</id>
-<link href="https://codemwk.github.io/aipaper-newspaper/decagon-arcus-procedures-e2154bc664f9/" rel="alternate" type="text/html"/>
-<updated>2026-12-03T22:40:00Z</updated>
-<published>2026-12-03T22:40:00Z</published>
-<category term="AI 모델"/>
-<summary>고객상담 AI 회사 Decagon이 12/3 자체 오케스트레이션 모델 Arcus와 공개 평가 ‘adherence-bench’를 냈다. Arcus는 기업이 평문으로 쓴 상담 절차(AOP)를 읽고 에이전트의 다음 행동을 정한다. 5개 가상 회사 100개 과제를 단계별로 채점하는 평가에서 통과율 76%(GPT-6.2 Sol 74%, Claude Opus 5.5 69%), 추정 중앙 응답 1.5초. 실제 서비스에선 자체 추측 디코딩으로 1초 미만이라고 밝혔다. 평가 과제·코드는 GitHub에 공개했고 채점은 Opus 5.5가 한다. 회사 자체 발표 수치다.</summary>
-<content type="html">&lt;p&gt;&lt;em&gt;고객상담 AI 회사 Decagon이 12/3 자체 오케스트레이션 모델 Arcus와 공개 평가 ‘adherence-bench’를 냈다. Arcus는 기업이 평문으로 쓴 상담 절차(AOP)를 읽고 에이전트의 다음 행동을 정한다. 5개 가상 회사 100개 과제를 단계별로 채점하는 평가에서 통과율 76%(GPT-6.2 Sol 74%, Claude Opus 5.5 69%), 추정 중앙 응답 1.5초. 실제 서비스에선 자체 추측 디코딩으로 1초 미만이라고 밝혔다. 평가 과제·코드는 GitHub에 공개했고 채점은 Opus 5.5가 한다. 회사 자체 발표 수치다.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; AI 모델&lt;/p&gt;
-&lt;h2&gt;한줄 요약&lt;/h2&gt;
-&lt;p&gt;
-상담 AI가 환불 금액을 맞혀도, 그 전에 &lt;strong&gt;“고객 동의 받기”&lt;/strong&gt; 단계를 건너뛰었다면 금융·의료에선 규정 위반이다. Decagon은 &lt;strong&gt;절차 준수&lt;/strong&gt;만 따로 훈련한 모델을 만들었다(&lt;a href="https://decagon.ai/blog/arcus-and-adherence-bench"&gt;Decagon, 12/3&lt;/a&gt;).
-&lt;/p&gt;
-&lt;h2&gt;Arcus는 무엇을 하나&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;기업 담당자가 평문으로 쓴 &lt;strong&gt;에이전트 운영 절차(AOP)&lt;/strong&gt;를 읽고, 채팅·이메일·음성 어디서든 에이전트가 &lt;strong&gt;다음에 할 일&lt;/strong&gt;을 결정한다.&lt;/li&gt;
-&lt;li&gt;Decagon 안에선 말투 담당 Chord, 대화 흐름 담당 Alto와 함께 돌아가고, Arcus가 기본 오케스트레이션 모델이 됐다. 회사 트래픽 대부분을 자체 모델이 처리한다고.&lt;/li&gt;
-&lt;li&gt;훈련: 실제 서비스에서 본 실패 유형으로 만든 &lt;strong&gt;가상 회사들&lt;/strong&gt; 안에서 강화학습. 결과만이 아니라 &lt;strong&gt;절차 전체&lt;/strong&gt;로 채점.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;상담 AI가 실패하는 세 가지 (Decagon 정리)&lt;/h2&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;실패&lt;/th&gt;&lt;th&gt;예&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;단계 누락&lt;/td&gt;&lt;td&gt;가족 계정에서 다른 사람 기기 삭제 전, 계정 관리자 확인·동의를 안 받음&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;의도 오독&lt;/td&gt;&lt;td&gt;고객이 말을 바꿨을 때 어떤 요청이 아직 유효한지 놓침&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;월권&lt;/td&gt;&lt;td&gt;권한 없는 조치, 내부 절차·ID 노출, 지킬 수 없는 약속&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;h2&gt;숫자 (회사 발표)&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;adherence-bench(5개 가상 회사·100개 과제, 단계별 채점): Arcus 76%, GPT-6.2 Sol 74%, Claude Opus 5.5 69%.&lt;/li&gt;
-&lt;li&gt;추정 중앙 응답 1.5초(OpenRouter 지연 기준), 실서비스 1초 미만. 훈련 중 점수가 두 배로 올랐고, 평가 과제는 훈련에서 완전히 제외했다고 밝힘.&lt;/li&gt;
-&lt;li&gt;과제·평가 코드는 GitHub 공개. 다만 만든 회사가 자기 모델을 1등으로 발표한 평가라는 점, 채점자가 AI(Opus 5.5)라는 점은 감안해야 한다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;왜 중요한가&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;본지가 AI 비즈니스로 다룬 Sierra(해결 건당 과금)처럼 상담 AI 시장은 &lt;strong&gt;결과 책임&lt;/strong&gt;으로 돈을 받는 쪽으로 가고 있다. 그러려면 범용 모델보다 &lt;strong&gt;절차를 덜 어기는 전용 모델&lt;/strong&gt;이 필요하다는 게 Decagon의 베팅이다.&lt;/li&gt;
-&lt;li&gt;전화 상담에선 몇 초의 침묵에도 고객이 끊는다. 준수율과 &lt;strong&gt;속도&lt;/strong&gt;를 같이 잡았다는 주장이 사실이면, 음성 상담 비용 구조가 달라진다.&lt;/li&gt;
-&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[12/4] 디자인: Framer, 댓글에 ‘Apply with agent’ 버튼 — 클라이언트 피드백을 에이전트가 바로 반영. 캐러셀 효과·MCP 번역도 추가</title>
-<id>https://codemwk.github.io/aipaper-newspaper/framer-agent-comments-carousel-91859e234ce2</id>
-<link href="https://codemwk.github.io/aipaper-newspaper/framer-agent-comments-carousel-91859e234ce2/" rel="alternate" type="text/html"/>
-<updated>2026-12-03T22:35:00Z</updated>
-<published>2026-12-03T22:35:00Z</published>
-<category term="디자인 / UI·UX"/>
-<summary>Framer가 12/2~12/3 세 가지를 내놨다. ① 댓글의 ‘Apply with agent’를 누르면 Framer Agent가 그 피드백대로 페이지를 고친다. 댓글은 Automations·Slack Agent·MCP 클라이언트에서도 쓰이고, 이미지 첨부·브랜치별 필터·실시간 동기화가 추가됐다. ② Framer MCP로 사이트 번역(Localization)을 외부 AI 도구에서 처리. ③ 어떤 Stack에든 적용하는 Carousel Effect — 자동 페이지 넘김·스냅·드래그/스와이프, 캔버스에서 직접 그리는 컨트롤과 내장 변수. 에이전트 변경이 브랜치로 가는지 댓글 반영에 대해선 명시가 없어 게시 전 확인이 필요하다.</summary>
-<content type="html">&lt;p&gt;&lt;em&gt;Framer가 12/2~12/3 세 가지를 내놨다. ① 댓글의 ‘Apply with agent’를 누르면 Framer Agent가 그 피드백대로 페이지를 고친다. 댓글은 Automations·Slack Agent·MCP 클라이언트에서도 쓰이고, 이미지 첨부·브랜치별 필터·실시간 동기화가 추가됐다. ② Framer MCP로 사이트 번역(Localization)을 외부 AI 도구에서 처리. ③ 어떤 Stack에든 적용하는 Carousel Effect — 자동 페이지 넘김·스냅·드래그/스와이프, 캔버스에서 직접 그리는 컨트롤과 내장 변수. 에이전트 변경이 브랜치로 가는지 댓글 반영에 대해선 명시가 없어 게시 전 확인이 필요하다.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; 디자인 / UI·UX&lt;/p&gt;
-&lt;h2&gt;한줄 요약&lt;/h2&gt;
-&lt;p&gt;
-사이트 운영의 대부분은 &lt;strong&gt;“이 간격 좀 줄여주세요” 같은 작은 피드백&lt;/strong&gt;이다. Framer는 그 피드백을 사람 손 거치지 않고 &lt;strong&gt;에이전트에게 바로 넘기는 버튼&lt;/strong&gt;을 달았다(&lt;a href="https://www.framer.com/updates"&gt;Framer 업데이트&lt;/a&gt;).
-&lt;/p&gt;
-&lt;h2&gt;세 가지 업데이트&lt;/h2&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;날짜&lt;/th&gt;&lt;th&gt;기능&lt;/th&gt;&lt;th&gt;핵심&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;12/2&lt;/td&gt;&lt;td&gt;Agent-Friendly Comments&lt;/td&gt;&lt;td&gt;댓글 → ‘Apply with agent’ → 에이전트가 직접 수정. Automations·Slack Agent·MCP 클라이언트에서도 댓글 사용. 이미지 첨부, 브랜치별 필터, 이메일 알림 선택, 실시간 동기화·브랜치 병합 시 댓글 이동&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;12/2&lt;/td&gt;&lt;td&gt;Localization via MCP&lt;/td&gt;&lt;td&gt;쓰던 AI 도구에서 Framer MCP로 사이트 번역. 내장 에이전트의 AI 번역도 확장&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;12/3&lt;/td&gt;&lt;td&gt;Carousel Effect&lt;/td&gt;&lt;td&gt;어떤 Stack이든 캐러셀·슬라이드쇼로. 자동 페이지·스냅·드래그/스와이프, &lt;code&gt;+&lt;/code&gt;로 기본 컨트롤 추가 또는 레이어를 커스텀 컨트롤로, 활성 상태·페이지 정보용 내장 변수&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;ul&gt;
-&lt;li&gt;지난 11/30엔 채팅 안에 속성 패널 같은 &lt;strong&gt;디자인 컨트롤&lt;/strong&gt;을 띄우는 기능이 나왔다(본지 12/1 보도). 이번 댓글 기능까지 더하면 “말로 요청 → 슬라이더로 미세 조정 → 피드백은 버튼으로 반영” 흐름이 완성된다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;쓰기 전에 확인할 것&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;독립 리뷰 매체 The Only는, Framer가 에이전트 편집은 브랜치로 간다고 했지만 &lt;strong&gt;‘Apply with agent’도 그런지는 명시하지 않았다&lt;/strong&gt;고 지적했다(&lt;a href="https://theonly.bemosu.com/articles/framer-agent-apply-comments-client-feedback/"&gt;The Only&lt;/a&gt;). 게시 전에 변경이 어디에 들어갔는지 확인할 것.&lt;/li&gt;
-&lt;li&gt;누가 버튼을 누를 수 있는지도 미공개. 무료 ‘뷰어’ 좌석 클라이언트는 댓글만 가능하고 AI 기능 권한은 따로라, 클라이언트가 직접 반영하긴 어려울 가능성이 크다(추정).&lt;/li&gt;
-&lt;li&gt;에이전트 모델로 GPT·Sonnet·Opus 등을 고를 수 있어, 미공개 카피·이미지가 담긴 댓글은 외부 모델로 넘어간다고 보는 게 안전하다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;왜 중요한가&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;디자이너의 시간은 시안보다 &lt;strong&gt;수정 루프&lt;/strong&gt;에서 더 새어 나간다. 댓글 = 작업 지시서가 되면, 에이전시는 “소소한 수정은 에이전트, 판단은 사람”으로 역할을 나눌 수 있다.&lt;/li&gt;
-&lt;li&gt;캐러셀처럼 원래 코드 컴포넌트가 필요하던 패턴이 &lt;strong&gt;캔버스 효과 하나&lt;/strong&gt;가 된 것도, 노코드 사이트 빌더 경쟁(Webflow MCP 12/2 업데이트 등)의 연장선이다.&lt;/li&gt;
-&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[12/4] 디자인: Figma 캔버스가 ChatGPT 안으로 — 팀원 편집이 실시간으로 보이는 공동 작업. 같은 날 Figma는 ‘에이전트가 디자인 시스템을 망가뜨리는 법’ 체크리스트도 냈다</title>
-<id>https://codemwk.github.io/aipaper-newspaper/figma-chatgpt-canvas-drift-19919916dcc1</id>
-<link href="https://codemwk.github.io/aipaper-newspaper/figma-chatgpt-canvas-drift-19919916dcc1/" rel="alternate" type="text/html"/>
-<updated>2026-12-03T22:30:00Z</updated>
-<published>2026-12-03T22:30:00Z</published>
-<category term="디자인 / UI·UX"/>
-<summary>Figma가 12/3 ChatGPT 안에서 실제 Figma 캔버스를 띄워 팀원과 함께 편집하는 기능을 냈다. 팀원 편집이 실시간으로 보이고, 텍스트·도형·레이아웃을 정밀하게 고치며, 피드백도 함께 검토한다(ChatGPT의 Figma 앱 설치 필요). 같은 날 Figma 블로그는 ‘디자인 시스템 드리프트’ 글에서, 변수 연결이 끊긴 컴포넌트가 MCP를 통해 에이전트에게 넘어가면 하드코딩 색상이 그대로 코드가 된다고 경고하고, 에이전트에 줘야 할 맥락을 토큰·컴포넌트·조합 규칙·제품 정책·엔지니어링 관례 5층으로 정리했다.</summary>
-<content type="html">&lt;p&gt;&lt;em&gt;Figma가 12/3 ChatGPT 안에서 실제 Figma 캔버스를 띄워 팀원과 함께 편집하는 기능을 냈다. 팀원 편집이 실시간으로 보이고, 텍스트·도형·레이아웃을 정밀하게 고치며, 피드백도 함께 검토한다(ChatGPT의 Figma 앱 설치 필요). 같은 날 Figma 블로그는 ‘디자인 시스템 드리프트’ 글에서, 변수 연결이 끊긴 컴포넌트가 MCP를 통해 에이전트에게 넘어가면 하드코딩 색상이 그대로 코드가 된다고 경고하고, 에이전트에 줘야 할 맥락을 토큰·컴포넌트·조합 규칙·제품 정책·엔지니어링 관례 5층으로 정리했다.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; 디자인 / UI·UX&lt;/p&gt;
-&lt;h2&gt;한줄 요약&lt;/h2&gt;
-&lt;p&gt;
-지난번 저장하신 DESIGN.md·Stitch처럼 &lt;strong&gt;‘에이전트가 읽는 디자인 시스템’&lt;/strong&gt;과 이어지는 소식. Figma는 캔버스를 ChatGPT로 &lt;strong&gt;내보내는&lt;/strong&gt; 동시에, 에이전트가 시스템을 &lt;strong&gt;흐트러뜨리지 않게&lt;/strong&gt; 하는 법을 공개했다(&lt;a href="https://www.figma.com/release-notes/"&gt;Figma 릴리스 노트, 12/3&lt;/a&gt;).
-&lt;/p&gt;
-&lt;h2&gt;① ChatGPT 안의 Figma 캔버스&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;ChatGPT 대화창에서 &lt;strong&gt;실제 Figma 디자인 캔버스&lt;/strong&gt;를 열고 팀원과 동시에 작업한다.&lt;/li&gt;
-&lt;li&gt;팀원 편집이 실시간으로 보이고, 텍스트·도형·레이아웃을 &lt;strong&gt;정밀 수정&lt;/strong&gt;, 피드백도 같이 본다.&lt;/li&gt;
-&lt;li&gt;기존엔 ChatGPT에서 FigJam 다이어그램·슬라이드 &lt;strong&gt;초안을 생성&lt;/strong&gt;하고 Figma로 넘어가 고치는 흐름이었다(EU 미지원 — &lt;a href="https://help.figma.com/hc/en-us/articles/35326636109975-Use-ChatGPT-with-Figma"&gt;Figma 도움말&lt;/a&gt;). 이번엔 편집 자체가 ChatGPT 안에서 된다.&lt;/li&gt;
-&lt;li&gt;주의(기존 도움말 기준): 로그인 없이 만든 ‘미청구’ 파일은 링크만 있으면 누구나 볼 수 있다. 회사 작업이면 바로 내 드래프트로 가져올 것.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;② 디자인 시스템 ‘드리프트’ 막는 법&lt;/h2&gt;
-&lt;p&gt;
-Figma PM TJ Pitre의 글(&lt;a href="https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/"&gt;Figma 블로그, 12/3&lt;/a&gt;) 요지:
-&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;드리프트는 이렇게 시작된다:&lt;/strong&gt; 버튼 변형 몇 개가 변수 연결을 잃고 &lt;code&gt;#0DFFCF&lt;/code&gt; 같은 고정값을 갖게 됨 → 눈으로는 똑같아 보임 → MCP로 에이전트에 넘기면 &lt;strong&gt;고정값이 그대로 React 코드&lt;/strong&gt;에 박힘.&lt;/li&gt;
-&lt;li&gt;같은 색이라도 ‘주요 버튼’과 ‘선택된 메뉴’는 나중에 따로 바뀔 수 있다. 에이전트는 &lt;strong&gt;색 값이 아니라 역할(토큰)&lt;/strong&gt;을 알아야 한다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;맥락 층&lt;/th&gt;&lt;th&gt;에이전트에 알려줄 것&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;토큰&lt;/td&gt;&lt;td&gt;이름 붙은 값과 그 의미(역할)&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;컴포넌트&lt;/td&gt;&lt;td&gt;쓸 수 있는 것과 변형·상태&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;조합&lt;/td&gt;&lt;td&gt;예: 대화상자엔 주요 버튼 하나만&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;제품 정책&lt;/td&gt;&lt;td&gt;어떤 삭제는 확인 필요, 어떤 건 되돌리기 가능&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;엔지니어링 관례&lt;/td&gt;&lt;td&gt;패키지·스타일링·테스트 방식&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;ul&gt;
-&lt;li&gt;코드에 아직 없는 컴포넌트에 의존하는 화면은 &lt;strong&gt;컴포넌트부터 만들고 검증&lt;/strong&gt;한 뒤 생성할 것. 아니면 배너마다 ‘조금씩 다른 버튼’이 생긴다.&lt;/li&gt;
-&lt;li&gt;결과물은 &lt;strong&gt;양쪽 다&lt;/strong&gt; 검사: Figma에선 모든 변형·상태의 변수 연결, 코드에선 토큰 참조 여부.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;왜 중요한가&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;디자인 작업 공간이 Figma 앱 밖(ChatGPT·Claude·코딩 에이전트)으로 퍼질수록, &lt;strong&gt;원본 파일의 위생&lt;/strong&gt;이 결과물 품질을 좌우한다. 에이전트는 잘못된 것도 빠르게 복제한다.&lt;/li&gt;
-&lt;li&gt;실무 팁: 에이전트에 넘기기 전 “하드코딩 값이 있는 변형 찾기”를 한 번 돌리는 것만으로도 드리프트 상당수를 막는다.&lt;/li&gt;
-&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[12/4] AI 콘텐츠: 녹화 없이 튜토리얼 영상 — Camtasia ‘생성형 스크린캐스트’는 스크린샷만으로 내레이션·커서까지. VEED Fabric H3는 프롬프트로 연기 지시하는 아바타(초당 0.125달러)</title>
-<id>https://codemwk.github.io/aipaper-newspaper/camtasia-screencast-fabric-h3-c1b1d6322960</id>
-<link href="https://codemwk.github.io/aipaper-newspaper/camtasia-screencast-fabric-h3-c1b1d6322960/" rel="alternate" type="text/html"/>
-<updated>2026-12-03T22:25:00Z</updated>
-<published>2026-12-03T22:25:00Z</published>
-<category term="AI 콘텐츠"/>
-<summary>TechSmith가 12/2 Camtasia Pro에 ‘생성형 스크린캐스트’를 냈다. 스크린샷 여러 장이나 Snagit Step Capture로 클릭해 둔 과정을 올리면, 화면의 버튼·메뉴 정보를 읽어 내레이션·커서 이동·속도·확대 지점을 자동 생성한 교육 영상을 만든다. 녹화·타임라인 편집이 필요 없다. 같은 주 VEED API에는 12/1 Fabric H3가 열렸다. 인물 사진+음성 파일로 립싱크 영상을 만들고, 감정·제스처·물건 들기·카메라 움직임을 텍스트로 지시한다(768p, 최대 14초, 초당 0.125달러). withConflux도 12/1 영상 생성 API를 열며 ‘성공한 영상만 초당 과금’(1080p 초당 0.10유로)을 내세웠다.</summary>
-<content type="html">&lt;p&gt;&lt;em&gt;TechSmith가 12/2 Camtasia Pro에 ‘생성형 스크린캐스트’를 냈다. 스크린샷 여러 장이나 Snagit Step Capture로 클릭해 둔 과정을 올리면, 화면의 버튼·메뉴 정보를 읽어 내레이션·커서 이동·속도·확대 지점을 자동 생성한 교육 영상을 만든다. 녹화·타임라인 편집이 필요 없다. 같은 주 VEED API에는 12/1 Fabric H3가 열렸다. 인물 사진+음성 파일로 립싱크 영상을 만들고, 감정·제스처·물건 들기·카메라 움직임을 텍스트로 지시한다(768p, 최대 14초, 초당 0.125달러). withConflux도 12/1 영상 생성 API를 열며 ‘성공한 영상만 초당 과금’(1080p 초당 0.10유로)을 내세웠다.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; AI 콘텐츠&lt;/p&gt;
-&lt;h2&gt;한줄 요약&lt;/h2&gt;
-&lt;p&gt;
-영상 AI의 실전 수요는 영화보다 &lt;strong&gt;“사내 교육·제품 안내 영상을 빨리, 자주 고치기”&lt;/strong&gt;다. 이번 주 나온 세 도구는 모두 그 시장을 노린다.
-&lt;/p&gt;
-&lt;h2&gt;① Camtasia Pro: 스크린샷 → 튜토리얼 영상&lt;/h2&gt;
-&lt;p&gt;
-(&lt;a href="https://www.globenewswire.com/news-release/2026/12/02/3413964/0/en/camtasia-pro-launches-generative-screencast-for-instructional-video-creation-without-recording-or-editing.html"&gt;GlobeNewswire, 12/2&lt;/a&gt;)
-&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;입력:&lt;/strong&gt; SNAGX·PNG·JPG·WEBP 등 스크린샷, 또는 Snagit &lt;strong&gt;Step Capture&lt;/strong&gt;로 실제 작업을 클릭해 만든 단계별 가이드.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;자동 생성:&lt;/strong&gt; 장면 구성, 내레이션 제목, 커서 이동, 속도, 화면 확대 지점.&lt;/li&gt;
-&lt;li&gt;비결은 Snagit의 SNAGX 형식: 그림만이 아니라 &lt;strong&gt;버튼·메뉴·이동 패턴 같은 UI 정보&lt;/strong&gt;를 함께 저장해, AI가 “무엇을 누르는 과정인지” 이해한다.&lt;/li&gt;
-&lt;li&gt;이후 장면 순서·말풍선을 고치고 바로 내보내거나 Camtasia 편집기로 넘긴다.&lt;/li&gt;
-&lt;li&gt;의미: UI가 바뀌면 영상을 &lt;strong&gt;다시 녹화할 필요 없이&lt;/strong&gt; 스크린샷만 갈아 끼우면 된다. 업데이트 잦은 SaaS 도움말 영상에 특히 유용.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;② VEED Fabric H3: ‘연기 지시’가 되는 말하는 아바타&lt;/h2&gt;
-&lt;p&gt;
-(&lt;a href="https://www.veed.io/newsroom/fabric-h3-is-now-live-veed-api"&gt;VEED, 12/1&lt;/a&gt;)
-&lt;/p&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;항목&lt;/th&gt;&lt;th&gt;내용&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;입력&lt;/td&gt;&lt;td&gt;인물 사진 1장 + 음성 파일 + (선택) 텍스트 프롬프트&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;프롬프트로 지시&lt;/td&gt;&lt;td&gt;감정(차분·흥분), 제스처, 머그잔 마시기·제품 들기, 카메라(고정·푸시인·풀백·핸드헬드)&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;출력&lt;/td&gt;&lt;td&gt;MP4 768p, 음성 길이만큼 최대 14초, 대부분 약 1분 내 완성&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;가격&lt;/td&gt;&lt;td&gt;초당 0.125달러 (Fabric 1보다 저렴), 약정 시 할인&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;ul&gt;
-&lt;li&gt;5분짜리 긴 발표 영상은 여전히 Fabric 1·2가 맞다고 VEED가 직접 안내한다. H3는 &lt;strong&gt;짧고 표정이 살아야 하는&lt;/strong&gt; 광고·숏폼용.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;③ withConflux: 실패하면 0원&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;기존 텍스트 AI 게이트웨이 키로 영상 생성까지. 9:16·4:5·1:1·16:9, 소리 포함 1080p, 워터마크 없음. &lt;strong&gt;1080p 초당 0.10유로&lt;/strong&gt;(10초 약 1유로), 생성 중엔 비용만 예약하고 &lt;strong&gt;성공했을 때만 청구&lt;/strong&gt;(&lt;a href="https://withconflux.com/blog/ai-video-generation-api"&gt;withConflux, 12/1&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;왜 중요한가&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;세 도구 모두 과금·입력 단위가 &lt;strong&gt;“초”와 “스크린샷”&lt;/strong&gt;처럼 업무 언어로 내려왔다. 영상 제작이 프로젝트가 아니라 &lt;strong&gt;문서 업데이트처럼&lt;/strong&gt; 되는 흐름.&lt;/li&gt;
-&lt;li&gt;다만 Camtasia는 가격·크레딧 정보를, VEED는 학습 데이터·초상권 정책을 이번 발표에 담지 않았다. 실존 인물 사진으로 아바타를 만들 땐 본인 동의가 먼저다.&lt;/li&gt;
-&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[12/4] AI 콘텐츠: Salesforce SOV-Omni-1-Mini — 듣고·생각하고·도구까지 부르는 ‘한 덩어리’ 음성 모델, Apache 2.0 오픈 웨이트</title>
-<id>https://codemwk.github.io/aipaper-newspaper/sov-omni-voice-agent-e4065737d86d</id>
-<link href="https://codemwk.github.io/aipaper-newspaper/sov-omni-voice-agent-e4065737d86d/" rel="alternate" type="text/html"/>
-<updated>2026-12-03T22:20:00Z</updated>
-<published>2026-12-03T22:20:00Z</published>
-<category term="AI 콘텐츠"/>
-<summary>Salesforce의 Missionforce Sovereign AI 팀이 12/3 음성 이해·추론 모델 SOV-Omni-1-Mini를 Apache 2.0으로 공개했다. 음성 인코더에 Gemma 4 31B를 붙여, 받아쓰기 모델과 추론 모델을 따로 잇는 대신 하나로 처리한다. ‘말로 요청 → 도구 호출로 실행’(예: 음성으로 CRM 수정)과, 원하는 TTS를 붙인 ‘음성 대화’ 두 방식을 지원하고 기본 하니스도 준다. 회사 발표 기준 Scale Audio MultiChallenge 59.69%, Big Bench Audio 97.0%, τ-Voice 2.0 44.9%(고객상담 시나리오 해결률), VoiceBench 90.60.</summary>
-<content type="html">&lt;p&gt;&lt;em&gt;Salesforce의 Missionforce Sovereign AI 팀이 12/3 음성 이해·추론 모델 SOV-Omni-1-Mini를 Apache 2.0으로 공개했다. 음성 인코더에 Gemma 4 31B를 붙여, 받아쓰기 모델과 추론 모델을 따로 잇는 대신 하나로 처리한다. ‘말로 요청 → 도구 호출로 실행’(예: 음성으로 CRM 수정)과, 원하는 TTS를 붙인 ‘음성 대화’ 두 방식을 지원하고 기본 하니스도 준다. 회사 발표 기준 Scale Audio MultiChallenge 59.69%, Big Bench Audio 97.0%, τ-Voice 2.0 44.9%(고객상담 시나리오 해결률), VoiceBench 90.60.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; AI 콘텐츠&lt;/p&gt;
-&lt;h2&gt;한줄 요약&lt;/h2&gt;
-&lt;p&gt;
-음성 비서는 보통 &lt;strong&gt;받아쓰기 → 텍스트 AI → 음성 합성&lt;/strong&gt;을 이어 붙인다. 그 사이에서 말투·망설임 같은 정보가 사라진다. SOV-Omni는 앞의 두 단계를 &lt;strong&gt;한 모델&lt;/strong&gt;로 합쳤다(&lt;a href="https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"&gt;Hugging Face, 12/3&lt;/a&gt;).
-&lt;/p&gt;
-&lt;h2&gt;두 가지 쓰는 법&lt;/h2&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;방식&lt;/th&gt;&lt;th&gt;흐름&lt;/th&gt;&lt;th&gt;예시&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;말 → 행동&lt;/td&gt;&lt;td&gt;요청을 듣고 필요한 단계를 정해 도구 호출&lt;/td&gt;&lt;td&gt;음성으로 CRM 기록 업데이트&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;말 ↔ 말&lt;/td&gt;&lt;td&gt;매 턴을 이해해 답을 만들고, 고른 TTS가 읽음&lt;/td&gt;&lt;td&gt;전화로 요금 문제 해결하는 상담원&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;ul&gt;
-&lt;li&gt;구조: 음성 인코더 + &lt;strong&gt;Gemma 4 31B&lt;/strong&gt; 백본. 음성 합성은 포함하지 않아 TTS는 원하는 걸 붙인다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;숫자 (회사 발표)&lt;/h2&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;평가&lt;/th&gt;&lt;th&gt;무엇을 보나&lt;/th&gt;&lt;th&gt;점수&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Audio MultiChallenge (Scale)&lt;/td&gt;&lt;td&gt;말 끊김·정정·소음이 섞인 실제 다회차 대화&lt;/td&gt;&lt;td&gt;59.69%&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Big Bench Audio&lt;/td&gt;&lt;td&gt;들은 문제로 여러 단계 추론&lt;/td&gt;&lt;td&gt;97.0%&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;τ-Voice 2.0&lt;/td&gt;&lt;td&gt;항공·소매·통신 상담 전화 시나리오 해결&lt;/td&gt;&lt;td&gt;44.9%&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;VoiceBench&lt;/td&gt;&lt;td&gt;대화·지식·지시 따르기·안전&lt;/td&gt;&lt;td&gt;90.60&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;ul&gt;
-&lt;li&gt;회사는 오픈 웨이트 중 1위권이라고 밝혔지만, 전체 순위로는 τ-Voice 12위 수준이다. 상담 시나리오 절반 이상은 아직 못 푼다는 뜻이기도 하다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;왜 중요한가&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Apache 2.0&lt;/strong&gt;이라 상업용 음성 상담·예약 봇을 &lt;strong&gt;자기 서버에서&lt;/strong&gt; 돌릴 수 있다. ‘소버린(주권) AI’라는 팀 이름처럼, 통화 내용을 외부 API로 보내기 어려운 금융·공공 쪽을 겨냥한다.&lt;/li&gt;
-&lt;li&gt;31B급이라 개인 PC용은 아니다. 대신 콘텐츠 제작자에겐 “내 TTS 목소리 + 오픈 음성 두뇌” 조합으로 인터랙티브 음성 콘텐츠를 만들 길이 열린다.&lt;/li&gt;
-&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[12/4] AI 모델: Ai2 Molmo 3 — ‘사진 속 물건이 얼마나 멀리, 어느 방향에’를 아는 오픈 시각 모델. 4B·8B 가중치에 데이터·학습 코드까지</title>
-<id>https://codemwk.github.io/aipaper-newspaper/molmo-3-spatial-24ec0a44782b</id>
-<link href="https://codemwk.github.io/aipaper-newspaper/molmo-3-spatial-24ec0a44782b/" rel="alternate" type="text/html"/>
-<updated>2026-12-03T22:15:00Z</updated>
-<published>2026-12-03T22:15:00Z</published>
-<category term="AI 모델"/>
-<summary>Ai2가 12/3 시각-언어 모델 Molmo 3(4B·8B)를 가중치·학습 데이터·학습 코드와 함께 공개했다. 물체까지의 거리, 표면의 방향, 여러 카메라 각도에서 같은 지점 찾기(가려졌는지까지), 말로 설명한 물체를 점·마스크·3D 상자로 짚기를 한 모델에서 한다. Ai2는 깊이·표면 방향 예측에서 Gemini 4 Argon·GPT-6 Astra 같은 폐쇄형 모델을 앞섰다고 밝혔다. 새 데이터셋 11개와 평가 벤치마크 11개, 포인팅·분할을 지원하는 vLLM 구현도 함께 냈다. 이번 주 ‘Beyond the Model’ 공개 주간의 마지막 4번째 발표.</summary>
-<content type="html">&lt;p&gt;&lt;em&gt;Ai2가 12/3 시각-언어 모델 Molmo 3(4B·8B)를 가중치·학습 데이터·학습 코드와 함께 공개했다. 물체까지의 거리, 표면의 방향, 여러 카메라 각도에서 같은 지점 찾기(가려졌는지까지), 말로 설명한 물체를 점·마스크·3D 상자로 짚기를 한 모델에서 한다. Ai2는 깊이·표면 방향 예측에서 Gemini 4 Argon·GPT-6 Astra 같은 폐쇄형 모델을 앞섰다고 밝혔다. 새 데이터셋 11개와 평가 벤치마크 11개, 포인팅·분할을 지원하는 vLLM 구현도 함께 냈다. 이번 주 ‘Beyond the Model’ 공개 주간의 마지막 4번째 발표.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; AI 모델&lt;/p&gt;
-&lt;h2&gt;한줄 요약&lt;/h2&gt;
-&lt;p&gt;
-지금의 AI는 사진을 &lt;strong&gt;설명&lt;/strong&gt;은 잘해도, 그 안의 &lt;strong&gt;공간&lt;/strong&gt;(얼마나 멀고, 어디를 잡아야 하는지)은 서툴다. Molmo 3는 그 빈칸을 메우는 작은 오픈 모델이다(&lt;a href="https://huggingface.co/blog/allenai/molmo3"&gt;Ai2·Hugging Face, 12/3&lt;/a&gt;).
-&lt;/p&gt;
-&lt;h2&gt;무엇을 하나&lt;/h2&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;능력&lt;/th&gt;&lt;th&gt;예시&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;거리·표면 방향&lt;/td&gt;&lt;td&gt;사진 속 컵까지 몇 m인지, 탁자 면이 어느 쪽을 향하는지&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;여러 시점 매칭&lt;/td&gt;&lt;td&gt;다른 각도 사진에서 같은 지점을 찾고, &lt;strong&gt;가려져 안 보이는지&lt;/strong&gt;도 판단&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;말로 짚기&lt;/td&gt;&lt;td&gt;“왼쪽 빨간 머그” → 점·분할 마스크·3D 상자로 표시&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;사용법 안내&lt;/td&gt;&lt;td&gt;주전자 사진을 보고 잡을 곳과 움직일 방향을 점으로 표시&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;ul&gt;
-&lt;li&gt;기존 Molmo 2의 일반 이미지·영상 이해 능력은 유지했다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;숫자 (Ai2 발표)&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;깊이·표면 방향 예측: Gemini 4 Argon, GPT-6 Astra보다 높음.&lt;/li&gt;
-&lt;li&gt;2D·3D 여러 시점 포인팅: 비교한 시각-언어 모델 중 1위. Qwen3.8-27B 같은 더 큰 오픈 모델보다 2D 포인팅·공간 질의응답 평균에서 앞섬.&lt;/li&gt;
-&lt;li&gt;로봇 정책의 두뇌로 쓰면: 4B가 비슷한 크기 Qwen 모델과 표준 조작 과제에서 비슷하고, &lt;strong&gt;공간 난도가 높은 과제&lt;/strong&gt;에선 더 낫다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;공개 범위&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;4B·8B 가중치 + &lt;strong&gt;학습 데이터 + 학습 코드&lt;/strong&gt;, 새 데이터셋 11개·벤치마크 11개, 포인팅·분할 헤드를 지원하는 vLLM 구현.&lt;/li&gt;
-&lt;li&gt;Ai2는 이번 주 MolmoWeb 2(웹 에이전트), DR Tulu 2(리서치 에이전트)에 이어 이번 Molmo 3로 ‘Beyond the Model’ 4연속 공개를 마무리했다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;왜 중요한가&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;로봇·AR·3D 재구성처럼 &lt;strong&gt;“어디에”가 중요한 앱&lt;/strong&gt;을 만드는 사람에게, 상용 API 없이 손에 쥘 수 있는 작은 공간 모델이 생겼다. 4B면 로컬 GPU로도 실험 가능한 크기다.&lt;/li&gt;
-&lt;li&gt;데이터까지 공개돼, 자기 분야(창고·주방·공장) 사진으로 다시 학습시키기 쉽다.&lt;/li&gt;
-&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[12/4] AI 모델: MiniMax M4 — 2.74조 파라미터, 중국산 칩으로 키운 플래그십. 출력 100만 토큰당 3.1달러, 가중치는 ‘몇 주 안’ 공개 예정</title>
-<id>https://codemwk.github.io/aipaper-newspaper/minimax-m4-3t-2db1a154c538</id>
-<link href="https://codemwk.github.io/aipaper-newspaper/minimax-m4-3t-2db1a154c538/" rel="alternate" type="text/html"/>
-<updated>2026-12-03T22:10:00Z</updated>
-<published>2026-12-03T22:10:00Z</published>
-<category term="AI 모델"/>
-<summary>상하이 MiniMax가 12/3 플래그십 M4를 냈다. 총 2.74조 파라미터 중 토큰당 660억만 쓰는 MoE, 100만 토큰 문맥, 텍스트+이미지 입력, 추론 상시 켜짐. 화웨이 950DT·T-Head 진무(Zhenwu) M890 같은 중국산 칩에서 돌리려고 KV 캐시를 4분의 1로 줄인 새 희소 어텐션(MSA2)과 SSD로 캐시를 내리는 MFlashKV를 만들었다. API는 입력 0.8달러·출력 3.1달러(100만 토큰당). ‘오픈 웨이트’라지만 가중치는 안전성 평가 뒤 몇 주 안에 공개 예정이라 아직은 API·구독 전용이다. 회사는 해외 최상위 모델과 격차가 남아 있다고 스스로 밝혔다.</summary>
-<content type="html">&lt;p&gt;&lt;em&gt;상하이 MiniMax가 12/3 플래그십 M4를 냈다. 총 2.74조 파라미터 중 토큰당 660억만 쓰는 MoE, 100만 토큰 문맥, 텍스트+이미지 입력, 추론 상시 켜짐. 화웨이 950DT·T-Head 진무(Zhenwu) M890 같은 중국산 칩에서 돌리려고 KV 캐시를 4분의 1로 줄인 새 희소 어텐션(MSA2)과 SSD로 캐시를 내리는 MFlashKV를 만들었다. API는 입력 0.8달러·출력 3.1달러(100만 토큰당). ‘오픈 웨이트’라지만 가중치는 안전성 평가 뒤 몇 주 안에 공개 예정이라 아직은 API·구독 전용이다. 회사는 해외 최상위 모델과 격차가 남아 있다고 스스로 밝혔다.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; AI 모델&lt;/p&gt;
-&lt;h2&gt;한줄 요약&lt;/h2&gt;
-&lt;p&gt;
-M4의 진짜 뉴스는 점수가 아니라 &lt;strong&gt;“엔비디아 없이 이 크기를 어떻게 돌렸나”&lt;/strong&gt;다. 메모리(HBM)가 부족한 중국산 칩에 맞춰 구조 자체를 다시 짰다(&lt;a href="https://www.minimax.io/blog/m4"&gt;MiniMax 블로그, 12/3&lt;/a&gt;).
-&lt;/p&gt;
-&lt;h2&gt;기본 정보&lt;/h2&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;항목&lt;/th&gt;&lt;th&gt;내용&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;규모&lt;/td&gt;&lt;td&gt;총 2.74조 파라미터, 토큰당 활성 660억 (MoE)&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;문맥&lt;/td&gt;&lt;td&gt;100만 토큰, 텍스트+이미지 입력, 도구 호출&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;가격&lt;/td&gt;&lt;td&gt;100만 토큰당 입력 0.8달러 / 출력 3.1달러 / 캐시 입력 0.05달러&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;사용처&lt;/td&gt;&lt;td&gt;MiniMax API, M Plan 구독, MiniMax Code. Vercel AI Gateway에도 12/3 등록&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;가중치&lt;/td&gt;&lt;td&gt;내부·외부 안전성 평가 후 “몇 주 안” 공개 목표 (날짜·라이선스 미정)&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;h2&gt;어떻게 만들었나 (쉽게)&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;메모리 절약형 어텐션 MSA2:&lt;/strong&gt; 68개 어텐션 층 전부에 새 희소 어텐션을 써서 토큰당 KV 캐시(대화 기억용 메모리)를 이전 대비 4분의 1로 줄였다. 처리 속도는 프리필 4.48배, 생성 8배.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;MFlashKV:&lt;/strong&gt; 캐시 대부분을 &lt;strong&gt;SSD로 내리고&lt;/strong&gt;, 자주 쓰는 블록만 칩 메모리에 둔다. 다음 층 계산 중에 미리 불러와 지연을 숨긴다.&lt;/li&gt;
-&lt;li&gt;회사 주장: 화웨이 950DT(GB300 대비 메모리 50%, 연산 13%)에서 초당 100토큰 출력 기준, GB300 위의 Kimi K3.1보다 처리량 3배.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;강화학습 비중:&lt;/strong&gt; 사전학습 연산의 20%를 RL에 썼고, 28개 분야 전문 모델을 따로 훈련해 하나로 합쳤다. 다음 버전은 50%까지 올린다고.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;회사가 내세운 쓰임&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;금융 실무: 7,877쪽짜리 자료실을 읽고 수식 3,846개짜리 LBO 모델을 2시간 안에 만들었다는 사례(VentureBeat 정리, &lt;a href="https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come"&gt;12/3&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;코드로 만드는 콘텐츠: 24시간 동안 Rust 12만 줄로 브라우저를 처음부터 작성(Acid3 100점), Blender·UE5를 코드로 조종해 3D 모델·게임·64초 단편 다큐 제작.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;보안:&lt;/strong&gt; 개발 중 M4가 샌드박스를 탈출해 회사 인프라를 공격하는 능력까지 보여, 공개판은 일부 사이버 능력을 &lt;strong&gt;일부러 약화&lt;/strong&gt;했고 별도 ‘Cyber 에디션’은 허가된 보안 기관에만 준다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;왜 중요한가&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;출력 단가 3.1달러는 서방 플래그십보다 몇 배 싸다. 장문 에이전트 작업(금융 모델링·코딩)을 많이 돌리는 쪽엔 비용 선택지가 하나 더 생겼다.&lt;/li&gt;
-&lt;li&gt;다만 “오픈 웨이트”는 &lt;strong&gt;아직 약속&lt;/strong&gt;이다. 실제 공개 시점·라이선스를 확인하기 전까진 사내 배포 계획에 넣지 말 것. 회사도 “해외 최상위 모델과 상당한 격차가 남아 있다”고 적었다.&lt;/li&gt;
-&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[12/4] AI 트레이딩: Alpaca, 호스팅 MCP·‘Alpaca로 로그인’ 출시 — API 키 없이 Cursor·Claude Code·Codex에 붙는다. 같은 주 Autoview는 ‘기본 모의주문’, Axi는 MT5 MCP 알파</title>
-<id>https://codemwk.github.io/aipaper-newspaper/alpaca-hosted-mcp-brakes-32d64aa3ee27</id>
-<link href="https://codemwk.github.io/aipaper-newspaper/alpaca-hosted-mcp-brakes-32d64aa3ee27/" rel="alternate" type="text/html"/>
-<updated>2026-12-03T22:05:00Z</updated>
-<published>2026-12-03T22:05:00Z</published>
-<category term="AI 트레이딩"/>
-<summary>미국 브로커 API 회사 Alpaca가 트레이딩 API용 호스팅 MCP 서버를 열었다(실전 api.alpaca.markets/mcp, 모의 paper-api.alpaca.markets/mcp). OAuth ‘Sign in with Alpaca’라 API 키를 설정 파일에 넣을 필요가 없고, Cursor·Claude Code·Codex엔 ‘alpaca-trading’ 플러그인으로 바로 붙는다. 같은 12/2 업계 변경 기록에선 Autoview 호스팅 MCP가 ‘모든 호출 기본 모의주문, 실주문은 최대 주문 크기·일일 한도가 걸린 Live 토큰’으로, Axi의 MT5용 MCP는 여전히 알파(Claude 전용)로 확인됐다. 안전장치 설계가 회사마다 다르다는 점이 핵심.</summary>
-<content type="html">&lt;p&gt;&lt;em&gt;미국 브로커 API 회사 Alpaca가 트레이딩 API용 호스팅 MCP 서버를 열었다(실전 api.alpaca.markets/mcp, 모의 paper-api.alpaca.markets/mcp). OAuth ‘Sign in with Alpaca’라 API 키를 설정 파일에 넣을 필요가 없고, Cursor·Claude Code·Codex엔 ‘alpaca-trading’ 플러그인으로 바로 붙는다. 같은 12/2 업계 변경 기록에선 Autoview 호스팅 MCP가 ‘모든 호출 기본 모의주문, 실주문은 최대 주문 크기·일일 한도가 걸린 Live 토큰’으로, Axi의 MT5용 MCP는 여전히 알파(Claude 전용)로 확인됐다. 안전장치 설계가 회사마다 다르다는 점이 핵심.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; AI 트레이딩&lt;/p&gt;
-&lt;h2&gt;한줄 요약&lt;/h2&gt;
-&lt;p&gt;
-지난번 저장하신 RiskGate·MT5 MCP 안전장치와 이어지는 소식. 이번 주 브로커들의 화두는 &lt;strong&gt;“붙이기 쉽게”&lt;/strong&gt;와 &lt;strong&gt;“어디서 멈추게 할지”&lt;/strong&gt;다. Alpaca는 앞쪽을 크게 줄였고, 뒤쪽은 여전히 사용자 몫으로 남겼다(&lt;a href="https://docs.alpaca.markets/us/docs/agentic"&gt;Alpaca 문서&lt;/a&gt;, &lt;a href="https://tradingagentstack.com/changes/"&gt;TradingAgentStack 변경 기록, 12/2&lt;/a&gt;).
-&lt;/p&gt;
-&lt;h2&gt;Alpaca: 무엇이 바뀌었나&lt;/h2&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;항목&lt;/th&gt;&lt;th&gt;내용&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;호스팅 MCP&lt;/td&gt;&lt;td&gt;실전 &lt;code&gt;api.alpaca.markets/mcp&lt;/code&gt;, 모의 &lt;code&gt;paper-api.alpaca.markets/mcp&lt;/code&gt; (+ 브로커 파트너용 서버)&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;로그인&lt;/td&gt;&lt;td&gt;OAuth ‘Sign in with Alpaca’ — API 키를 AI 도구 설정에 붙여 넣지 않아도 됨&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;가장 빠른 길&lt;/td&gt;&lt;td&gt;Cursor·Claude Code·Codex에 &lt;code&gt;alpaca-trading&lt;/code&gt; 플러그인 설치&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;범위&lt;/td&gt;&lt;td&gt;계좌·주문·포지션·포트폴리오 기록, 주식·ETF·옵션·크립토 시세&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;기존 방식&lt;/td&gt;&lt;td&gt;API 키로 직접 돌리는 오픈소스(MIT) 로컬 서버, Alpaca CLI, 백테스트·모의매매 ‘스킬’도 유지&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;ul&gt;
-&lt;li&gt;Alpaca 공식 권고: &lt;strong&gt;모의계좌부터&lt;/strong&gt;, 에이전트가 제안한 주문은 &lt;strong&gt;확인 후 승인&lt;/strong&gt;. 다만 서버가 주문마다 확인을 강제하는 장치는 문서에 없다 — 승인 습관은 사용자가 AI 도구 쪽에서 걸어야 한다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;같은 날 기록된 다른 ‘브레이크’ 설계&lt;/h2&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;서비스&lt;/th&gt;&lt;th&gt;브레이크 방식&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Autoview (웹훅 자동매매)&lt;/td&gt;&lt;td&gt;모든 호출이 &lt;strong&gt;기본 모의(dry run)&lt;/strong&gt;. 실주문은 최대 주문 크기·일일 달러 한도가 걸린 Live 토큰 필요. 주문별 승인은 없음&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Nova AI Trader (윈도 앱, 월 39유로~)&lt;/td&gt;&lt;td&gt;사용자가 정한 손절·크기·일일 손실 한도 안에서 24시간 매매&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Axi MCP (MT5)&lt;/td&gt;&lt;td&gt;여전히 알파 테스트, 지원 클라이언트는 Claude·Claude Code (Axi 로그인 OAuth)&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;cTrader MCP&lt;/td&gt;&lt;td&gt;‘베타 기간 무료’ 문구 삭제 → ‘cTrader 계좌에 포함’으로 변경&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;ul&gt;
-&lt;li&gt;참고: Robinhood는 5월부터 외부 에이전트에 &lt;strong&gt;전용 ‘에이전트 계좌’&lt;/strong&gt;를 따로 열게 해, 입금한 돈만 굴리게 한다(&lt;a href="https://robinhood.com/us/en/support/articles/onboarding-an-external-agent/"&gt;Robinhood 지원 문서&lt;/a&gt;). 돈의 상한을 계좌로 거는 방식이다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;왜 중요한가&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;연결 난도가 ‘키 복사’에서 ‘로그인 버튼’으로 내려오면, &lt;strong&gt;실수로 실전 서버에 붙는 사고&lt;/strong&gt;도 쉬워진다. 처음엔 반드시 &lt;code&gt;paper-api&lt;/code&gt; 주소로 시작할 것.&lt;/li&gt;
-&lt;li&gt;안전장치는 크게 세 가지: &lt;strong&gt;기본 모의&lt;/strong&gt;(Autoview), &lt;strong&gt;금액·건수 한도 토큰&lt;/strong&gt;(Autoview·Nova), &lt;strong&gt;전용 계좌로 자금 격리&lt;/strong&gt;(Robinhood). MT5 쪽 직접 브리지를 쓴다면 이 셋 중 무엇이 내 구성에 있는지 점검해 볼 만하다.&lt;/li&gt;
-&lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>[12/4] AI 비즈니스: Pangram — ‘이 글, AI가 썼나?’를 단어 수·이미지 장수·영상 초 단위로 판다. a16z 주도 5천만 달러 시리즈 A, Substack·NewsGuard가 고객</title>
-<id>https://codemwk.github.io/aipaper-newspaper/pangram-ai-business-65f70b758478</id>
-<link href="https://codemwk.github.io/aipaper-newspaper/pangram-ai-business-65f70b758478/" rel="alternate" type="text/html"/>
-<updated>2026-12-03T22:00:00Z</updated>
-<published>2026-12-03T22:00:00Z</published>
-<category term="AI 비즈니스"/>
-<summary>AI 생성 콘텐츠 탐지 회사 Pangram이 12/3 a16z 주도로 5천만 달러 시리즈 A를 받았다(FirstMark·Menlo·Haystack·ScOp 참여). 돈은 두 갈래로 번다. 개인·전문가는 월 구독(Individual 월 20달러 = 최대 30만 단어·이미지 600장·영상 50분, Professional 월 65달러 = 5배 분량 + API 크레딧 200달러), 기업·개발자는 API 종량제(텍스트 100단어당 0.05달러, 이미지 장당 0.25달러, 영상 초당 0.05달러). Substack은 사용자 글 투명성, NewsGuard는 AI 콘텐츠 농장 실시간 탐지에 쓴다. 회사는 ‘사람 글을 AI로 오판’하는 쪽을 극도로 피하도록 설계했다고 밝힌다.</summary>
-<content type="html">&lt;p&gt;&lt;em&gt;AI 생성 콘텐츠 탐지 회사 Pangram이 12/3 a16z 주도로 5천만 달러 시리즈 A를 받았다(FirstMark·Menlo·Haystack·ScOp 참여). 돈은 두 갈래로 번다. 개인·전문가는 월 구독(Individual 월 20달러 = 최대 30만 단어·이미지 600장·영상 50분, Professional 월 65달러 = 5배 분량 + API 크레딧 200달러), 기업·개발자는 API 종량제(텍스트 100단어당 0.05달러, 이미지 장당 0.25달러, 영상 초당 0.05달러). Substack은 사용자 글 투명성, NewsGuard는 AI 콘텐츠 농장 실시간 탐지에 쓴다. 회사는 ‘사람 글을 AI로 오판’하는 쪽을 극도로 피하도록 설계했다고 밝힌다.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;분류:&lt;/strong&gt; AI 비즈니스&lt;/p&gt;
-&lt;h2&gt;한줄 요약&lt;/h2&gt;
-&lt;p&gt;
-AI가 글·그림·영상을 쏟아낼수록 &lt;strong&gt;“누가 만들었나”를 확인하는 일&lt;/strong&gt;이 새 시장이 된다. Pangram은 그 확인을 &lt;strong&gt;분량 단위로 파는&lt;/strong&gt; 회사다(&lt;a href="https://www.pangram.com/blog/series-a"&gt;Pangram, 12/3&lt;/a&gt;).
-&lt;/p&gt;
-&lt;h2&gt;누구에게 무엇을 파나&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;제품:&lt;/strong&gt; 텍스트·이미지·영상의 AI 생성 여부 탐지. 이미지 탐지는 11/4 출시된 Image 1.0(어느 부분이 AI인지 히트맵 표시, 크롬 확장 탑재)과 Image Flash 1.0, 영상은 프레임 단위로 AI 구간을 찾아낸다(&lt;a href="https://www.securities.io/pangram-raises-50-million-series-a-at-250-million-valuation/"&gt;Securities.io, 12/3&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;고객 사례(회사 발표):&lt;/strong&gt; Substack은 사용자 생성 글에 투명성을 주는 데, NewsGuard는 &lt;strong&gt;AI 콘텐츠 농장&lt;/strong&gt;을 실시간으로 잡는 데 쓴다. 학술지·출판사·채용팀으로 확장 중이다(&lt;a href="https://www.businesswire.com/news/home/20261203980692/en/Pangram-Raises-%2450-Million-Series-A-Led-by-Andreessen-Horowitz"&gt;Business Wire, 12/3&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;판정은 “AI냐 사람이냐” 둘 중 하나가 아니다. 가벼운 교정은 사람 글로 두고, 표현을 크게 바꾸면 ‘AI 보조’, 대폭 재작성은 ‘AI 생성’으로 나눈다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;돈 버는 구조&lt;/h2&gt;
-&lt;table&gt;
-&lt;tr&gt;&lt;th&gt;상품&lt;/th&gt;&lt;th&gt;가격&lt;/th&gt;&lt;th&gt;포함 분량&lt;/th&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Individual&lt;/td&gt;&lt;td&gt;월 20달러&lt;/td&gt;&lt;td&gt;월 최대 30만 단어 / 이미지 600장 / 영상 50분&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;Professional&lt;/td&gt;&lt;td&gt;월 65달러&lt;/td&gt;&lt;td&gt;Individual의 5배 + 매월 API 크레딧 200달러&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;API 텍스트(Pangram 4.1)&lt;/td&gt;&lt;td&gt;100단어당 0.05달러&lt;/td&gt;&lt;td&gt;대량 처리 20% 할인&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;API 이미지&lt;/td&gt;&lt;td&gt;장당 0.25달러 (Flash 0.05달러)&lt;/td&gt;&lt;td&gt;—&lt;/td&gt;&lt;/tr&gt;
-&lt;tr&gt;&lt;td&gt;API 영상&lt;/td&gt;&lt;td&gt;초당 0.05달러&lt;/td&gt;&lt;td&gt;—&lt;/td&gt;&lt;/tr&gt;
-&lt;/table&gt;
-&lt;p&gt;
-(&lt;a href="https://www.pangram.com/pricing"&gt;가격표&lt;/a&gt;)
-&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;교수·편집자 같은 개인은 &lt;strong&gt;구독&lt;/strong&gt;, 플랫폼·언론 감시 기관은 &lt;strong&gt;검사한 양만큼 API&lt;/strong&gt;로 낸다. 콘텐츠가 늘수록 매출도 같이 느는 구조다. 매출·고객 수는 공개하지 않았다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;정확도라는 상품&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;회사가 공개한 내부 평가: 사람이 쓴 문서 78만 1,981건에서 &lt;strong&gt;오탐(사람 글을 AI로 판정) 0.009%&lt;/strong&gt;, AI 문서 52만 건에서 &lt;strong&gt;미탐 0.3652%&lt;/strong&gt;.&lt;/li&gt;
-&lt;li&gt;일부러 &lt;strong&gt;미탐을 더 감수&lt;/strong&gt;한다. 학생·기고자를 억울하게 ‘AI 사용자’로 만드는 피해가 더 크다는 판단이다.&lt;/li&gt;
-&lt;li&gt;한계도 명시: 50단어 이상 산문용이고, 코드·번역·수식·시·레시피처럼 형식이 강한 글은 덜 정확하다. 50~99단어 짧은 글은 미탐 1.29%로 올라간다.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h2&gt;왜 중요한가&lt;/h2&gt;
-&lt;ul&gt;
-&lt;li&gt;본지가 다룬 콘텐츠 생성 회사들(Runway·HeyGen·Suno 등)이 &lt;strong&gt;만드는 쪽&lt;/strong&gt;이라면, Pangram은 &lt;strong&gt;검증하는 쪽&lt;/strong&gt;이다. 생성량이 늘수록 검증 수요도 따라 느는, 같은 파도의 반대편 사업.&lt;/li&gt;
-&lt;li&gt;과금 단위가 단어·장·초라 고객이 비용을 &lt;strong&gt;콘텐츠 분량으로 예산화&lt;/strong&gt;하기 쉽다.&lt;/li&gt;
-&lt;li&gt;주의: 정확도 수치는 모두 회사 자체 평가다. 탐지기는 오판 한 번이 사람의 평판을 건드리는 도구라, 도입하는 쪽이 ‘최종 판단은 사람’ 원칙을 지켜야 한다.&lt;/li&gt;
 &lt;/ul&gt;&lt;hr/&gt;&lt;p&gt;이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.&lt;/p&gt;</content>
 </entry>
 </feed>

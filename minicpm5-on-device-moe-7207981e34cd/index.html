@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/7] AI 모델: OpenBMB ‘MiniCPM5-15B-A2.5B’ — 전체 150억·활성 25억짜리 MoE를 아이폰에서. 메모리 약 3GB로 초당 30토큰, Claude Code·Codex 같은 하네스에 붙는 ‘온디바이스 에이전트’용 Apache-2.0 — AiPaper 뉴스</title>
+  <meta name="description" content="중국 OpenBMB가 12/3 MiniCPM5-15B-A2.5B를 Apache-2.0으로 공개했다. 전체 15B, 한 번에 2.5B만 쓰는 MoE로 ‘폰·PC에서 도는 에이전트’를 겨냥했다. 회사 발표로는 아이폰 18 Pro Max에서 메모리 제약 없이 초당 52토큰, 약 3GB 메모리로 초당 30토큰. 전문가 미리 불러오기(prefetch) 예측을 학습에 넣어 정확도를 평균 약 11% 올렸다고 한다. Codex·Claude Code·DeepSeek Harness 호환을 내세우고, GGUF·MLX·LiteRT 등 변환본을 함께 냈다. 수치는 모두 제작사 주장이다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 모델 · 2026-12-07 07:15 KST</div>
+    <h1>[12/7] AI 모델: OpenBMB ‘MiniCPM5-15B-A2.5B’ — 전체 150억·활성 25억짜리 MoE를 아이폰에서. 메모리 약 3GB로 초당 30토큰, Claude Code·Codex 같은 하네스에 붙는 ‘온디바이스 에이전트’용 Apache-2.0</h1>
+  </header>
+  <article>
+<p><em>중국 OpenBMB가 12/3 MiniCPM5-15B-A2.5B를 Apache-2.0으로 공개했다. 전체 15B, 한 번에 2.5B만 쓰는 MoE로 ‘폰·PC에서 도는 에이전트’를 겨냥했다. 회사 발표로는 아이폰 18 Pro Max에서 메모리 제약 없이 초당 52토큰, 약 3GB 메모리로 초당 30토큰. 전문가 미리 불러오기(prefetch) 예측을 학습에 넣어 정확도를 평균 약 11% 올렸다고 한다. Codex·Claude Code·DeepSeek Harness 호환을 내세우고, GGUF·MLX·LiteRT 등 변환본을 함께 냈다. 수치는 모두 제작사 주장이다.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+‘작은 모델’ 경쟁이 <strong>‘폰에서 에이전트 일을 끝까지 하는 모델’</strong> 경쟁으로 옮겨 가고 있다. MiniCPM5-15B-A2.5B는 그 목표를 이름부터 내걸었다(<a href="https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B">Hugging Face 모델 카드</a>).
+</p>
+<h2>무엇인가</h2>
+<ul>
+<li><strong>구조:</strong> 전체 150억 파라미터 중 토큰마다 25억만 쓰는 희소 MoE. 생각 모드 지원. 라이선스 Apache-2.0.</li>
+<li><strong>속도(제작사 측정):</strong> 아이폰 18 Pro Max에서 메모리 제약이 없을 때 초당 52토큰, <strong>메모리 약 3GB</strong>로 줄여도 초당 30토큰. 비결로 ‘필요한 전문가를 미리 불러오는’ 경로 예측을 학습 단계부터 넣은 점(native prefetch-routing)을 들었다.</li>
+<li><strong>에이전트 호환:</strong> Codex, Claude Code, DeepSeek Harness, WorkBuddy 같은 에이전트 하네스에 붙여 업무·코딩 에이전트로 쓰는 걸 전제로 했다. “개인 데이터를 기기 밖으로 내보내지 않는다”가 핵심 메시지.</li>
+<li><strong>수학:</strong> 2026 중국 수학올림피아드(CMO) 결선에 공식 참가해 126점 중 123점으로 금메달 인증을 받았다고 밝혔다. IMO 2026 점수(32점)는 <strong>자체 채점</strong>이라 별개로 봐야 한다.</li>
+</ul>
+<h2>바로 써 보려면</h2>
+<ul>
+<li>같은 날 GGUF(llama.cpp·Ollama·LM Studio), <strong>MLX 4비트(애플 실리콘)</strong>, GPTQ, LiteRT 버전과 SFT·미드트레인·베이스 체크포인트까지 함께 올렸다. 아이폰은 TestFlight 데모 앱으로 약 6.8GB짜리 Q3 GGUF를 돌린다(iOS 16 이상, 램 8GB 이상, 12GB 권장).</li>
+<li>2B짜리 형제 모델(MiniCPM5-2B)도 같은 시리즈로 나왔다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>Mac 로컬 LLM 붐(어제 본지 oMLX 기사)과 같은 흐름이다. <strong>활성 파라미터 2~3B급</strong>이 노트북·폰에서 하네스를 돌릴 만큼 쓸 만해지면, 개인 비서·메모·자동화 일부는 클라우드 요금 없이 로컬로 넘어온다.</li>
+<li>다만 벤치마크와 속도는 전부 제작사 수치다. 실제 에이전트 작업(도구 호출이 수십 번 이어지는 일)에서 얼마나 버티는지는 직접 돌려 봐야 안다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

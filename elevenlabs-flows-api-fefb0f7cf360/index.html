@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/7] AI 콘텐츠: ElevenLabs ‘API 한 번 호출에 완성 영상’ — 이미지·영상·목소리·음악·효과음·립싱크를 캔버스에서 한 번 짜 두면, 새 제품 사진만 넣어 계속 찍어 낸다 — AiPaper 뉴스</title>
+  <meta name="description" content="ElevenLabs가 12/4 이미지·영상 API로 ElevenCreative Flows 전체 파이프라인을 실행할 수 있게 했다. 캔버스에서 노드로 짠 흐름(제품 사진→영상 클립→내레이션→음악→발표자 립싱크→타임라인 편집)을 API로 호출하면 완성 파일이 돌아온다. 캐릭터 이미지나 글로 만든 목소리가 매번 같은 소리로 나오고, Studio 편집기가 노드로 들어왔다. Seedance 2.5 4K, Kling 4, GPT Image 2.6, FLUX 3 Max 등이 쓰이며 MCP로도 열린다. Pro 요금제 이상."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 콘텐츠 · 2026-12-07 07:10 KST</div>
+    <h1>[12/7] AI 콘텐츠: ElevenLabs ‘API 한 번 호출에 완성 영상’ — 이미지·영상·목소리·음악·효과음·립싱크를 캔버스에서 한 번 짜 두면, 새 제품 사진만 넣어 계속 찍어 낸다</h1>
+  </header>
+  <article>
+<p><em>ElevenLabs가 12/4 이미지·영상 API로 ElevenCreative Flows 전체 파이프라인을 실행할 수 있게 했다. 캔버스에서 노드로 짠 흐름(제품 사진→영상 클립→내레이션→음악→발표자 립싱크→타임라인 편집)을 API로 호출하면 완성 파일이 돌아온다. 캐릭터 이미지나 글로 만든 목소리가 매번 같은 소리로 나오고, Studio 편집기가 노드로 들어왔다. Seedance 2.5 4K, Kling 4, GPT Image 2.6, FLUX 3 Max 등이 쓰이며 MCP로도 열린다. Pro 요금제 이상.</em></p>
+<p><strong>분류:</strong> AI 콘텐츠</p>
+<h2>한줄 요약</h2>
+<p>
+생성 AI 영상 제작의 귀찮은 부분은 <strong>생성이 아니라 이어 붙이기</strong>였다. ElevenLabs는 그 ‘이어 붙이기’를 템플릿으로 저장하고 API로 반복 실행하게 만들었다(<a href="https://elevenlabs.io/blog/image-video-api">ElevenLabs 블로그, 12/4</a>).
+</p>
+<h2>무엇이 바뀌었나</h2>
+<ul>
+<li><strong>완성본을 돌려주는 API:</strong> 예를 들어 ‘제품 이미지 → 영상 클립 → TTS 내레이션 → 음악 → 발표자 립싱크’ 흐름을 만들어 두고, 새 제품 사진과 대본만 넣어 호출하면 <strong>완성 영상</strong>이 나온다. 결과가 준비되면 웹훅으로 알림.</li>
+<li><strong>역할 분담:</strong> 마케팅팀이 캔버스에서 템플릿을 한 번 만들고, 개발팀이 SKU(상품)마다 돌린다. 결과물은 다시 캔버스로 열어 수정·재시도·단계 추가가 가능.</li>
+<li><strong>흐름을 말로 짜기:</strong> 노드를 직접 연결하거나, 원하는 걸 설명하면 Flows Agent가 파이프라인을 조립한다.</li>
+<li><strong>같은 목소리 유지:</strong> Voice Design 노드가 글 설명이나 <strong>캐릭터 이미지</strong>로 새 목소리를 만들고, 그 목소리가 흐름 안 모든 대본을 읽는다. 시리즈물 캐릭터의 일관성 문제를 오디오 쪽에서 푼다.</li>
+<li><strong>편집까지 노드로:</strong> Studio 영상 편집기가 Studio 노드로 들어와, 연결된 영상·이미지·오디오·텍스트가 멀티트랙 타임라인에 놓인다. 원하는 영상 설명만으로 Flows Agent가 타임라인을 짜기도 한다.</li>
+<li><strong>모델 선택:</strong> 최근 추가된 Seedance 2.5 4K, Kling 4, GPT Image 2.6, FLUX 3 Max 등. Topaz 업스케일 세부 조절, 기본 모델·비율·해상도 설정을 팀과 에이전트가 공유.</li>
+</ul>
+<h2>어떻게 쓰나</h2>
+<ul>
+<li>API는 <strong>Pro 요금제 이상</strong>. 같은 모델과 노드는 ElevenLabs MCP로 Claude·ChatGPT·Cursor에서도 쓸 수 있고, OAuth 한 번이면 API 키 관리가 필요 없다고 회사는 설명한다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>영상 생성 모델 경쟁은 이미 ‘누가 더 예쁘게’보다 <strong>‘누가 반복 생산 라인을 쥐나’</strong>로 넘어가고 있다. 오디오(목소리·음악·효과음)를 자체 보유한 ElevenLabs가 영상 모델은 외부 것을 끌어다 <strong>조립 공장</strong> 역할을 노리는 구도.</li>
+<li>개인 콘텐츠 자동화 관점에선, 숏폼·상품 소개처럼 <strong>형식이 정해진 영상</strong>을 매일 찍어 내는 데 ‘템플릿 + API’ 조합이 가장 현실적인 경로다. 단, 요금은 Pro 이상이고 외부 모델 사용량이 함께 붙는다는 점은 계산에 넣어야 한다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

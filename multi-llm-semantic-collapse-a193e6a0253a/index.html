@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/7] 새로운 각도: AI끼리 수백 번 대화시키면 ‘말은 화려해지는데 생각은 하나로 모인다’ — Nature 자매지 논문 ‘의미 붕괴’, 13가지 처방을 써도 다양성은 잘 돌아오지 않았다 — AiPaper 뉴스</title>
+  <meta name="description" content="Nature Machine Intelligence에 12/1 실린 논문은 여러 LLM이 서로 주고받으며 열린 대화를 이어 가는 ‘닫힌 루프’에서 의미 붕괴(semantic collapse)가 일관되게 나타난다고 보고했다. 쓰는 단어는 오히려 다양해지는데(어휘 폭발), 의미 표현은 한쪽으로 수렴한다. 재학습이나 가중치 변경 없이 생기며, 여러 모델 계열과 200~1,000라운드에서 반복됐다. 디코딩 설정·프롬프트·에이전트 구성·활성화 조작·강화학습 등 13가지 개입을 시험했지만 의미 다양성을 안정적으로 회복하지 못했다. 저자들은 정렬이나 동조 편향만으로는 설명되지 않고, 자기회귀 생성의 본성과 맞닿아 있을 수 있다고 본다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 새로운 각도 · 2026-12-07 07:45 KST</div>
+    <h1>[12/7] 새로운 각도: AI끼리 수백 번 대화시키면 ‘말은 화려해지는데 생각은 하나로 모인다’ — Nature 자매지 논문 ‘의미 붕괴’, 13가지 처방을 써도 다양성은 잘 돌아오지 않았다</h1>
+  </header>
+  <article>
+<p><em>Nature Machine Intelligence에 12/1 실린 논문은 여러 LLM이 서로 주고받으며 열린 대화를 이어 가는 ‘닫힌 루프’에서 의미 붕괴(semantic collapse)가 일관되게 나타난다고 보고했다. 쓰는 단어는 오히려 다양해지는데(어휘 폭발), 의미 표현은 한쪽으로 수렴한다. 재학습이나 가중치 변경 없이 생기며, 여러 모델 계열과 200~1,000라운드에서 반복됐다. 디코딩 설정·프롬프트·에이전트 구성·활성화 조작·강화학습 등 13가지 개입을 시험했지만 의미 다양성을 안정적으로 회복하지 못했다. 저자들은 정렬이나 동조 편향만으로는 설명되지 않고, 자기회귀 생성의 본성과 맞닿아 있을 수 있다고 본다.</em></p>
+<p><strong>분류:</strong> 새로운 각도</p>
+<h2>한줄 요약</h2>
+<p>
+“AI 여러 대가 토론하면 새로운 아이디어가 나온다”는 기대에 대한 반대 증거다. <strong>오래 굴릴수록 표현은 다채로워지지만, 내용은 같은 곳으로 미끄러진다</strong>(<a href="https://www.nature.com/articles/s42256-026-01345-2">Nature Machine Intelligence, 12/1</a>).
+</p>
+<h2>실험은 이렇게</h2>
+<ul>
+<li>연구진(Weiyi Kong, Shiyang Lai, Jinghua Piao, James Evans)은 LLM 3개가 열린 주제로 계속 대화하는 시뮬레이션을 수백~1,000라운드 돌렸다.</li>
+<li>두 가지를 따로 쟀다: <strong>어휘 다양성</strong>(얼마나 다양한 단어를 쓰나)과 <strong>의미 다양성</strong>(문장 임베딩이 얼마나 퍼져 있나). 사람 대화의 기준선으로 Reddit 토론 데이터를 비교에 썼다.</li>
+</ul>
+<h2>결과</h2>
+<ul>
+<li><strong>어휘 폭발 + 의미 붕괴:</strong> 단어는 점점 다양해지는데, 의미 표현은 체계적으로 한쪽으로 수렴했다. 겉보기엔 활발한 토론이 속으론 같은 말을 돌려 하는 셈.</li>
+<li><strong>강건함:</strong> 모델 계열이 달라도, 200~1,000라운드 어디서든 같은 패턴. 재학습·가중치 수정이 전혀 없는데도 생긴다.</li>
+<li><strong>처방이 안 듣는다:</strong> 온도 등 디코딩 설정, 프롬프트 설계, 서로 다른 모델 섞기, 활성화 조작, 강화학습까지 <strong>13가지 개입 구현</strong>을 시험했지만 의미 다양성을 안정적으로 되살리지 못했다. 표면 조정은 어휘 다양성만 흔들었다.</li>
+<li><strong>원인 추정:</strong> 정렬(alignment)이나 서로 맞장구치는 동조 편향만으로는 설명되지 않았다. 드문 토큰이 점점 사라지고 특정 어텐션 헤드가 강해지는 등, <strong>자기회귀 생성 자체의 성질</strong>과 맞닿아 있을 수 있다는 게 저자들 해석.</li>
+<li>코드는 MIT 라이선스로 공개됐다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>요즘 유행하는 ‘AI 연구원 팀’, ‘에이전트끼리 브레인스토밍’, ‘AI가 만든 데이터로 AI 학습’은 모두 닫힌 루프다. 이 논문은 그런 구조가 <strong>외부 입력 없이는 탐색 폭이 줄어들 수 있다</strong>고 경고한다. 어제 본지 ‘Waiting for Gödel’(자기개선 에이전트가 더 나은 개선자가 되진 않았다)과 같은 방향의 신호.</li>
+<li>실무 교훈: 에이전트 여럿을 돌릴 땐 <strong>새 정보(웹 검색, 사람 피드백, 실제 데이터)를 주기적으로 주입</strong>하라. 모델을 섞거나 온도를 올리는 것만으로는 ‘생각의 다양성’이 지켜지지 않는다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
