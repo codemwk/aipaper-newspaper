@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/8] 세컨드 브레인: AI가 내 볼트에 쓴 것을 ‘나중에 감사’하는 Obsidian 플러그인 3종 — 주장마다 근거 강도(Cited), 사람·AI 글 분리 집계(Sediment), 위키 모순·낡은 기술 점검(Pensea) — AiPaper 뉴스</title>
+  <meta name="description" content="AI 에이전트가 노트를 쓰고 답하는 시대, 이번 주 Obsidian 플러그인들은 ‘쓰기 전에 막기’에서 ‘쓴 뒤에 점검하기’로 무게를 옮겼다. Cited 1.2.0은 AI 답변의 주장마다 노트를 인용/의역/추론했는지 구분하고 Strong·Moderate·Weak로 표시한다. Sediment 1.5.3은 사람이 쓴 분량과 AI가 쓴 분량을 따로 세고, 에이전트 쓰기를 승인·스냅샷·롤백한다. Pensea 0.2.0은 위키의 고아 페이지·끊긴 링크를 오프라인으로 찾고 AI로 모순·낡은 기술 가능성을 짚는다. Oh My Claudian 2.5.30은 뒤에서 돌던 에이전트 작업을 목록으로 보여주고 멈추게 했다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 세컨드 브레인 · 2026-12-08 07:25 KST</div>
+    <h1>[12/8] 세컨드 브레인: AI가 내 볼트에 쓴 것을 ‘나중에 감사’하는 Obsidian 플러그인 3종 — 주장마다 근거 강도(Cited), 사람·AI 글 분리 집계(Sediment), 위키 모순·낡은 기술 점검(Pensea)</h1>
+  </header>
+  <article>
+<p><em>AI 에이전트가 노트를 쓰고 답하는 시대, 이번 주 Obsidian 플러그인들은 ‘쓰기 전에 막기’에서 ‘쓴 뒤에 점검하기’로 무게를 옮겼다. Cited 1.2.0은 AI 답변의 주장마다 노트를 인용/의역/추론했는지 구분하고 Strong·Moderate·Weak로 표시한다. Sediment 1.5.3은 사람이 쓴 분량과 AI가 쓴 분량을 따로 세고, 에이전트 쓰기를 승인·스냅샷·롤백한다. Pensea 0.2.0은 위키의 고아 페이지·끊긴 링크를 오프라인으로 찾고 AI로 모순·낡은 기술 가능성을 짚는다. Oh My Claudian 2.5.30은 뒤에서 돌던 에이전트 작업을 목록으로 보여주고 멈추게 했다.</em></p>
+<p><strong>분류:</strong> 세컨드 브레인</p>
+<h2>한줄 요약</h2>
+<p>
+LLM Wiki처럼 <strong>AI가 쌓는 볼트</strong>는 시간이 지나면 “이건 내가 쓴 건가, AI가 쓴 건가, 근거는 있나”가 흐려진다. 이번 주 도구들은 그 질문에 답한다(<a href="https://synon.co.jp/article/news/2026-12-05-obsidian-ai-daily">Obsidian×AI 데일리, 12/5</a>).
+</p>
+<h2>3가지 ‘사후 점검’ 도구</h2>
+<table>
+<tr><th>도구</th><th>무엇을 점검</th><th>방식</th></tr>
+<tr><td>Cited 1.2.0 (12/1경)</td><td>AI 답변의 주장별 근거</td><td>근거를 <strong>인용·의역·추론</strong>으로 구분, 노트에 있으면 Strong, 추론으로 뒷받침되면 Moderate, 못 찾으면 Weak. 내 claude CLI로 로컬 실행</td></tr>
+<tr><td>Sediment 1.5.3 (12/2)</td><td>AI가 볼트에 쓴 양</td><td>새 단어 수·기여 점수는 <strong>사람 글만</strong> 집계, AI 쓰기는 별도 ‘지층’으로 표시. 200단어 이상 신규·편집을 ‘대량 반입’으로 사람·AI 같은 기준으로 셈</td></tr>
+<tr><td>Pensea 0.2.0 (12/5경)</td><td>위키 페이지 상태</td><td>고아 페이지·끊긴 링크는 <strong>오프라인</strong> 검출, 채팅 설정 시 AI가 모순·낡은 기술 가능성 지적</td></tr>
+</table>
+<ul>
+<li><strong>Cited:</strong> “인터뷰·문헌 노트로 일하는 연구자용” — 모든 주장을 Claude가 실제로 읽은 파일·발췌로 추적한다고 설명. 추론으로 뒷받침한 주장은 근거 위치를 강조해 추론의 흐름을 사용자가 직접 확인하게 한다(<a href="https://www.obsidianstats.com/plugins/cited">Cited</a>).</li>
+<li><strong>Sediment:</strong> 에이전트 쓰기에 MCP 접근, <strong>대기 중 쓰기 승인, 스냅샷, 감사 타임라인, 롤백</strong>. 텔레메트리 없음, 셸 없음, 127.0.0.1 전용. 단, 에이전트가 노트를 덮어쓰면 같은 내용이 중복 집계될 수 있고, 호출·승인 기록이 500건 상한에 닿으면 주간 리뷰에서 경고한다(<a href="https://www.obsidianstats.com/plugins/sediment">Sediment</a>).</li>
+<li><strong>Pensea:</strong> AI 기능별로 <strong>무엇을 어디로 보내는지</strong> 플러그인 페이지에 적었다(질의는 일치한 페이지의 제목·경로·발췌, 임베딩은 페이지당 최대 800자 등). Ollama·LM Studio 같은 로컬 연결이면 내 기기 안에서 끝난다.</li>
+</ul>
+<h2>덤: 뒤에서 도는 에이전트 보기</h2>
+<ul>
+<li><strong>Oh My Claudian 2.5.30:</strong> Obsidian 안에서 Claude Code·Codex·OpenCode·Grok Build·DeepSeek Harness를 돌리는 플러그인. 입력창에서 <strong>백그라운드 작업을 목록으로 보고 멈출 수</strong> 있고, 제공사가 기록을 남기면 서브에이전트 대화도 열람(<a href="https://www.obsidianstats.com/plugins/oh-my-claudian">Oh My Claudian</a>).</li>
+</ul>
+<p>
+&gt; 지난번 저장하신 claude-mem·enquire-mcp(메모리 신선도)와 이어지는 소식 — 이번엔 ‘무엇이 낡았나’를 넘어 <strong>‘누가 썼고 근거가 있나’</strong>까지 점검한다.
+</p>
+<h2>왜 중요한가</h2>
+<ul>
+<li>에이전트가 매일 노트를 쓰는 볼트에서 가장 위험한 건 <strong>근거 없는 AI 문장이 사실처럼 굳는 것</strong>. Cited의 Weak 표시와 Sediment의 사람/AI 분리는 그걸 눈에 보이게 한다.</li>
+<li>LLM Wiki를 운영한다면 조합 추천: 쓰기 전 승인(Sediment) → 답변 근거 등급(Cited) → 주간 상태 점검(Pensea식 고아·모순 검사).</li>
+<li>모두 내려받기 수백~수천 수준의 작은 플러그인이다. 중요한 볼트는 백업 후 시험할 것.</li>
+</ul>
+<h2>출처</h2>
+<ul>
+<li><a href="https://synon.co.jp/article/news/2026-12-05-obsidian-ai-daily">Obsidian×AI 데일리 (synon, 12/5)</a></li>
+<li><a href="https://www.obsidianstats.com/plugins/cited">Cited — Obsidian Stats</a></li>
+<li><a href="https://www.obsidianstats.com/plugins/sediment">Sediment — Obsidian Stats</a></li>
+<li><a href="https://www.obsidianstats.com/plugins/oh-my-claudian">Oh My Claudian — Obsidian Stats</a></li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
