@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/10] GitHub 이번 주: 앤드루 응의 OpenWorker — ‘슬랙에서 시키면 내 컴퓨터에서 일하는’ AI 동료 앱 + 그걸 만드는 하네스 SDK. 핵심은 기능보다 ‘승인 사다리’ — AiPaper 뉴스</title>
+  <meta name="description" content="andrewyng/openworker가 이번 주 +2,300 스타(누적 약 2.25만, MIT)로 주간 트렌딩에 올랐다. 내 컴퓨터에서 도는 AI 동료 데스크톱 앱(오픈 베타, 맥 서명·공증 / 윈도는 미서명)과, 같은 에이전트 루프를 내 앱에 넣는 Harness SDK(TypeScript·Rust)로 구성된다. 슬랙에서 @OpenWorker로 부르면 작업이 내 데스크톱에서 돌고 답이 스레드로 돌아온다. 아침 브리핑·주간 리포트 예약, 클라우드 또는 Ollama 로컬 모델. 설계의 중심은 안전장치다: 어떤 모드에서도 사람만 할 수 있는 ‘하드 플로어’, 승인을 규칙으로 승격시키는 ‘획득형 자율성’, 리뷰어 모델과 차단기, 모든 도구 호출의 감사 기록, NVIDIA OpenShell·macOS 샌드박스."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · GitHub 트렌드 · 2026-12-10 07:20 KST</div>
+    <h1>[12/10] GitHub 이번 주: 앤드루 응의 OpenWorker — ‘슬랙에서 시키면 내 컴퓨터에서 일하는’ AI 동료 앱 + 그걸 만드는 하네스 SDK. 핵심은 기능보다 ‘승인 사다리’</h1>
+  </header>
+  <article>
+<p><em>andrewyng/openworker가 이번 주 +2,300 스타(누적 약 2.25만, MIT)로 주간 트렌딩에 올랐다. 내 컴퓨터에서 도는 AI 동료 데스크톱 앱(오픈 베타, 맥 서명·공증 / 윈도는 미서명)과, 같은 에이전트 루프를 내 앱에 넣는 Harness SDK(TypeScript·Rust)로 구성된다. 슬랙에서 @OpenWorker로 부르면 작업이 내 데스크톱에서 돌고 답이 스레드로 돌아온다. 아침 브리핑·주간 리포트 예약, 클라우드 또는 Ollama 로컬 모델. 설계의 중심은 안전장치다: 어떤 모드에서도 사람만 할 수 있는 ‘하드 플로어’, 승인을 규칙으로 승격시키는 ‘획득형 자율성’, 리뷰어 모델과 차단기, 모든 도구 호출의 감사 기록, NVIDIA OpenShell·macOS 샌드박스.</em></p>
+<p><strong>분류:</strong> GitHub 트렌드</p>
+<h2>한줄 요약</h2>
+<p>
+에이전트 앱은 이제 넘쳐난다. OpenWorker가 눈에 띄는 건 기능 목록보다 <strong>“에이전트가 스스로 권한을 늘릴 수 없게”</strong> 짠 구조 때문이다(<a href="https://github.com/andrewyng/openworker">GitHub — andrewyng/openworker</a>).
+</p>
+<h2>무엇인가</h2>
+<ul>
+<li><strong>데스크톱 앱(오픈 베타):</strong> 리서치·문서 작성·코드 리뷰·반복 업무를 내 컴퓨터에서 처리. 회의록 폴더를 주면 한 장짜리 브리프를, 저장소를 주면 리뷰된 PR을 만든다. GitHub·슬랙·메일·캘린더 연결, MCP로 도구 추가.</li>
+<li><strong>슬랙 위임:</strong> 슬랙에서 <code>@OpenWorker</code>를 부르면 <strong>작업은 내 데스크톱에서 실행</strong>되고 답이 그 스레드로 돌아온다.</li>
+<li><strong>예약 작업:</strong> 아침 브리핑·주간 리포트를 예약하고, 실행 기록(대화록)을 나중에 검토.</li>
+<li><strong>모델:</strong> OpenAI·Anthropic·Gemini·OpenRouter 또는 Ollama·LM Studio·llama.cpp·vLLM 로컬 모델. 첫 ‘전문 동료’는 보안(코드·의존성 스캔, 수정안 재검사).</li>
+<li><strong>Harness SDK:</strong> 에이전트 루프·도구 호출·승인·스트리밍·세션 유지를 내 앱에 넣는 키트(npm <code>@openworkerai/harness-sdk</code>, Rust 엔진 임베드). 12/4엔 앱 빌더 스킬 0.1.0-beta.9에 ‘에이전트 기억’ 가이드가 추가됐다.</li>
+</ul>
+<h2>핵심: 4단 안전 구조</h2>
+<ul>
+<li><strong>하드 플로어</strong> — 위험하고 되돌릴 수 없는 작업은 ‘전부 자동 승인’ 모드에서도 <strong>항상 사람에게</strong> 올라온다.</li>
+<li><strong>획득형 자율성 사다리</strong> — 기본은 건별 승인. 한 번 승인한 것을 상시 규칙으로, 다시 설정 허용목록으로 <strong>명시적으로</strong> 올린다. 자동 모드에선 리뷰어 모델이 일상 작업을 통과시키되 애매하면 사람에게 넘기고, <strong>거부가 반복되면 차단기가 리뷰어를 멈춘다.</strong></li>
+<li><strong>감사 기록</strong> — 모든 도구 호출에 ‘자동 승인/사용자 승인/거부’ 출처와 리뷰어의 이유가 붙어 저장된다.</li>
+<li><strong>샌드박스</strong> — 명령은 세션 폴더만 담긴 컨테이너(NVIDIA OpenShell)나 macOS 내장 샌드박스 안에서. 모델 키·커넥터는 벽 밖에 둬서, 프롬프트 인젝션이 명령까지 가도 <strong>훔칠 게 없는 상자</strong>에 떨어진다. 무인 실행은 절대 스스로 승인하지 않고 받은편지함에서 사람을 기다린다.</li>
+</ul>
+<p>
+&gt; 지난번 저장하신 ‘메신저에서 시켜 PR까지’ 워크플로(LYIO 태그)·에이전트 하네스(ECC, OpenHarness)와 이어지는 소식 — 슬랙 지시 → 로컬 실행 → 스레드 보고를 기본 기능으로 넣고, 그 위에 승인 체계를 표준처럼 얹었다.
+</p>
+<h2>써보기 전에</h2>
+<ul>
+<li>윈도 빌드는 아직 코드 서명 전이라 SmartScreen 경고가 뜬다. 연결 OAuth 중개 서비스 하나만 클라우드, 나머지(대화·키·토큰)는 로컬 저장.</li>
+<li>데스크톱 앱은 Python 엔진, SDK는 별도 Rust 엔진 — 앱과 SDK가 같은 코드가 아니다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>에이전트에게 일을 맡길수록 질문은 “뭘 할 수 있나”에서 <strong>“누가, 왜 이걸 허락했나”</strong>로 바뀐다. OpenWorker의 ‘승인 → 규칙 → 허용목록’ 사다리와 감사 기록은 자체 봇·자동매매 에이전트를 만들 때 그대로 베껴 쓸 만한 설계 패턴이다.</li>
+</ul>
+<h2>출처</h2>
+<ul>
+<li><a href="https://github.com/andrewyng/openworker">GitHub — andrewyng/openworker (README·커밋)</a></li>
+<li><a href="https://openworker.com">OpenWorker 공식 사이트</a></li>
+<li><a href="https://github.com/trending?since=weekly">GitHub Trending — 주간 (12/10 07시 KST 확인)</a></li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

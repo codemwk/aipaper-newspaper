@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/10] GitHub 트렌드: magnitude — ‘메모리보다 큰 모델’을 맥 미니에서. 모델 조각을 GPU·RAM·SSD에 나눠 두고 필요한 것만 미리 끌어온다. 552B DeepSeek도 돌아가지만 초당 6~13토큰 — AiPaper 뉴스</title>
+  <meta name="description" content="오픈소스 추론 엔진 magnitudedev/magnitude가 GitHub 일간 트렌딩 1위(하루 +1,585, 12/10 아침 기준)에 올랐다. 주간 +3,172, 누적 약 1.47만 스타, Apache-2.0. 요즘 큰 오픈 모델 대부분이 토큰마다 전문가(expert) 약 5%만 쓰는 MoE라는 점을 이용해, 자주 쓰는 조각은 GPU·RAM에, 나머지는 SSD에 두고 다음에 필요할 조각을 미리 올린다. 칩별 커널 자동 튜닝·추측 디코딩 드래프터 자동 짝짓기, Codex·OpenCode 등 에이전트에 원클릭 연결. 공식 벤치(12/7)에서 맥 미니 M4 Pro 48GB는 Qwen 4 35B-A3B 초당 96토큰, 180B Qwen 3.8 Flash Next 53토큰, 552B DeepSeek V4.1 Flash(2비트 249GB) 6토큰."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · GitHub 트렌드 · 2026-12-10 07:15 KST</div>
+    <h1>[12/10] GitHub 트렌드: magnitude — ‘메모리보다 큰 모델’을 맥 미니에서. 모델 조각을 GPU·RAM·SSD에 나눠 두고 필요한 것만 미리 끌어온다. 552B DeepSeek도 돌아가지만 초당 6~13토큰</h1>
+  </header>
+  <article>
+<p><em>오픈소스 추론 엔진 magnitudedev/magnitude가 GitHub 일간 트렌딩 1위(하루 +1,585, 12/10 아침 기준)에 올랐다. 주간 +3,172, 누적 약 1.47만 스타, Apache-2.0. 요즘 큰 오픈 모델 대부분이 토큰마다 전문가(expert) 약 5%만 쓰는 MoE라는 점을 이용해, 자주 쓰는 조각은 GPU·RAM에, 나머지는 SSD에 두고 다음에 필요할 조각을 미리 올린다. 칩별 커널 자동 튜닝·추측 디코딩 드래프터 자동 짝짓기, Codex·OpenCode 등 에이전트에 원클릭 연결. 공식 벤치(12/7)에서 맥 미니 M4 Pro 48GB는 Qwen 4 35B-A3B 초당 96토큰, 180B Qwen 3.8 Flash Next 53토큰, 552B DeepSeek V4.1 Flash(2비트 249GB) 6토큰.</em></p>
+<p><strong>분류:</strong> GitHub 트렌드</p>
+<h2>한줄 요약</h2>
+<p>
+“내 컴퓨터 메모리가 48GB인데 249GB짜리 모델을 돌린다”가 magnitude의 약속이다. 비결은 모델 전체를 메모리에 올리지 않는 것 — <strong>지금 필요한 조각만 제때 꺼내 쓴다</strong>(<a href="https://github.com/magnitudedev/magnitude">GitHub — magnitudedev/magnitude</a>).
+</p>
+<h2>어떻게 가능한가 (코드 없이)</h2>
+<ul>
+<li>요즘 큰 오픈 모델은 대부분 <strong>MoE(전문가 혼합)</strong>다. 수백 개 ‘전문가’ 조각 중 토큰마다 약 5%만 깨어난다.</li>
+<li>magnitude는 모델을 3층으로 나눈다: <strong>GPU 메모리</strong>엔 공용 층과 가장 자주 쓰는 전문가, <strong>시스템 RAM</strong>엔 그다음, <strong>NVMe SSD</strong>엔 나머지. 토큰마다 다음에 필요할 전문가를 <strong>예측해 SSD → RAM → GPU로 미리 올린다.</strong></li>
+<li>내려받을 때 <strong>내 칩에 맞춰 커널을 자동 튜닝</strong>하고, 모델마다 가장 잘 맞는 추측 디코딩용 작은 ‘드래프터’를 짝지어 준다. 플래그·수동 설정 없음.</li>
+<li>여러 에이전트가 동시에 붙는 상황을 가정해 KV 메모리를 유연하게 쓰고 공통 프롬프트 캐시를 공유한다. <strong>Pi·OpenCode·Hermes·Codex 등에 원클릭 연결.</strong> 데스크톱 앱·CLI·Docker, 맥·윈도·리눅스.</li>
+</ul>
+<h2>맥 미니에서 실제 속도 (공식 벤치 v0.3.20, 12/7, 64K 컨텍스트)</h2>
+<table>
+<tr><th>모델 (전체/활성)</th><th>디스크</th><th>M2 Pro 32GB</th><th>M4 Pro 48GB</th><th>M5 Pro 48GB</th></tr>
+<tr><td>Qwen 4 35B-A3B (NVFP4)</td><td>44GB</td><td>36</td><td>96</td><td>99</td></tr>
+<tr><td>Qwen 3.8 Flash Next 180B/6B (2비트)</td><td>66GB</td><td>24</td><td>53</td><td>56</td></tr>
+<tr><td>DeepSeek V4.1 Flash 552B/16B (2비트)</td><td>249GB</td><td>4</td><td>6</td><td>13</td></tr>
+</table>
+<p>
+(디코딩 초당 토큰, <a href="https://magnitude.dev/benchmarks">magnitude 벤치마크</a>)
+</p>
+<h2>써보기 전에</h2>
+<ul>
+<li><strong>‘돌아간다’와 ‘쓸 만하다’는 다르다.</strong> 552B급은 2비트 양자화라 원본보다 품질이 떨어질 수 있고, 맥 미니에서 초당 6~13토큰이면 대화용으론 느리다. 현실적인 지점은 35B~180B급.</li>
+<li>모델 크기만큼 <strong>빈 디스크 공간</strong>이 필요하고, 메모리를 넘치는 모델은 <strong>SSD 속도가 곧 생성 속도</strong>다.</li>
+<li>12/9 하루에 CLI가 0.3.21→0.3.23까지 세 번 올라갔다. 0.3.21·0.3.22 데스크톱은 앱 내 업데이트가 실패하니 설치 파일을 새로 받아야 한다(README 공지).</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>로컬 AI의 병목은 그동안 ‘메모리 용량’이었다. MoE가 표준이 되면서 병목이 <strong>‘SSD 대역폭과 예측 정확도’</strong>로 바뀌고 있다 — 같은 주 트렌딩에 Strata(+8,036)·basalt(+1,879) 같은 로컬 추론 엔진이 줄줄이 오른 이유다.</li>
+<li>상시 켜둔 맥 미니에서 토큰 비용 없이 <strong>에이전트 하위 작업(요약·분류·코드 검토)</strong>을 돌리는 구성이 한층 현실적이 됐다. 클라우드 서브에이전트(오늘 Ember 1.1 기사)와 비용을 비교해볼 만하다.</li>
+</ul>
+<h2>출처</h2>
+<ul>
+<li><a href="https://github.com/magnitudedev/magnitude">GitHub — magnitudedev/magnitude</a></li>
+<li><a href="https://magnitude.dev/benchmarks">magnitude 벤치마크 (v0.3.20, 12/7)</a></li>
+<li><a href="https://github.com/trending?since=weekly">GitHub Trending — 일간·주간 (12/10 07시 KST 확인)</a></li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

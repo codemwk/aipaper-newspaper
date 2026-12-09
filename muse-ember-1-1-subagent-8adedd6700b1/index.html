@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/10] AI 모델: 메타 Muse Ember 1.1 — ‘계획은 큰 모델, 반복 잡일은 나’. 입력 100만 토큰당 0.07달러로 30% 인하, 긴 프롬프트 할증도 없앴다. 대신 ‘모르면서 답하는’ 비율은 올랐다 — AiPaper 뉴스</title>
+  <meta name="description" content="메타가 12/8(미국) Muse 패밀리의 가장 작은 모델 Ember 1.1을 냈다. 1.0 출시 4주 만이다. 입력 100만 토큰당 0.07달러·출력 0.35달러(캐시 입력 0.002달러)로 30% 내렸고, 20만 토큰 넘는 프롬프트에 붙던 할증을 없앴다. 컨텍스트 100만, 출력 최대 51.2만 토큰, 텍스트·이미지·오디오·영상 입력. 메타는 큰 모델(Muse Wonder)이 계획하고 Ember가 도구 호출·추출·긴 문서 파싱 같은 반복 작업을 맡는 ‘서브에이전트’로 쓰라고 권한다. Artificial Analysis 측정 과제당 비용은 0.077달러로 1.0의 절반 수준. 다만 AA-Omniscience 환각률은 약 24%로 1.0보다 높아졌다. 12/15(미국 태평양시)까지 API 무료."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 모델 · 2026-12-10 07:10 KST</div>
+    <h1>[12/10] AI 모델: 메타 Muse Ember 1.1 — ‘계획은 큰 모델, 반복 잡일은 나’. 입력 100만 토큰당 0.07달러로 30% 인하, 긴 프롬프트 할증도 없앴다. 대신 ‘모르면서 답하는’ 비율은 올랐다</h1>
+  </header>
+  <article>
+<p><em>메타가 12/8(미국) Muse 패밀리의 가장 작은 모델 Ember 1.1을 냈다. 1.0 출시 4주 만이다. 입력 100만 토큰당 0.07달러·출력 0.35달러(캐시 입력 0.002달러)로 30% 내렸고, 20만 토큰 넘는 프롬프트에 붙던 할증을 없앴다. 컨텍스트 100만, 출력 최대 51.2만 토큰, 텍스트·이미지·오디오·영상 입력. 메타는 큰 모델(Muse Wonder)이 계획하고 Ember가 도구 호출·추출·긴 문서 파싱 같은 반복 작업을 맡는 ‘서브에이전트’로 쓰라고 권한다. Artificial Analysis 측정 과제당 비용은 0.077달러로 1.0의 절반 수준. 다만 AA-Omniscience 환각률은 약 24%로 1.0보다 높아졌다. 12/15(미국 태평양시)까지 API 무료.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+에이전트 비용의 대부분은 ‘똑똑한 한 번’이 아니라 <strong>‘단순한 천 번’</strong>에서 나온다. Ember 1.1은 그 천 번을 싸게 맡는 일꾼 모델이다(<a href="https://research.meta.ai/blog/muse-ember-1-1">Meta 연구 블로그</a>, <a href="https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half">VentureBeat</a>).
+</p>
+<h2>무엇이 바뀌었나</h2>
+<ul>
+<li><strong>가격:</strong> 입력 0.10 → <strong>0.07달러</strong>, 출력 0.50 → <strong>0.35달러</strong>, 캐시 입력 0.004 → <strong>0.002달러</strong>(100만 토큰당). 1.0에 있던 <strong>20만 토큰 초과 할증(0.30/1.50달러)을 폐지</strong> — 긴 계약서·로그를 통째로 넣어도 같은 단가다.</li>
+<li><strong>규격:</strong> 컨텍스트 100만 토큰, 출력 최대 51.2만. 텍스트·이미지·오디오·영상 입력. 메타 호스팅 API와 Muse Code에서만 쓰며 <strong>가중치·파라미터 수 비공개</strong>(로컬 실행 불가). 모델 ID <code>muse-ember-1.1</code>.</li>
+<li><strong>쓰는 법:</strong> 메타는 Ember를 ‘플래너’가 아닌 <strong>‘워커’</strong>로 규정한다. 큰 모델(Muse Wonder)이 계획을 짜고, Ember가 도구 호출·코딩 하위 작업·라우팅·데이터 추출·긴 문서 파싱을 반복한다.</li>
+<li><strong>무료 기간:</strong> 미국 태평양시 12/15 23:59(한국 12/16 오후 4:59)까지 Model API 무료(분당 150요청·300만 토큰 한도)(<a href="https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/">MarkTechPost, 12/9</a>).</li>
+</ul>
+<h2>숫자로 보면 (메타 발표 + Artificial Analysis 측정)</h2>
+<ul>
+<li>AA가 잰 <strong>과제당 비용 0.077달러</strong> — Ember 1.0 0.136달러, Claude Haiku 5.5 0.411달러, GPT-6 Luna 0.152달러.</li>
+<li>터미널 작업 벤치(Terminal-Bench 4.1, AA 측정) 54.0 — 1.0은 41.9.</li>
+<li><strong>약점:</strong> 코딩 난제(FrontierCode)는 Haiku 5.5가 앞선다(34.9 vs 29.7). OSWorld는 부분 점수 75.7이지만 ‘완전 성공’만 세면 39.1. 그리고 AA-Omniscience에서 <strong>답의 약 24%가 환각</strong> — 1.0(약 17%)보다 높다. 모르는 질문에 ‘모른다’ 대신 답하는 쪽으로 기울었다. 과제당 출력 토큰도 약 9.6만 개로 많다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>지난 11/11호에서 다룬 Ember 1.0의 숙제(긴 프롬프트 할증)가 4주 만에 풀렸다. 소형 모델 경쟁의 축이 <strong>‘벤치 점수’에서 ‘에이전트 1회 작업당 청구서’</strong>로 옮겨갔다는 신호다.</li>
+<li>실무 팁: 뉴스 요약·분류·추출처럼 <strong>정답을 대조할 수 있는 반복 작업</strong>에 맡기고, 사실 판단이 필요한 단계는 큰 모델이나 검색 근거로 다시 확인하게 짜는 게 안전하다. 환각률이 오른 만큼 ‘워커 → 검수’ 2단 구조가 전제다.</li>
+<li>무료 기간(한국 12/16 오후까지)은 내 파이프라인의 하위 작업을 Ember로 바꿨을 때 비용·품질이 어떻게 변하는지 A/B로 재볼 좋은 기회다.</li>
+</ul>
+<h2>출처</h2>
+<ul>
+<li><a href="https://research.meta.ai/blog/muse-ember-1-1">Meta Research — Muse Ember 1.1</a></li>
+<li><a href="https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1">Meta 개발자 블로그 — Build with Muse Ember 1.1</a></li>
+<li><a href="https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half">VentureBeat — Muse Ember 1.1, per-task costs in half</a></li>
+<li><a href="https://www.marktechpost.com/2026/12/09/meta-muse-ember-1-1-release/">MarkTechPost — Muse Ember 1.1 정리 (12/9)</a></li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
