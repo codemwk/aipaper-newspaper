@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/11] AI 콘텐츠: Midjourney V9 기본 모델로 — 프롬프트 4배 길게, 긴 문장 글자도 또렷이, ‘--thinking’ 모드와 4K 업스케일러. 대신 HD 한 장에 GPU 2분(이전 1.3분), 편집하면 V8.2 이미지가 된다 — AiPaper 뉴스</title>
+  <meta name="description" content="Midjourney가 12/9 V9을 모든 사용자의 기본 버전으로 바꿨다. V8.2보다 최대 4배 긴 프롬프트를 더 충실히 따르고, 긴 문장 텍스트·작은 물체·질감 표현이 좋아졌다. --thinking(또는 이미지 메뉴의 Thinking)으로 생성 단계부터 더 공을 들이는 모드, SD는 4배·HD는 2배로 4096px까지 키우는 4K 업스케일러, 한 방향으로만 반복되는 --tile x/--tile y가 추가됐다. 웹은 입력 중 실시간 미리보기와 공유 폴더로 개편. 비용은 HD 생성 GPU 2분(V8.2 1.3분), 4K 업스케일 2.5분이며 Turbo 미지원. V9 이미지를 편집하면 V8.2 편집 모델 결과가 나온다. API·가중치·벤치마크는 없다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 콘텐츠 · 2026-12-11 07:15 KST</div>
+    <h1>[12/11] AI 콘텐츠: Midjourney V9 기본 모델로 — 프롬프트 4배 길게, 긴 문장 글자도 또렷이, ‘--thinking’ 모드와 4K 업스케일러. 대신 HD 한 장에 GPU 2분(이전 1.3분), 편집하면 V8.2 이미지가 된다</h1>
+  </header>
+  <article>
+<p><em>Midjourney가 12/9 V9을 모든 사용자의 기본 버전으로 바꿨다. V8.2보다 최대 4배 긴 프롬프트를 더 충실히 따르고, 긴 문장 텍스트·작은 물체·질감 표현이 좋아졌다. --thinking(또는 이미지 메뉴의 Thinking)으로 생성 단계부터 더 공을 들이는 모드, SD는 4배·HD는 2배로 4096px까지 키우는 4K 업스케일러, 한 방향으로만 반복되는 --tile x/--tile y가 추가됐다. 웹은 입력 중 실시간 미리보기와 공유 폴더로 개편. 비용은 HD 생성 GPU 2분(V8.2 1.3분), 4K 업스케일 2.5분이며 Turbo 미지원. V9 이미지를 편집하면 V8.2 편집 모델 결과가 나온다. API·가중치·벤치마크는 없다.</em></p>
+<p><strong>분류:</strong> AI 콘텐츠</p>
+<h2>한줄 요약</h2>
+<p>
+‘분위기는 최고, 글자·지시 이행은 약점’이던 Midjourney가 <strong>긴 프롬프트·텍스트·디테일</strong>을 보강하고 생각하는 모드를 붙였다(<a href="https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version">Midjourney Version 문서</a>).
+</p>
+<h2>바뀐 것</h2>
+<ul>
+<li><strong>긴 프롬프트:</strong> V8.2 대비 최대 <strong>4배</strong> 길이, 더 문자 그대로 따른다.</li>
+<li><strong>텍스트·디테일:</strong> 긴 문장도 더 안정적으로 렌더. 작은 물체·질감이 또렷해졌다. 터키어 특수문자 테스트 사례도 공유됐다(<a href="https://www.ai-primer.com/creative/stories/midjourney-v9-launch">AI Primer</a>).</li>
+<li><strong>Thinking:</strong> 프롬프트 끝에 <code>--thinking</code> 또는 이미지 메뉴에서 켬. V8.2에선 완성 이미지에 ‘다시 돌리기’로만 됐는데, V9은 <strong>첫 생성부터</strong> 적용. 여러 인물·레이아웃·문구가 많은 포스터용.</li>
+<li><strong>4K 업스케일러:</strong> 기존 Subtle·Creative 업스케일러를 대체. SD는 4배, HD는 2배로 <strong>4096px</strong>.</li>
+<li><strong>한 방향 타일:</strong> <code>--tile x</code>, <code>--tile y</code> — 가로나 세로로만 반복되는 패턴(띠지·보더용).</li>
+<li><strong>웹 개편:</strong> 입력하는 동안 프롬프트 바 안에 대략의 미리보기, Explore의 스타일 목록에서 ‘Preview all’로 한 프롬프트를 여러 스타일로 훑어보기, 팀 공유 폴더.</li>
+<li>기존 개인화 프로필·스타일 코드·무드보드는 V9에서도 호환.</li>
+</ul>
+<h2>비용과 함정</h2>
+<table>
+<tr><th>항목</th><th>V8.2</th><th>V9</th></tr>
+<tr><td>HD 이미지(2048px)</td><td>GPU 1.3분</td><td><strong>GPU 2분</strong></td></tr>
+<tr><td>4K 업스케일</td><td>—</td><td>GPU 2.5분</td></tr>
+<tr><td>Turbo 모드</td><td>지원</td><td><strong>미지원</strong></td></tr>
+</table>
+<ul>
+<li><strong>편집하면 V8.2:</strong> V9 이미지에 편집·Pan·Zoom Out을 쓰면 (업데이트된) V8.2 편집 모델이 처리해 결과는 V8.2 이미지다.</li>
+<li>Thinking의 별도 GPU 비용은 공식 발표가 없다. Basic 요금제(빠른 GPU 200분) 기준 HD는 V8.2 약 153장 → V9 약 100장(<a href="https://opentools.ai/news/midjourney-v9-thinking-mode-4k-upscaler-gpu-cost-guide">OpenTools 계산</a>).</li>
+<li>과거 구독자(현재 미구독)에게 V9 무료 25장. API·다운로드 가중치·벤치마크는 공개하지 않았다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>하루 전 Nano Banana 3가 ‘레이어 편집’, BFL이 ‘참조 영상’으로 간 사이 Midjourney는 <strong>미감 + 지시 이행</strong>으로 응수했다. 브랜드 키비주얼·포스터처럼 글자가 들어가는 작업에서 다시 후보가 됐다.</li>
+<li>다만 클라이언트 작업 흐름을 바꾸기 전에 평소 프롬프트 3~4개를 <code>--v 8.2</code>와 나란히 돌려 보고, 빠른 GPU 소모를 확인하는 게 순서다.</li>
+</ul>
+<h2>출처</h2>
+<ul>
+<li><a href="https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version">Midjourney Docs — Version (V9)</a></li>
+<li><a href="https://www.ai-primer.com/creative/stories/midjourney-v9-launch">AI Primer — Midjourney launches V9 (12/9)</a></li>
+<li><a href="https://opentools.ai/news/midjourney-v9-thinking-mode-4k-upscaler-gpu-cost-guide">OpenTools — Midjourney V9 GPU cost guide (12/10)</a></li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
