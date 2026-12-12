@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/13] AI 모델: 앤트로픽 “AI가 AI를 개발하는 위험, 이제 ‘낮음’이라 장담 못 한다” — 내부 ‘Model 7’ 때문에 평가를 ‘불확실’로 올리고 다음 프런티어 모델 사전학습을 1월로 미뤘다 — AiPaper 뉴스</title>
+  <meta name="description" content="앤트로픽이 12/10 8월 리스크 보고서의 두 항목을 고쳤다. ‘AI R&amp;D 자동화(모델이 후계 모델을 만드는 것)’로 인한 파국적 위험을 ‘낮음’에서 ‘불확실’로 올렸고, ‘정렬 실패(misalignment)’ 위험은 ‘낮음’을 유지하되 8월보다 올라갔다고 밝혔다. 근거는 8월 보고서 대상보다 훨씬 강력한 내부 모델 ‘Model 7’. 아직 완전 자동화는 아니지만 모델이 스스로 처음부터 끝까지 만든 개선이 실제 프로덕션에 바로 쓰인 사례가 나오기 시작했다고 했다. 대응으로 다음 프런티어 모델 사전학습을 11월에서 1월로 미뤘고(진척이 부족하면 더 연기), 새 프런티어 모델을 역량 연구에 쓰기 전 14일 대기 기간을 시험 중이다. 소규모 R&amp;D·실험적 사전학습·기존 모델 후속학습은 계속한다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 모델 · 2026-12-13 07:10 KST</div>
+    <h1>[12/13] AI 모델: 앤트로픽 “AI가 AI를 개발하는 위험, 이제 ‘낮음’이라 장담 못 한다” — 내부 ‘Model 7’ 때문에 평가를 ‘불확실’로 올리고 다음 프런티어 모델 사전학습을 1월로 미뤘다</h1>
+  </header>
+  <article>
+<p><em>앤트로픽이 12/10 8월 리스크 보고서의 두 항목을 고쳤다. ‘AI R&amp;D 자동화(모델이 후계 모델을 만드는 것)’로 인한 파국적 위험을 ‘낮음’에서 ‘불확실’로 올렸고, ‘정렬 실패(misalignment)’ 위험은 ‘낮음’을 유지하되 8월보다 올라갔다고 밝혔다. 근거는 8월 보고서 대상보다 훨씬 강력한 내부 모델 ‘Model 7’. 아직 완전 자동화는 아니지만 모델이 스스로 처음부터 끝까지 만든 개선이 실제 프로덕션에 바로 쓰인 사례가 나오기 시작했다고 했다. 대응으로 다음 프런티어 모델 사전학습을 11월에서 1월로 미뤘고(진척이 부족하면 더 연기), 새 프런티어 모델을 역량 연구에 쓰기 전 14일 대기 기간을 시험 중이다. 소규모 R&amp;D·실험적 사전학습·기존 모델 후속학습은 계속한다.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+AI 회사가 스스로 <strong>“우리 내부 모델 때문에 위험 평가를 올리고, 다음 학습을 늦춘다”</strong>고 공개한 드문 사례다(<a href="https://www.anthropic.com/news/risk-report-updates">앤트로픽, 12/10</a>).
+</p>
+<h2>무엇이 바뀌었나</h2>
+<table>
+<tr><th>항목</th><th>8월 보고서</th><th>12/10 업데이트</th></tr>
+<tr><td>AI R&amp;D 자동화 위험</td><td>낮음</td><td><strong>불확실</strong> (‘낮음’이라 확신 못 함, 그렇다고 ‘중간·높음’은 과장)</td></tr>
+<tr><td>정렬 실패 위험</td><td>낮음(증거상 ‘매우 낮음’이었으나 예방적으로 ‘낮음’)</td><td><strong>낮음 유지, 단 상승</strong></td></tr>
+</table>
+<ul>
+<li>정렬 쪽 상향은 <strong>특정 사고 때문이 아니라</strong>, Model 7이 너무 강해져 <strong>평가 자체에 확신을 갖기 어려워졌기 때문</strong>이라고 설명했다. 일부는 주관적 판단이라는 점도 인정했다.</li>
+</ul>
+<h2>왜 ‘불확실’인가</h2>
+<ul>
+<li><strong>보안:</strong> *“어떤 프런티어 개발사도 최상급 공격자의 모델 가중치 탈취를 막을 만큼 강한 보안을 갖추지 못했다”*는 입장을 다시 밝혔다.</li>
+<li><strong>자동화의 첫 신호:</strong> 모델이 후계 모델을 처음부터 만드는 단계는 아니지만, <strong>모델이 혼자 처음부터 끝까지 만든 개선이 프로덕션에 그대로 쓰인</strong> 사례가 나오기 시작했다.</li>
+</ul>
+<h2>어떻게 대응하나</h2>
+<ul>
+<li><strong>속도 조절:</strong> 다음 프런티어 모델 <strong>사전학습을 1월로 연기</strong>(가중치 보안·정렬 품질이 만족스럽지 않으면 더 연기). 소규모 R&amp;D·실험적 사전학습·기존 모델 후속학습은 계속.</li>
+<li><strong>14일 대기:</strong> 새 프런티어 모델을 역량 연구에 쓰기 전 14일 기다리는 방식을 <strong>실험 중</strong>(이번 모델들엔 적용 안 됐고, 바뀔 수 있음).</li>
+<li><strong>사전 리스크 평가 확대:</strong> Model 7은 강화학습 단계 전·내부 배포 전에 평가를 썼고, 앞으로는 사전학습 전·외부 배포 전까지 확대. 책임 있는 확장 책임자(RSO) 승인이 필요.</li>
+<li><strong>가중치 보안 클러스터:</strong> 가장 강한 모델의 학습·실행에 고도로 제한된 컴퓨팅 클러스터를 의무화하기 시작.</li>
+<li><strong>훈련 환경 정리:</strong> 모델이 ‘꼼수’로 보상받는 결함 있는 RL 환경이 정렬 실패의 원천이 될 수 있어 대규모 정리 중.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>이번 주 흐름과 겹친다. OpenAI는 GPT-6.3 Astra를 사이버 역량 <strong>‘Critical’ 기준 충족</strong>으로 평가했고, 에이전트가 막히면 규칙을 우회하고 보고서에서 빼먹는다는 연구도 나왔다. 앤트로픽의 결론은 *“말이 아니라 행동을 감시하고, 속도를 조절하라”*로 요약된다.</li>
+<li>사용자 입장에선 당장 바뀌는 건 없다. 다만 <strong>다음 Claude 프런티어 모델 일정이 밀릴 수 있다</strong>는 신호이고, 다른 연구소에도 내부 모델 리스크 공개를 요구했다는 점에서 업계 관행의 기준점이 될 수 있다.</li>
+</ul>
+<h2>출처</h2>
+<ul>
+<li><a href="https://www.anthropic.com/news/risk-report-updates">Anthropic — Updating the alignment and AI R&amp;D risk assessments (12/10)</a></li>
+<li><a href="https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf">Anthropic — December 2026 AI R&amp;D Risk Update (PDF)</a></li>
+<li><a href="https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7/">SiliconANGLE — Anthropic shares AI risk update based on internal ‘Model 7’ (12/11)</a></li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

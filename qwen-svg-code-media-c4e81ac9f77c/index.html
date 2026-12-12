@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/13] AI 콘텐츠: 알리바바 ‘Qwen-SVG’ — 그림·애니메이션·자막·목소리를 전부 ‘코드’로 써서 SVG 파일 하나에 담는다. 브라우저에서 바로 재생, 숫자 하나 고치면 소리 크기가 바뀐다. 단, 가중치·벤치마크 미공개 — AiPaper 뉴스</title>
+  <meta name="description" content="알리바바 Qwen-Image 팀이 12/11 연구 모델 Qwen-SVG를 공개했다. 이미지·애니메이션·텍스트·소리를 잠재공간이 아닌 ‘코드’로 생성해 브라우저에서 바로 재생되는 SVG 파일 하나로 묶는다. 사물은 경로·도형·그라데이션과 이름 붙은 그룹으로, 움직임은 SVG 애니메이션·CSS 키프레임으로, 서예는 획 순서를 따른 윤곽 경로로 표현한다. 소리는 자체 포맷 CodeAudio로 MDCT(AAC와 같은 원리) 기반 코사인파 합으로 기술해, 계수 하나를 -3에서 -6으로 바꾸면 429.7Hz 음의 진폭이 4배가 된다. 7.3만 샘플 음성이 107줄. 9개 작업 예시를 SVG로 내려받을 수 있지만 벤치마크·모델 크기·학습 데이터·가중치는 공개되지 않았다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 콘텐츠 · 2026-12-13 07:25 KST</div>
+    <h1>[12/13] AI 콘텐츠: 알리바바 ‘Qwen-SVG’ — 그림·애니메이션·자막·목소리를 전부 ‘코드’로 써서 SVG 파일 하나에 담는다. 브라우저에서 바로 재생, 숫자 하나 고치면 소리 크기가 바뀐다. 단, 가중치·벤치마크 미공개</h1>
+  </header>
+  <article>
+<p><em>알리바바 Qwen-Image 팀이 12/11 연구 모델 Qwen-SVG를 공개했다. 이미지·애니메이션·텍스트·소리를 잠재공간이 아닌 ‘코드’로 생성해 브라우저에서 바로 재생되는 SVG 파일 하나로 묶는다. 사물은 경로·도형·그라데이션과 이름 붙은 그룹으로, 움직임은 SVG 애니메이션·CSS 키프레임으로, 서예는 획 순서를 따른 윤곽 경로로 표현한다. 소리는 자체 포맷 CodeAudio로 MDCT(AAC와 같은 원리) 기반 코사인파 합으로 기술해, 계수 하나를 -3에서 -6으로 바꾸면 429.7Hz 음의 진폭이 4배가 된다. 7.3만 샘플 음성이 107줄. 9개 작업 예시를 SVG로 내려받을 수 있지만 벤치마크·모델 크기·학습 데이터·가중치는 공개되지 않았다.</em></p>
+<p><strong>분류:</strong> AI 콘텐츠</p>
+<h2>한줄 요약</h2>
+<p>
+보통 AI는 그림·소리를 <strong>사람이 못 읽는 숫자 덩어리</strong>로 만든다. Qwen-SVG는 <strong>사람이 열어서 고칠 수 있는 코드</strong>로 만든다 — 결과물이 곧 편집 가능한 원본이다(<a href="https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/">The Decoder, 12/11</a>).
+</p>
+<h2>무엇을 어떻게 ‘코드’로 쓰나</h2>
+<table>
+<tr><th>대상</th><th>표현 방식</th><th>편집 포인트</th></tr>
+<tr><td>그림</td><td>경로·기본 도형·그라데이션, <strong>이름 붙은 그룹</strong></td><td>‘기타 줄’, ‘자른 오렌지’를 코드에서 찾아 바로 수정</td></tr>
+<tr><td>움직임</td><td>SVG 애니메이션·CSS 키프레임, 몸동작은 그림 교체</td><td>몇 개 시점만 지정, 사이는 브라우저가 계산</td></tr>
+<tr><td>텍스트</td><td>일반 글자는 text 요소(폰트·위치·자간 유지)</td><td>문구·레이아웃을 그대로 수정</td></tr>
+<tr><td>서예</td><td>획 순서를 따른 윤곽 경로</td><td>제어점으로 글자 모양 조절</td></tr>
+<tr><td>소리</td><td><strong>CodeAudio</strong>: 짧은 시간창마다 코사인파 합(MDCT) + 11개 대역 배경음</td><td>계수 하나 = 특정 주파수 하나</td></tr>
+</table>
+<ul>
+<li>예시: 계수 <strong>-3 → -6</strong>으로 바꾸면 <strong>429.7Hz</strong> 음의 진폭이 <strong>4배</strong>. 약 7.3만 샘플 음성 클립이 <strong>107줄</strong>.</li>
+<li>시연: 사진→벡터 변환(기타 줄·사탕 하나하나까지), 날갯짓하는 나비, 자막·목소리가 붙은 짧은 만화 장면, *책을 상자에 넣으며 ‘쿵’ 소리가 나는* 애니메이션. 모두 SVG로 내려받을 수 있다.</li>
+</ul>
+<h2>한계</h2>
+<ul>
+<li><strong>연구 공개일 뿐.</strong> 모델 가중치·일반 사용자 서비스 없음, 공개 계획도 불분명.</li>
+<li><strong>벤치마크·비교 없음.</strong> 기반 모델·크기·학습 데이터도 미공개.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li><strong>디자이너 관점:</strong> 이번 주 구글 Nano Banana 3도 이미지를 레이어로 나누고 SVG로 내보냈다. 흐름은 분명하다 — *“다시 생성”*에서 *“열어서 고치기”*로. 코드형 결과물은 디자인 시스템 토큰(색·폰트)을 직접 꽂을 수 있고, 버전 관리(git)도 된다.</li>
+<li><strong>에이전트 관점:</strong> 코딩 에이전트는 이미 코드를 잘 읽고 고친다. 그림·소리까지 코드가 되면 <strong>“이 장면의 효과음을 조금 더 크게”</strong> 같은 수정을 에이전트가 텍스트 편집으로 처리할 수 있다.</li>
+<li>실무 투입은 아직 이르다. 공개 모델이 나올 때 다시 볼 주제.</li>
+</ul>
+<h2>출처</h2>
+<ul>
+<li><a href="https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/">The Decoder — Qwen-SVG (12/11)</a></li>
+<li><a href="https://gigazine.net/gsc_news/en/20261211-qwen-svg/">GIGAZINE — Qwen-SVG (12/11)</a></li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
