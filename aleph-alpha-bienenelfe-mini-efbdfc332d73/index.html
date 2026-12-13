@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/14] AI 모델: 알레프 알파 ‘Bienenelfe-Mini’ — 전체 119억, 실제로 일하는 건 6.5억 파라미터. GPU 한 장으로 돌리고 노드 하나로 강화학습까지. 학습 단계별 체크포인트를 전부 공개한 ‘연구용 크리스마스 선물’ — AiPaper 뉴스</title>
+  <meta name="description" content="독일 알레프 알파가 12/12 영어·독일어 추론 MoE 모델 Bienenelfe-Mini를 Apache 2.0으로 공개했다. 총 11.9B 중 토큰당 0.65B만 활성화(전문가 384개 중 6개)되고, 256K까지 학습·1M까지 외삽 컨텍스트, 추론 강도 4단계와 도구 호출을 지원한다. 원래 상위 모델(78.1B) 학습법을 미리 시험하던 ‘실험용 모델’인데, 회사 측정으로 활성 파라미터 6배 이상인 밀집 모델들보다 종합 점수가 높았고 상위 모델 성능의 중앙값 83~89%를 유지했다. 베이스·SFT·RL 등 학습 단계마다 체크포인트를 공개했다. 회사는 연구용이며 실서비스용이 아니라고 밝혔다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 모델 · 2026-12-14 07:00 KST</div>
+    <h1>[12/14] AI 모델: 알레프 알파 ‘Bienenelfe-Mini’ — 전체 119억, 실제로 일하는 건 6.5억 파라미터. GPU 한 장으로 돌리고 노드 하나로 강화학습까지. 학습 단계별 체크포인트를 전부 공개한 ‘연구용 크리스마스 선물’</h1>
+  </header>
+  <article>
+<p><em>독일 알레프 알파가 12/12 영어·독일어 추론 MoE 모델 Bienenelfe-Mini를 Apache 2.0으로 공개했다. 총 11.9B 중 토큰당 0.65B만 활성화(전문가 384개 중 6개)되고, 256K까지 학습·1M까지 외삽 컨텍스트, 추론 강도 4단계와 도구 호출을 지원한다. 원래 상위 모델(78.1B) 학습법을 미리 시험하던 ‘실험용 모델’인데, 회사 측정으로 활성 파라미터 6배 이상인 밀집 모델들보다 종합 점수가 높았고 상위 모델 성능의 중앙값 83~89%를 유지했다. 베이스·SFT·RL 등 학습 단계마다 체크포인트를 공개했다. 회사는 연구용이며 실서비스용이 아니라고 밝혔다.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+‘작지만 쓸 만한’ 모델의 기준이 <strong>활성 파라미터 1B 미만</strong>까지 내려왔다. 그리고 이번엔 완성품만이 아니라 <strong>만드는 과정 전체</strong>를 열었다(<a href="https://aleph-alpha.com/en/blog/bienenelfe-mini/">Aleph Alpha 블로그, 12/12</a>).
+</p>
+<h2>무엇인가</h2>
+<table>
+<tr><th>항목</th><th>Bienenelfe-Mini</th><th>(참고) Bienenelfe 1.0</th></tr>
+<tr><td>총 파라미터</td><td>11.9B</td><td>78.1B</td></tr>
+<tr><td>토큰당 활성</td><td><strong>0.65B</strong></td><td>3.46B</td></tr>
+<tr><td>전문가(전체/활성)</td><td>384 / 6</td><td>384 / 6</td></tr>
+<tr><td>사전학습 토큰</td><td>10T</td><td>20T</td></tr>
+<tr><td>컨텍스트</td><td>256K 학습, 1M 외삽</td><td>같음</td></tr>
+</table>
+<ul>
+<li>영어·독일어 추론 모델. 추론 강도 none/low/medium/high, 도구 호출 지원.</li>
+<li><strong>GPU 한 장</strong>으로 추론, <strong>노드 하나</strong>로 강화학습 가능. vLLM·transformers·llama.cpp(GGUF) 지원.</li>
+</ul>
+<h2>성능(회사 측정)</h2>
+<ul>
+<li>사후학습 후 종합 점수 65.5% — 비교한 Qwen3.5·Gemma 4·Granite 4.0 등 오픈 모델보다 높고, <strong>활성 파라미터가 6배 이상인 밀집 모델</strong>도 앞섰다고 주장.</li>
+<li>상위 모델 Bienenelfe 1.0·1.1 성능의 <strong>중앙값 89%·83%</strong>를 활성 파라미터 약 5분의 1로 유지.</li>
+<li>폐쇄형 질문에서 <strong>모르면 답하지 않는 것(기권)에 보상</strong>을 주는 학습을 추가했다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li><strong>학습 단계별 체크포인트</strong>(베이스, SFT, RL 전후, 중간 체크포인트)를 모두 공개한 점이 드물다. “사후학습이 모델을 어떻게 바꾸나”를 작은 예산으로 직접 들여다볼 수 있다.</li>
+<li>0.65B 활성이면 노트북·미니 PC에서도 빠르게 돈다. 다만 <strong>영어·독일어 전용</strong>이라 한국어 작업에는 맞지 않는다 — 로컬 분류·도구 호출 실험용 정도로 보면 된다.</li>
+<li>유럽 AI 기업이 ‘가장 큰 모델’ 대신 <strong>‘연구자 생태계’</strong>로 존재감을 만드는 방식이기도 하다.</li>
+</ul>
+<h2>주의할 점</h2>
+<ul>
+<li>회사가 <strong>연구용이며 실서비스 배포용이 아니다</strong>라고 명시했다. 벤치마크는 자체 측정.</li>
+</ul>
+<h2>출처</h2>
+<ul>
+<li><a href="https://aleph-alpha.com/en/blog/bienenelfe-mini/">Aleph Alpha — Bienenelfe-Mini: A Capable MoE for Research (12/12)</a></li>
+<li><a href="https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini">Hugging Face — Aleph-Alpha/Bienenelfe-Mini</a></li>
+<li><a href="https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/">MarkTechPost — Aleph Alpha Releases Bienenelfe-Mini (12/13)</a></li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
