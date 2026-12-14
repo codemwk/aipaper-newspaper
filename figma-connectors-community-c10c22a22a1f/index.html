@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/15] 디자인: 피그마, ‘커넥터’를 커뮤니티에서 찾게 했다 — 고객 리서치·제품 데이터·티켓·PR을 피그마 에이전트로 끌어오고, 결과를 다시 원래 도구로 보낸다. 사내 MCP 서버용 IP 허용 목록도 공개 — AiPaper 뉴스</title>
+  <meta name="description" content="피그마가 12/14 두 가지를 내놨다. 첫째, 피그마 에이전트에 외부 도구 맥락을 넣어 주는 ‘커넥터’를 Figma Community에서 검색·설치할 수 있게 했다. Design·FigJam·Slides·Specs·Make 어디서든 고객 리서치, 제품 데이터, 팀 논의, 티켓, PR을 끌어와 작업에 반영하고, 업데이트를 원래 도구로 돌려보낼 수 있다. 둘째, 피그마의 외부 발신 IP 대역을 공개해 IP로 접근을 막아 둔 GitHub Enterprise Cloud나 사내 커스텀 MCP 서버에도 피그마 에이전트·Make가 연결되게 했다. 12/10 ‘에이전트가 프로토타입 연결’ 업데이트의 후속 작업이다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 디자인 / UI·UX · 2026-12-15 07:00 KST</div>
+    <h1>[12/15] 디자인: 피그마, ‘커넥터’를 커뮤니티에서 찾게 했다 — 고객 리서치·제품 데이터·티켓·PR을 피그마 에이전트로 끌어오고, 결과를 다시 원래 도구로 보낸다. 사내 MCP 서버용 IP 허용 목록도 공개</h1>
+  </header>
+  <article>
+<p><em>피그마가 12/14 두 가지를 내놨다. 첫째, 피그마 에이전트에 외부 도구 맥락을 넣어 주는 ‘커넥터’를 Figma Community에서 검색·설치할 수 있게 했다. Design·FigJam·Slides·Specs·Make 어디서든 고객 리서치, 제품 데이터, 팀 논의, 티켓, PR을 끌어와 작업에 반영하고, 업데이트를 원래 도구로 돌려보낼 수 있다. 둘째, 피그마의 외부 발신 IP 대역을 공개해 IP로 접근을 막아 둔 GitHub Enterprise Cloud나 사내 커스텀 MCP 서버에도 피그마 에이전트·Make가 연결되게 했다. 12/10 ‘에이전트가 프로토타입 연결’ 업데이트의 후속 작업이다.</em></p>
+<p><strong>분류:</strong> 디자인 / UI·UX</p>
+<h2>한줄 요약</h2>
+<p>
+피그마 에이전트가 <strong>캔버스 밖 정보</strong>를 읽기 시작했다. 디자인 결정의 근거(리서치·데이터·티켓)를 손으로 옮겨 붙이던 일이 줄어든다(<a href="https://www.figma.com/release-notes/">Figma 릴리스 노트, 12/14</a>).
+</p>
+<h2>1. 커뮤니티에서 커넥터 찾기</h2>
+<ul>
+<li>커넥터 = 외부 서비스의 맥락을 피그마 에이전트 대화에 넣어 주는 연결(내부적으로 MCP 기반).</li>
+<li>이제 <strong>Figma Community</strong>에서 ‘추천 커넥터’를 검색하고, 페이지의 *Try in*으로 원하는 파일에 바로 붙인다. 처음이면 해당 서비스에 로그인.</li>
+<li>파일 안 에이전트 채팅에서도 <strong>+ → Connectors → Manage</strong>로 추가 가능.</li>
+<li>쓰임새(피그마 설명): 고객 리서치, 제품 데이터, 팀 논의, 프로젝트 티켓·PR을 끌어와 화면을 만들고, <strong>결과 업데이트를 원래 도구로 회신</strong>.</li>
+</ul>
+<h2>2. 피그마 발신 IP 허용 목록</h2>
+<p>
+IP로 접근을 막아 둔 사내 서비스에 피그마를 붙일 수 있게 됐다. 피그마가 이 IP 대역을 쓰는 경우:
+</p>
+<table>
+<tr><th>용도</th><th>예</th></tr>
+<tr><td>소스 코드 연결</td><td>Figma Make·코드 레이어의 Git 요청(GitHub Enterprise Cloud 등)</td></tr>
+<tr><td>MCP 커넥터 요청</td><td>피그마 에이전트·Make의 추천·<strong>커스텀</strong> 커넥터 호출</td></tr>
+<tr><td>웹훅 전송</td><td>재시도 포함</td></tr>
+<tr><td>샌드박스 요청</td><td>에이전트·Make에 인터넷 읽기/쓰기 허용한 도메인</td></tr>
+</table>
+<ul>
+<li>모든 요금제에서 사용 가능.</li>
+</ul>
+<h2>흐름으로 보면</h2>
+<ul>
+<li>12/4 에이전트에 영상 첨부 → 12/10 에이전트가 프레임을 연결해 프로토타입 제작, 외부 에이전트(Codex·Cursor)도 MCP로 프로토타입 편집 → 12/14 <strong>외부 맥락 유입 + 사내망 연결</strong>. 피그마가 ‘그리는 도구’에서 <strong>‘제품 정보가 모이는 작업대’</strong>로 자리를 옮기는 중이다.</li>
+</ul>
+<h2>실무 팁</h2>
+<ul>
+<li>사내 디자인 시스템을 MCP 서버로 노출해 둔 팀(예: 12/14호 여기어때 YDS MCP 같은 구조)이라면, 이번 IP 허용 목록으로 <strong>피그마 에이전트가 그 서버를 직접 참조</strong>하게 만들 수 있다.</li>
+<li>커넥터는 외부 데이터에 쓰기 권한까지 가질 수 있다. 처음엔 읽기 위주 커넥터부터, 회신(쓰기)은 팀 규칙을 정한 뒤 켜는 편이 안전하다.</li>
+</ul>
+<h2>출처</h2>
+<ul>
+<li><a href="https://www.figma.com/release-notes/">Figma Release Notes — Discover connectors in the Community / Allow Figma&#x27;s Outbound IP Addresses (12/14)</a></li>
+<li><a href="https://ux-news.com/figma-agent-prototyping-motion-variables/">UX News — Figma Adds Agent-Built Prototypes and Motion Variables (12/11)</a></li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

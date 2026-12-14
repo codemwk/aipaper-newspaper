@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/15] AI 도구: “모든 요청을 최고급 모델로”는 낭비였다 — 랭체인 사내 에이전트 Robin, ‘얼마나 막연한 요청인가’ 하나만 보고 모델을 갈랐더니 스레드당 비용 1.94→1.13달러(−42%). 성공률은 그대로 — AiPaper 뉴스</title>
+  <meta name="description" content="랭체인이 12/12 사내 범용 에이전트 Robin(슬랙에서 코드·PR·리서치·보고서 처리)의 비용 절감 실험을 공개했다. 실제 트래픽을 GPT-6.1 Sol(중간 노력)과 Claude Opus 5.5(높은 노력)에 반반 나눠 보니, 작업 유형별(버그 수정·기능 개발 등)로는 차이가 없었다. 차이는 ‘요청이 얼마나 열려 있나’에서 났다 — 원인 조사처럼 막연한 요청에선 Opus가 사용자 재지시(마찰)를 덜 불렀고, 위치가 정해진 수정에선 3.9배 비싼데 이점이 없었다. 첫 메시지를 작은 판정 모델이 예/아니오 두 질문으로 분류해 막연하면 Opus, 명확하면 Sol로 보내자 평균 비용이 42% 줄었다(70%가 Sol). 회사 자체 측정이며 코드 품질 등은 아직 평가에 없다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 도구 · 2026-12-15 07:00 KST</div>
+    <h1>[12/15] AI 도구: “모든 요청을 최고급 모델로”는 낭비였다 — 랭체인 사내 에이전트 Robin, ‘얼마나 막연한 요청인가’ 하나만 보고 모델을 갈랐더니 스레드당 비용 1.94→1.13달러(−42%). 성공률은 그대로</h1>
+  </header>
+  <article>
+<p><em>랭체인이 12/12 사내 범용 에이전트 Robin(슬랙에서 코드·PR·리서치·보고서 처리)의 비용 절감 실험을 공개했다. 실제 트래픽을 GPT-6.1 Sol(중간 노력)과 Claude Opus 5.5(높은 노력)에 반반 나눠 보니, 작업 유형별(버그 수정·기능 개발 등)로는 차이가 없었다. 차이는 ‘요청이 얼마나 열려 있나’에서 났다 — 원인 조사처럼 막연한 요청에선 Opus가 사용자 재지시(마찰)를 덜 불렀고, 위치가 정해진 수정에선 3.9배 비싼데 이점이 없었다. 첫 메시지를 작은 판정 모델이 예/아니오 두 질문으로 분류해 막연하면 Opus, 명확하면 Sol로 보내자 평균 비용이 42% 줄었다(70%가 Sol). 회사 자체 측정이며 코드 품질 등은 아직 평가에 없다.</em></p>
+<p><strong>분류:</strong> AI 도구</p>
+<h2>한줄 요약</h2>
+<p>
+에이전트 비용을 줄이는 가장 쉬운 레버는 더 싼 모델이 아니라 <strong>“이 요청이 얼마나 막연한가”를 묻는 질문 두 개</strong>였다(<a href="https://www.langchain.com/blog/second-frontier-of-intelligence">LangChain 블로그, 12/12</a>).
+</p>
+<h2>실험 순서</h2>
+<ul>
+<li><strong>결과부터 정의:</strong> 사용자가 원하는 건 ‘머지된 PR’, ‘어려운 질문에 대한 명확한 답’. 하지만 리서치·답변은 머지처럼 셀 수 있는 신호가 없다.</li>
+<li><strong>평가 두 개를 모든 스레드에 자동 부착:</strong></li>
+</ul>
+<p>
+   - <strong>작업 완료</strong> — 의미 있는 진척? 요청을 끝냈나? 도구 호출 기록이 주장과 맞나? → 완료/부분/실패.
+<br/>
+   - <strong>사용자 마찰</strong> — 사람이 “테스트도 돌려”를 몇 번 다시 말해야 했나. 둘 다 PR이 머지돼도, 한쪽은 잔소리가 필요했다면 그 차이를 잡는다.
+</p>
+<ul>
+<li><strong>A/B:</strong> 실제 트래픽을 GPT-6.1 Sol(중간 노력) vs Claude Opus 5.5(높은 노력)로 반반.</li>
+<li><strong>발견:</strong> 전체 평균·작업 유형별로는 차이 없음. 658개 스레드를 <strong>“열린 요청 vs 정해진 요청”</strong>으로 나누자 차이가 보였다.</li>
+</ul>
+<table>
+<tr><th>요청 종류</th><th>예</th><th>결과</th></tr>
+<tr><td>열린 요청</td><td>“지난주 가입자가 왜 줄었는지 알아봐”</td><td>Opus가 마찰 점수 0.17 우세(p&lt;0.001)</td></tr>
+<tr><td>정해진 요청</td><td>“지난주 가입자를 일별 표로 뽑아”</td><td>Opus 이점 없음, 비용은 3.9배</td></tr>
+</table>
+<ul>
+<li>완료율만 봤다면 두 모델은 <strong>모든 요청에서 똑같아 보였을 것</strong>. 차이는 ‘마찰’에서만 드러났다.</li>
+</ul>
+<h2>라우터와 결과</h2>
+<ul>
+<li>스레드 <strong>첫 메시지에서 한 번만</strong> 판정. 작은 판정 모델(Jev)이 예/아니오 질문 두 개로 열린/정해진 요청을 가른다.</li>
+<li>실서비스 결과: 평균 비용 <strong>1.94 → 1.13달러(−42%)</strong>, 완료율·마찰·머지 PR 수에 의미 있는 저하 없음. 약 70%가 Sol, 30%가 Opus. 판정 호출 비용 포함.</li>
+</ul>
+<h2>개인 자동화에 옮기면</h2>
+<ul>
+<li>맥 미니에서 여러 봇·에이전트를 돌린다면, <strong>작업 유형이 아니라 ‘지시의 구체성’</strong>으로 모델을 나누는 규칙이 간단하고 효과적이다. “이 파일 이 줄 고쳐” = 싼 모델, “왜 이런지 찾아봐” = 비싼 모델.</li>
+<li>‘다시 말해야 했던 횟수’를 기록해 두면, 별도 평가 데이터 없이도 모델 선택의 근거가 생긴다.</li>
+</ul>
+<h2>주의할 점</h2>
+<ul>
+<li>LangSmith(자사 제품) 홍보를 겸한 글이고, 수치는 자체 측정이다. 저자들도 “PR 코드 품질 같은 건 아직 평가에 없다”고 인정했다.</li>
+<li>글의 출발점은 사티아 나델라가 쓴 ‘두 번째 프런티어(같은 결과를 얼마나 싸게)’ 프레임이다.</li>
+</ul>
+<h2>출처</h2>
+<ul>
+<li><a href="https://www.langchain.com/blog/second-frontier-of-intelligence">LangChain — What It Actually Takes to Build on the Second Frontier of Intelligence (12/12)</a></li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
