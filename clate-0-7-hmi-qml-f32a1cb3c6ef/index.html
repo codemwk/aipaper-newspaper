@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/17] 디자인: Qt ‘Clate 0.7’ — 자동차 계기판·가전 화면(HMI)을 그리는 AI 네이티브 디자인 툴. 컴포넌트·인스턴스가 생겼고, 에이전트에게 “고치고 QML로 다시 내보내”가 한 번에. Claude에 이어 Codex도, 모델·추론 강도 선택 — AiPaper 뉴스</title>
+  <meta name="description" content="Qt Company가 12/15 임베디드·HMI(자동차 계기판, 가전, 산업기기 화면)용 AI 네이티브 UX 디자인 툴 Clate의 첫 기능 업데이트 0.7 베타를 냈다. ① 컴포넌트·인스턴스: 버튼을 컴포넌트로 만들면 20개 화면의 인스턴스가 한 번에 바뀐다 ② AI 어시스턴트: Claude에 더해 OpenAI Codex를 두 번째 에이전트로, 에이전트별 모델·추론 강도 선택 ③ MCP 서버 새 도구: 프로젝트 전체 페이지를 지정 폴더에 QML 파일로 내보내기 — ‘디자인 수정 → 다시 내보내기’ 반복이 에이전트 한 번 지시로 ④ 상단 툴바 제거로 캔버스 확대, 한 번 클릭으로 프레임 안 요소 선택, 레이어 일괄 숨김·잠금 드래그 ⑤ 그라디언트가 요소 크기에 따라 함께 늘어남(0.6 프로젝트는 다시 설정 필요). 베타는 누구나 무료."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 디자인 / UI·UX · 2026-12-17 07:00 KST</div>
+    <h1>[12/17] 디자인: Qt ‘Clate 0.7’ — 자동차 계기판·가전 화면(HMI)을 그리는 AI 네이티브 디자인 툴. 컴포넌트·인스턴스가 생겼고, 에이전트에게 “고치고 QML로 다시 내보내”가 한 번에. Claude에 이어 Codex도, 모델·추론 강도 선택</h1>
+  </header>
+  <article>
+<p><em>Qt Company가 12/15 임베디드·HMI(자동차 계기판, 가전, 산업기기 화면)용 AI 네이티브 UX 디자인 툴 Clate의 첫 기능 업데이트 0.7 베타를 냈다. ① 컴포넌트·인스턴스: 버튼을 컴포넌트로 만들면 20개 화면의 인스턴스가 한 번에 바뀐다 ② AI 어시스턴트: Claude에 더해 OpenAI Codex를 두 번째 에이전트로, 에이전트별 모델·추론 강도 선택 ③ MCP 서버 새 도구: 프로젝트 전체 페이지를 지정 폴더에 QML 파일로 내보내기 — ‘디자인 수정 → 다시 내보내기’ 반복이 에이전트 한 번 지시로 ④ 상단 툴바 제거로 캔버스 확대, 한 번 클릭으로 프레임 안 요소 선택, 레이어 일괄 숨김·잠금 드래그 ⑤ 그라디언트가 요소 크기에 따라 함께 늘어남(0.6 프로젝트는 다시 설정 필요). 베타는 누구나 무료.</em></p>
+<p><strong>분류:</strong> 디자인 / UI·UX</p>
+<h2>한줄 요약</h2>
+<p>
+웹·앱 디자인 AI 툴은 넘쳐나지만, <strong>자동차·가전 화면처럼 ‘코드가 곧 제품’인 임베디드 UI</strong>를 겨냥한 AI 네이티브 툴은 드물다. Clate는 디자인 결과를 Qt의 UI 언어 <strong>QML</strong>로 바로 내보낸다(<a href="https://www.qt.io/blog/clate-0.7-beta-released">Qt 블로그, 12/15</a>).
+</p>
+<h2>0.7에서 바뀐 것</h2>
+<p>
+<strong>1) 컴포넌트와 인스턴스</strong>
+</p>
+<ul>
+<li>디자인의 어느 부분이든 컴포넌트로 만들고, 컴포넌트 브라우저에서 캔버스로 끌어와 인스턴스 생성. 원본을 고치면 모든 인스턴스가 바뀐다 — “20개 화면에 쓰인 버튼도 한 번만 디자인”.</li>
+</ul>
+<p>
+<strong>2) 에이전트 두 종 + 모델 선택</strong>
+</p>
+<ul>
+<li>출시 땐 Claude만 됐는데, 이제 <strong>OpenAI Codex</strong>가 두 번째 에이전트. 에이전트마다 <strong>모델과 추론 강도(reasoning effort)</strong>를 고른다.</li>
+<li>설치·로그인 단계 실패 시 안내 메시지가 명확해졌다.</li>
+</ul>
+<p>
+<strong>3) MCP 서버: QML 내보내기</strong>
+</p>
+<ul>
+<li>에이전트에게 폴더만 알려주면 프로젝트의 <strong>모든 페이지를 QML 파일로</strong> 내보낸다.</li>
+<li>그래서 루프가 생긴다: “이 화면 대비 높여줘” → 에이전트가 수정 → 같은 폴더에 다시 내보내기. 에이전트는 페이지 그룹 구조도 읽을 수 있다.</li>
+</ul>
+<p>
+<strong>4) 캔버스·UI 정리</strong>
+</p>
+<ul>
+<li>상단 툴바 제거 → 캔버스 공간 확대. AI 어시스턴트·미리보기는 캔버스 툴박스로, 줌·변수·내보내기는 속성 패널 위로.</li>
+<li>한 번 클릭으로 최상위 프레임 안의 요소 선택(전엔 더블클릭), 프레임 위로 끌면 바로 그 안으로, 붙여넣기는 커서 위치에.</li>
+<li>레이어: 숨김 레이어는 흐리게, 부모 때문에 숨김·잠금이면 점 표시, 눈·자물쇠 아이콘을 누른 채 드래그해 여러 레이어 일괄 처리.</li>
+<li>그라디언트가 요소 기준으로 정의돼 크기를 바꾸면 함께 늘어난다(단, 0.6 프로젝트의 그라디언트는 다시 설정해야 함).</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>피그마 에이전트(12/16호)가 웹·앱 제품 디자인 협업을 다듬는 동안, Clate는 <strong>‘디자인 → 임베디드 UI 코드’</strong>라는 다른 레인을 판다. 내보내기 대상이 HTML/React가 아니라 QML이라는 점이 핵심.</li>
+<li>모델·추론 강도 선택, MCP로 외부 에이전트가 직접 내보내기를 호출하는 구조는 피그마·Framer와 같은 흐름이다. ‘에이전트가 읽고 쓰는 디자인 도구’가 산업용 UI까지 내려왔다.</li>
+<li>베타는 누구나 무료. 지난번 저장하신 ‘에이전트가 읽는 디자인 시스템(DESIGN.md·Stitch)’ 흐름과 이어지는 소식이다.</li>
+</ul>
+<p>
+출처: <a href="https://www.qt.io/blog/clate-0.7-beta-released">Qt 블로그 — Clate 0.7 Beta</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
