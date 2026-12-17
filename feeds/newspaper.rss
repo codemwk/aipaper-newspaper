@@ -7,8 +7,572 @@
 <language>ko</language>
 <atom:link href="https://codemwk.github.io/aipaper-newspaper/feeds/newspaper.rss" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-<lastBuildDate>Wed, 16 Dec 2026 22:18:29 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 22:15:47 +0000</lastBuildDate>
 <managingEditor>AiPaper 뉴스</managingEditor>
+<item>
+<title>[12/18] AI 도구: Claude 데스크톱에 ‘Quick Write’ — 오른쪽 ⌘/Ctrl을 누르고 말하면 커서가 있는 다른 앱에 정리된 글이 입력된다. 같은 시기 모바일엔 “말로 설명하면 만들어 주는 홈 화면 위젯” 베타도. 받아쓰기와 개인 UI가 ‘대화창 밖’으로 나간다</title>
+<link>https://codemwk.github.io/aipaper-newspaper/claude-quick-write-widgets-db4ac9ac2ffb/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/claude-quick-write-widgets-db4ac9ac2ffb</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+<category>AI 도구</category>
+<description>앤트로픽이 12/16 Claude 데스크톱 앱(macOS, Windows, Linux X11)에 ‘Quick write’ 베타를 추가했다. 설정 → 데스크톱 앱에서 ‘Dictate anywhere’를 켜면, macOS는 오른쪽 Command, Windows·Linux는 오른쪽 Ctrl을 누른 채 평소처럼 말하고, 말한 내용이 커서가 있는 곳에 입력된다. 기본값은 말한 내용을 다듬는 ‘Clean up dictation’이라 말하다 고쳐도 되고, 끄면 말한 그대로 들어간다. 무료·Pro·Max·Ultra 요금제에 순차 제공. macOS는 손쉬운 사용·마이크 권한 필요. 기기 정책이 있는 컴퓨터에선 관리자가 켜기 전까지 꺼져 있다. 모바일에서는 ‘홈 화면 위젯’ 베타가 Pro·Max·Ultra 대상: 원하는 내용과 모양을 말하면 Claude가 위젯을 만들고, 연결한 앱 하나나 승인한 웹사이트의 정보를 가져올 수 있다. 앱이 닫혀 있어도 보통 15~60분마다 갱신, 7일간 앱을 열지 않으면 갱신 일시 중지. 위젯 생성과 위젯의 Claude 요청 모두 요금제 사용 한도에 포함. iOS 26.4 이상 또는 Android 12 이상. 위젯 공유는 아직 안 되고, 건강·금융 커넥터 대부분은 미지원.</description>
+<content:encoded><![CDATA[<p><em>앤트로픽이 12/16 Claude 데스크톱 앱(macOS, Windows, Linux X11)에 ‘Quick write’ 베타를 추가했다. 설정 → 데스크톱 앱에서 ‘Dictate anywhere’를 켜면, macOS는 오른쪽 Command, Windows·Linux는 오른쪽 Ctrl을 누른 채 평소처럼 말하고, 말한 내용이 커서가 있는 곳에 입력된다. 기본값은 말한 내용을 다듬는 ‘Clean up dictation’이라 말하다 고쳐도 되고, 끄면 말한 그대로 들어간다. 무료·Pro·Max·Ultra 요금제에 순차 제공. macOS는 손쉬운 사용·마이크 권한 필요. 기기 정책이 있는 컴퓨터에선 관리자가 켜기 전까지 꺼져 있다. 모바일에서는 ‘홈 화면 위젯’ 베타가 Pro·Max·Ultra 대상: 원하는 내용과 모양을 말하면 Claude가 위젯을 만들고, 연결한 앱 하나나 승인한 웹사이트의 정보를 가져올 수 있다. 앱이 닫혀 있어도 보통 15~60분마다 갱신, 7일간 앱을 열지 않으면 갱신 일시 중지. 위젯 생성과 위젯의 Claude 요청 모두 요금제 사용 한도에 포함. iOS 26.4 이상 또는 Android 12 이상. 위젯 공유는 아직 안 되고, 건강·금융 커넥터 대부분은 미지원.</em></p>
+<p><strong>분류:</strong> AI 도구</p>
+<h2>한줄 요약</h2>
+<p>
+Claude가 <strong>채팅창 안에서 나와</strong> 다른 앱의 입력칸과 휴대폰 홈 화면으로 들어가고 있다(<a href="https://claude.com/changelog/dictate-with-quick-write/">Claude 변경 기록 — Quick write</a>, <a href="https://claude.com/resources/articles/make-widgets">Claude — 홈 화면 위젯</a>).
+</p>
+<h2>Quick Write: 어느 앱에서나 받아쓰기</h2>
+<table>
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td>대상</td><td>Claude 데스크톱 — macOS, Windows, Linux(X11)</td></tr>
+<tr><td>켜기</td><td>설정 → 데스크톱 앱 → Quick write → <strong>Dictate anywhere</strong></td></tr>
+<tr><td>단축키</td><td>macOS <strong>오른쪽 Command</strong>, Windows·Linux <strong>오른쪽 Ctrl</strong> 누른 채 말하기</td></tr>
+<tr><td>정리</td><td>기본으로 말한 내용을 다듬음(말하다 스스로 고쳐도 반영). 끄면 말한 그대로</td></tr>
+<tr><td>입력 위치</td><td><strong>커서가 있는 곳</strong> — 이메일 초안에 바로 긴 글을 받아쓸 수 있음</td></tr>
+<tr><td>요금제</td><td>Free, Pro, Max, Ultra에 베타로 순차 제공</td></tr>
+</table>
+<ul>
+<li>macOS에서는 손쉬운 사용(Accessibility)·마이크 권한을 허용해야 한다. 회사 기기 정책이 걸린 컴퓨터에서는 관리자가 켜기 전까지 꺼져 있다.</li>
+</ul>
+<h2>홈 화면 위젯: 설명하면 만들어 주는 개인 UI</h2>
+<ul>
+<li>아이폰·아이패드·안드로이드 홈 화면에 둘 <strong>개인용 위젯</strong>을 Claude에게 말로 요청한다. 무엇을 보고 싶은지, 어떻게 보이면 되는지 말하면 된다.</li>
+<li>예시(앤트로픽 제공): 다음 회의와 알아 둘 내용·참여 버튼 / 출시일 카운트다운과 남은 일 / (안드로이드) 매장 주문 목록을 스크롤하며 질문 / 레트로 점수판 모양의 피클볼 승패 기록.</li>
+<li>위젯 하나는 <strong>연결한 앱 하나</strong> 또는 승인한 웹사이트를 쓸 수 있고, Claude를 써서 회의 요점을 뽑는 식으로도 동작한다.</li>
+<li>갱신: 앱이 닫혀 있어도 보통 <strong>15~60분</strong>마다. <strong>7일</strong> 동안 앱을 열지 않으면 Claude·연결 앱의 갱신이 멈춘다.</li>
+<li>비용: 위젯 생성과 위젯의 Claude 요청 모두 요금제 사용 한도에 포함되고, 한도를 넘으면 켜 둔 사용 크레딧을 쓴다.</li>
+<li>제한: 베타라 한 번에 원하는 결과가 안 나올 수 있음. <strong>위젯 공유 불가</strong>, 건강·금융 커넥터 대부분 미지원. Pro·Max·Ultra 대상.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>받아쓰기는 새 기능 자체보다 <strong>위치</strong>가 중요하다. 복사·붙여넣기 없이 작업 중인 문서에 바로 들어가므로, 메모·초안 작성의 마찰이 줄어든다.</li>
+<li>위젯은 ‘앱을 여는’ 대신 <strong>보고 싶은 정보만 홈 화면에 두는</strong> 개인 UI다. 다만 금융 커넥터가 대부분 지원되지 않아, 시세나 계좌를 띄우는 용도로는 아직 기대하기 어렵다.</li>
+</ul>
+<p>
+출처: <a href="https://claude.com/changelog/dictate-with-quick-write/">Claude 변경 기록 — Dictate with quick write(12/16)</a> · <a href="https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop">Claude 고객센터 — Quick write</a> · <a href="https://claude.com/resources/articles/make-widgets">Claude — Make your own phone widgets</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/18] 디자인: 스케치(Sketch) 공동창업자들의 ‘Elyx’ 1.0 — 디자인을 그림 파일이 아니라 Git에 들어가는 ‘읽을 수 있는 텍스트(.elyx)’로 저장한다. 캔버스에서 고르고 ⌘J로 “이거 더 눈에 띄게”, Claude Code·Codex는 앱이 꺼져 있어도 같은 파일을 고친다. 에디터·CLI 무료</title>
+<link>https://codemwk.github.io/aipaper-newspaper/elyx-1-0-design-as-text-ad95d1284818/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/elyx-1-0-design-as-text-ad95d1284818</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+<category>디자인 / UI·UX</category>
+<description>스케치(Sketch) 공동창업자 피터 옴블레와 에마누엘 사가 만든 디자인 도구 Elyx가 12/17 베타를 끝내고 1.0으로 공개됐다. macOS·Windows·Linux 에디터와 CLI가 무료이며, 이미 쓰는 ChatGPT·Claude 구독 같은 에이전트를 가져와 쓴다. 디자인은 파일·import·컴포넌트·토큰·오버라이드를 중심으로 한 평문 .elyx 파일로 저장돼 Git에서 깔끔하게 diff되고 소스 코드 옆에 둘 수 있다. 캔버스에서 요소를 고르고 명령하면 열린 파일과 선택 영역이 요청에 함께 전달돼 에이전트가 ‘이거’가 무엇인지 안다. 무료 플러그인으로 Claude Code·Codex가 같은 디자인을 읽고 고칠 수 있고, Codex 플러그인은 Codex 맥 앱 안에서 캔버스를 보여 준다. 실제 React 컴포넌트 가져오기 지원. 무료판은 한 번에 에이전트 하나, 계정 없이 사용. Pro는 한 문서에서 여러 에이전트(‘jets’)를 동시에 돌린다. 맥 앱은 Apple 실리콘 + macOS Tahoe 26 이상 필요.</description>
+<content:encoded><![CDATA[<p><em>스케치(Sketch) 공동창업자 피터 옴블레와 에마누엘 사가 만든 디자인 도구 Elyx가 12/17 베타를 끝내고 1.0으로 공개됐다. macOS·Windows·Linux 에디터와 CLI가 무료이며, 이미 쓰는 ChatGPT·Claude 구독 같은 에이전트를 가져와 쓴다. 디자인은 파일·import·컴포넌트·토큰·오버라이드를 중심으로 한 평문 .elyx 파일로 저장돼 Git에서 깔끔하게 diff되고 소스 코드 옆에 둘 수 있다. 캔버스에서 요소를 고르고 명령하면 열린 파일과 선택 영역이 요청에 함께 전달돼 에이전트가 ‘이거’가 무엇인지 안다. 무료 플러그인으로 Claude Code·Codex가 같은 디자인을 읽고 고칠 수 있고, Codex 플러그인은 Codex 맥 앱 안에서 캔버스를 보여 준다. 실제 React 컴포넌트 가져오기 지원. 무료판은 한 번에 에이전트 하나, 계정 없이 사용. Pro는 한 문서에서 여러 에이전트(‘jets’)를 동시에 돌린다. 맥 앱은 Apple 실리콘 + macOS Tahoe 26 이상 필요.</em></p>
+<p><strong>분류:</strong> 디자인 / UI·UX</p>
+<h2>한줄 요약</h2>
+<p>
+디자인 파일을 <strong>코드처럼 저장소에 두고, 에이전트가 읽고 고치게</strong> 하자는 제안이다. 스케치를 만든 사람들이 내놓은 ‘에이전트 시대의 디자인 도구’다(<a href="https://elyx.design/updates/launch">Elyx 출시 글, 12/17</a>).
+</p>
+<h2>문제 인식</h2>
+<ul>
+<li>요즘 디자이너는 캔버스가 필요해서 피그마를 열지만, 편집기는 별로 쓰지 않고 <strong>에이전트에게 지시해서</strong> 디자인한다는 것이 Elyx 팀의 관찰이다.</li>
+<li>지금 방식의 한계: 에이전트가 속도 제한이 걸린 <strong>MCP라는 좁은 빨대</strong>로 클라우드 저장소에 디자인을 쓰고, 구현할 때 다른 에이전트가 같은 빨대로 다시 빨아들인다.</li>
+<li>소프트웨어 개발은 평문·로컬 파일·Git 덕분에 CLI, 밤새 도는 루프, 에이전트 떼를 얻었는데, 디자인에는 그런 기반이 없다는 것.</li>
+</ul>
+<h2>세 가지 구성 요소</h2>
+<table>
+<tr><th>구성</th><th>내용</th></tr>
+<tr><td><strong>.elyx 디자인 언어</strong></td><td>평문, 구조화. 파일·import·컴포넌트·토큰·오버라이드가 기본 단위. Git에서 diff가 깔끔하고 소스 코드 옆에 둘 수 있음</td></tr>
+<tr><td><strong>시각적 캔버스(에디터)</strong></td><td>방향을 나란히 놓고 비교, 이상한 곳을 짚어 에이전트에게 가리키기. 실제 <strong>React 컴포넌트 가져오기</strong> 지원</td></tr>
+<tr><td><strong>무료 CLI <code>elyx</code> + 에이전트 스킬</strong></td><td>어떤 에이전트든 디자인을 읽고, 쓰고, 검사(lint)하고, 렌더링. 밤새 여러 방향 탐색, 코드와 디자인의 어긋남 수정 등</td></tr>
+</table>
+<ul>
+<li>팀은 “디자인은 HTML·CSS의 오랜 예외 더미에 기대지 않아도 되고, 스크린샷 픽셀을 이해하느라 토큰을 태우지 않아도 된다”고 주장한다. 디자인 전용 언어가 있으면 에이전트가 픽셀에서 추측하거나 처음부터 다시 만들지 않고 <strong>기존 구성 요소를 가져다 쓴다</strong>는 논리다.</li>
+<li>디자인과 코드는 <strong>함께 두되 합치지는 않는다</strong>는 입장이다. 제품 개요를 프로덕션 코드 안에만 두면 API·상태 관리에 묻혀 사람이 전체 그림을 잃는다는 이유다.</li>
+</ul>
+<h2>써 보는 방식</h2>
+<ul>
+<li>9to5Mac 예시: 애플워치 ‘지금 재생 중’ 화면에서 일시정지 버튼을 고르고 <strong>⌘J</strong>, “Make this stand out more”라고 입력. 열린 파일과 선택 영역이 함께 전달된다. 몇 픽셀 옮기는 건 그냥 드래그.</li>
+<li>무료판은 <strong>에이전트 한 번에 하나</strong>, Elyx 계정 없이 사용. AI 제공사의 요금·사용 한도는 따로 적용.</li>
+<li><strong>Pro:</strong> 한 문서에서 여러 에이전트(‘jets’)를 동시에 — 한 에이전트는 레이아웃 탐색, 다른 에이전트는 세부 다듬기.</li>
+<li>맥 앱은 Apple 실리콘, macOS Tahoe 26 이상 필요.</li>
+</ul>
+<h2>왜 중요한가(디자인 관점)</h2>
+<ul>
+<li>12/14호 여기어때 YDS, 12/15호 MDSS처럼 <strong>‘에이전트가 읽는 디자인 시스템’</strong> 흐름의 연장선이다. 지난번 저장하신 DESIGN.md·Stitch 같은 에이전트용 디자인 규칙과도 이어지는 소식이다. 다만 Elyx는 규칙 문서가 아니라 <strong>디자인 파일 자체</strong>를 텍스트 언어로 만든다.</li>
+<li>디자인 변경이 Git 기록에 남으면 “무엇이 바뀌었나”를 피그마 링크를 뒤지지 않고 확인할 수 있다. 반면 디자이너에게 Git·CLI는 낯선 작업 방식이라, 팀이 받아들일지는 두고 볼 일이다.</li>
+</ul>
+<p>
+출처: <a href="https://elyx.design/updates/launch">Elyx — Design should live where your product gets made(12/17)</a> · <a href="https://elyx.design/pricing">Elyx 가격·기능 페이지</a> · <a href="https://9to5mac.com/2026/12/17/elyx-for-mac-sketch-creators/">9to5Mac — Elyx for Mac(12/17)</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/18] 디자인: 피그마 에이전트가 슬랙으로 들어왔다 — 스레드에서 @Figma를 부르면 피드백을 디자인에 반영하고, 대화한 아이디어로 프로토타입을 만들고, 결정 사항을 FigJam으로 정리. 디자인 시스템 ‘가이드라인’은 MCP로 한꺼번에 수정. 12/17엔 ChatGPT 속 피그마 관리자 일괄 인증도</title>
+<link>https://codemwk.github.io/aipaper-newspaper/figma-agent-slack-guidelines-b4dbdf83ebb5/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/figma-agent-slack-guidelines-b4dbdf83ebb5</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+<category>디자인 / UI·UX</category>
+<description>피그마가 12/16 릴리스 노트에서 피그마 에이전트를 슬랙에서 쓸 수 있다고 밝혔다. 스레드나 채널에서 @Figma를 멘션하면 슬랙 메시지·첨부 맥락을 활용해 연결된 디자인 파일에 팀 피드백을 반영하고, 논의한 아이디어로 인터랙티브 프로토타입을 만들고, 대화를 결정·다음 할 일이 담긴 FigJam 보드로 요약하고, 관련 피그마 파일·컴포넌트를 찾아 공유한다. 작업 중 슬랙에 진행 상황을 올리고 링크를 공유하며, 같은 스레드에서 후속 질문도 가능하다. 슬랙 워크스페이스 관리자가 Figma for Slack 앱을 설치하거나 새 권한을 승인해야 한다. 슬랙에서의 에이전트 작업은 피그마 AI 크레딧을 쓰고 플랜 권한을 따른다. 같은 날 디자인 시스템 가이드라인 관리 개선: 피그마 안에서 가이드라인 편집, 에이전트에게 수정 요청, MCP로 라이브러리 전체 가이드라인을 일괄 추가·수정·삭제, 에이전트가 쓰기 전에 라이브러리와 함께 게시. 12/17에는 Figma Specs 업데이트(밑줄·형광펜, @멘션, 영상, 코드 레이어, PDF 내보내기)와 ChatGPT 속 피그마의 관리자 일괄 인증(Enterprise·Organization, SAML SSO)도 나왔다.</description>
+<content:encoded><![CDATA[<p><em>피그마가 12/16 릴리스 노트에서 피그마 에이전트를 슬랙에서 쓸 수 있다고 밝혔다. 스레드나 채널에서 @Figma를 멘션하면 슬랙 메시지·첨부 맥락을 활용해 연결된 디자인 파일에 팀 피드백을 반영하고, 논의한 아이디어로 인터랙티브 프로토타입을 만들고, 대화를 결정·다음 할 일이 담긴 FigJam 보드로 요약하고, 관련 피그마 파일·컴포넌트를 찾아 공유한다. 작업 중 슬랙에 진행 상황을 올리고 링크를 공유하며, 같은 스레드에서 후속 질문도 가능하다. 슬랙 워크스페이스 관리자가 Figma for Slack 앱을 설치하거나 새 권한을 승인해야 한다. 슬랙에서의 에이전트 작업은 피그마 AI 크레딧을 쓰고 플랜 권한을 따른다. 같은 날 디자인 시스템 가이드라인 관리 개선: 피그마 안에서 가이드라인 편집, 에이전트에게 수정 요청, MCP로 라이브러리 전체 가이드라인을 일괄 추가·수정·삭제, 에이전트가 쓰기 전에 라이브러리와 함께 게시. 12/17에는 Figma Specs 업데이트(밑줄·형광펜, @멘션, 영상, 코드 레이어, PDF 내보내기)와 ChatGPT 속 피그마의 관리자 일괄 인증(Enterprise·Organization, SAML SSO)도 나왔다.</em></p>
+<p><strong>분류:</strong> 디자인 / UI·UX</p>
+<h2>한줄 요약</h2>
+<p>
+디자인 요청과 피드백은 원래 <strong>슬랙에서</strong> 오간다. 피그마는 에이전트를 캔버스 밖, 그 대화 한가운데로 옮겼다(<a href="https://www.figma.com/release-notes/">Figma 릴리스 노트</a>).
+</p>
+<h2>슬랙 속 피그마 에이전트(12/16)</h2>
+<p>
+스레드나 채널에서 <strong>@Figma</strong>를 부르면 슬랙 메시지와 첨부 파일을 맥락으로 삼아 다음을 한다.
+</p>
+<ul>
+<li>연결된 디자인 파일에 <strong>팀 피드백 반영</strong></li>
+<li>이야기 나눈 아이디어로 <strong>인터랙티브 프로토타입</strong> 만들기</li>
+<li>대화를 <strong>결정 사항과 다음 할 일</strong>이 담긴 FigJam 보드로 요약</li>
+<li>관련 피그마 <strong>파일·컴포넌트 찾아 공유</strong></li>
+</ul>
+<ul>
+<li>에이전트는 작업하면서 슬랙에 진행 상황을 올리고 검토용 링크를 공유한다. 팀원은 같은 스레드에서 후속 질문을 할 수 있다.</li>
+<li><strong>준비:</strong> 슬랙 워크스페이스 관리자가 Figma for Slack 앱을 설치해야 한다. 이미 설치돼 있다면 앱을 업그레이드하거나 관리자가 새 권한을 승인해야 에이전트가 켜진다.</li>
+<li><strong>비용·권한:</strong> 슬랙에서의 에이전트 작업은 <strong>피그마 AI 크레딧</strong>을 쓰며, 선택한 피그마 플랜의 권한을 따른다.</li>
+</ul>
+<h2>디자인 시스템 가이드라인 관리(12/16)</h2>
+<table>
+<tr><th>방법</th><th>내용</th></tr>
+<tr><td>피그마 안에서 보기·편집</td><td>기존 가이드라인을 가이드라인 편집기에서 바로 열기</td></tr>
+<tr><td>피그마 에이전트로 수정</td><td>에이전트에게 기존 가이드라인 변경 요청</td></tr>
+<tr><td><strong>MCP로 일괄 관리</strong></td><td>라이브러리 전체의 가이드라인을 추가·수정·삭제</td></tr>
+<tr><td>게시 후 사용</td><td>에이전트가 쓰기 전에 라이브러리와 함께 가이드라인 변경을 게시</td></tr>
+</table>
+<h2>12/17 추가 소식</h2>
+<ul>
+<li><strong>Figma Specs 업데이트:</strong> 텍스트 밑줄·형광펜으로 요구사항·결정 표시, @멘션, 영상 첨부, 코드 레이어 끌어다 놓기, 피그마 파일 링크(간단한 링크 또는 미리보기 임베드), ⌘F로 Spec 안 검색, PDF 내보내기.</li>
+<li><strong>ChatGPT 속 피그마 관리자 일괄 인증:</strong> SAML SSO를 설정한 Enterprise·Organization 플랜 관리자가 OpenAI 발급 ID 또는 Okta Cross App Access로 팀 전체에 피그마 플러그인을 한 번만 설정. 팀원은 별도 로그인 없이 기존 피그마 권한으로 ChatGPT·Codex 등에서 사용. 대상 ChatGPT Business·Enterprise 플랜에서 베타.</li>
+</ul>
+<h2>왜 중요한가(디자인 관점)</h2>
+<ul>
+<li>지난번 저장하신 <strong>Figma Agent</strong> 소식과 이어진다. 12/16호에서 다룬 12/15 업데이트(파일별 기억, 댓글에서 @Figma 호출 등)에 이어, 이번엔 <strong>호출 장소가 슬랙으로</strong> 넓어졌다.</li>
+<li>디자인 시스템 쪽에서는 가이드라인을 <strong>MCP로 한꺼번에 고치고, 게시해야 에이전트가 쓰게</strong> 한 점이 눈에 띈다. 에이전트가 읽는 규칙이 늘어날수록 ‘누가 언제 규칙을 바꾸나’가 관리 문제가 되는데, 게시 단계를 둔 것은 그 통제 장치다.</li>
+</ul>
+<p>
+출처: <a href="https://www.figma.com/release-notes/">Figma 릴리스 노트</a> · <a href="https://rivalead.com/changes/figma-adds-agent-to-slack-and-bulk-guideline-management">Rivalead — Figma adds agent to Slack and bulk guideline management(12/17)</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/18] GitHub 트렌드: 12/17 일간 1위는 OpenAI ‘plugins’ — Codex 플러그인 예시 65개 모음. 그 안에 ‘상장주식 투자’ 플러그인이 있다: 실적 프리뷰, 롱숏 피치, 90일 촉매 캘린더, 비중 조절·헤지 판단까지. 함께 볼 것: 퍼플렉시티가 공개한 다중 에이전트 리서치 모델 Hydra 1 Flash</title>
+<link>https://codemwk.github.io/aipaper-newspaper/github-openai-plugins-hydra-850e73b0fec4/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/github-openai-plugins-hydra-850e73b0fec4</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+<category>GitHub 트렌드</category>
+<description>GitHub 일간 트렌딩(12/17 기준)에서 openai/plugins가 1위(오늘 +1,238★, 누적 약 1.1만★)였다. Codex 플러그인 예시를 모아 둔 저장소로, plugins/&lt;이름&gt;/ 아래 필수 매니페스트 .codex-plugin/plugin.json과 선택적인 skills/, .mcp.json, agents/, commands/, hooks.json 등이 들어간다. 폴더는 65개이며 figma, notion, build-ios-apps, expo, remotion 등과 함께 public-equity-investing(상장주식 투자)이 있다. 이 플러그인은 실적 프리뷰, 실적 후 심층 분석, 롱숏 피치, 모델 업데이트, 90일 촉매 캘린더, 추가·축소·헤지·청산 판단 같은 워크플로를 스킬로 나눠 두었고, 라이선스는 Proprietary로 표기돼 있다. OpenAI의 이전 skills 저장소는 사용 중단(deprecated) 표시와 함께 이곳을 가리킨다. GitHub는 저장소 라이선스를 감지하지 못했다. 함께 소개: 퍼플렉시티가 12/16 공개한 Hydra 1 Flash — GLM-5.3-Flash 기반 3,210억 MoE를 강화학습으로 사후학습한 웹 리서치 모델, 같은 가중치의 동료 에이전트들이 공유 게시판으로 비동기 협업. 하네스 perplexityai/hydra는 Apache-2.0.</description>
+<content:encoded><![CDATA[<p><em>GitHub 일간 트렌딩(12/17 기준)에서 openai/plugins가 1위(오늘 +1,238★, 누적 약 1.1만★)였다. Codex 플러그인 예시를 모아 둔 저장소로, plugins/&lt;이름&gt;/ 아래 필수 매니페스트 .codex-plugin/plugin.json과 선택적인 skills/, .mcp.json, agents/, commands/, hooks.json 등이 들어간다. 폴더는 65개이며 figma, notion, build-ios-apps, expo, remotion 등과 함께 public-equity-investing(상장주식 투자)이 있다. 이 플러그인은 실적 프리뷰, 실적 후 심층 분석, 롱숏 피치, 모델 업데이트, 90일 촉매 캘린더, 추가·축소·헤지·청산 판단 같은 워크플로를 스킬로 나눠 두었고, 라이선스는 Proprietary로 표기돼 있다. OpenAI의 이전 skills 저장소는 사용 중단(deprecated) 표시와 함께 이곳을 가리킨다. GitHub는 저장소 라이선스를 감지하지 못했다. 함께 소개: 퍼플렉시티가 12/16 공개한 Hydra 1 Flash — GLM-5.3-Flash 기반 3,210억 MoE를 강화학습으로 사후학습한 웹 리서치 모델, 같은 가중치의 동료 에이전트들이 공유 게시판으로 비동기 협업. 하네스 perplexityai/hydra는 Apache-2.0.</em></p>
+<p><strong>분류:</strong> GitHub 트렌드</p>
+<h2>한줄 요약</h2>
+<p>
+요즘 GitHub 트렌딩 상단은 ‘스킬·플러그인 모음’이 차지하고 있다. 12/17 일간 1위 <strong>openai/plugins</strong>를 열어 보니, 코딩·디자인뿐 아니라 <strong>주식 리서치 업무 절차</strong>까지 플러그인으로 정리돼 있었다(<a href="https://gitstock.org/trending/2026-12-17">GitStock 12/17 일간 트렌딩</a>).
+</p>
+<h2>openai/plugins란</h2>
+<ul>
+<li>OpenAI가 관리하는 <strong>Codex 플러그인 예시 모음</strong>. 플러그인 하나는 폴더 하나이고, 필수 파일은 <code>.codex-plugin/plugin.json</code> 매니페스트다. 여기에 스킬, 앱 설정, MCP 설정, 에이전트, 명령, 훅 등을 선택적으로 붙인다.</li>
+<li>저장소 안 플러그인 폴더는 <strong>65개</strong>. 눈에 띄는 것: figma(디자인→코드, Code Connect, 디자인 시스템 규칙), notion(기획·리서치·회의·지식 기록), build-ios-apps·build-macos-apps·build-web-apps, expo, remotion, google-slides 등.</li>
+<li>OpenAI의 이전 <strong>skills 저장소는 “deprecated”</strong> 표시와 함께 현재 예시는 plugins 저장소를 보라고 안내한다.</li>
+<li>주의: GitHub가 저장소 전체 라이선스를 감지하지 못했고, 개별 플러그인 라이선스는 제각각이다(예: figma는 Figma 개발자 약관, public-equity-investing은 Proprietary). 플러그인은 훅·명령·MCP로 코드를 실행하거나 외부 서비스에 접근할 수 있으니 설치 전에 내용을 봐야 한다.</li>
+</ul>
+<h2>트레이딩 관점에서: public-equity-investing 플러그인</h2>
+<table>
+<tr><th>워크플로</th><th>결과물(README 설명)</th></tr>
+<tr><td>실적 프리뷰</td><td>기대치 기준선, 핵심 논쟁, 시나리오, 컨퍼런스콜 질문</td></tr>
+<tr><td>실적 후 심층 분석</td><td>모델·밸류에이션·투자 논리·행동에 대한 영향</td></tr>
+<tr><td>롱숏 피치</td><td>다른 시각, 촉매 경로, 리스크 통제를 담은 PM용 매매 제안</td></tr>
+<tr><td>모델 업데이트</td><td>실적·가이던스를 반영한 워크북 또는 변경 기록</td></tr>
+<tr><td>촉매 캘린더</td><td>90일 촉매 일정(확정/추정 구분), 근거, 모니터링 행동</td></tr>
+<tr><td>리스크·비중 점검</td><td>추가·축소·헤지·청산 판단 보고서, 트리거, 부족한 근거</td></tr>
+</table>
+<ul>
+<li>스킬 폴더에는 DCF 모델 작성, 3대 재무제표 모델, 비교기업 밸류에이션, 시나리오·민감도, 투자 논리 추적 등 20여 개가 있다.</li>
+<li>키워드에 factset, morningstar, lseg, alpaca 같은 데이터·브로커 이름이 들어 있다. 즉 <strong>데이터를 어디서 가져올지 연결하는 전제</strong>가 있는 업무용 템플릿이다.</li>
+<li>README는 모든 핵심 리서치 스킬이 “무엇이 잘못 가격 매겨졌나, 무엇이 이미 반영됐나, 무엇이 논리를 증명하고 무엇이 깨뜨리나, 왜 지금인가”에 답하도록 판단 기준 문서를 불러온다고 적고 있다.</li>
+</ul>
+<h2>함께 볼 것: 퍼플렉시티 Hydra 1 Flash</h2>
+<ul>
+<li>12/16 공개. <strong>GLM-5.3-Flash</strong>를 바탕으로 한 3,210억 파라미터 MoE(토큰당 288개 전문가 중 8개 활성)를, 단일·다중 에이전트 웹 리서치용으로 <strong>강화학습만으로</strong> 사후학습했다.</li>
+<li>동료 에이전트들은 <strong>같은 가중치</strong>를 쓰고, 웹 검색과 자바스크립트 샌드박스의 코드를 실행하며, <strong>공유 메시지 보드</strong>로 비동기 협업한다. 에이전트끼리 주고받는 메시지에 대한 지도 학습은 없었다고 한다.</li>
+<li>모델 카드: 추론 강도 high에서 팀 규모를 1→4로 늘리면 WANDR 평균 보상 65.5%→80.6%, 모델링한 지연 97분→69.3분. 학습 규모는 약 2,120억 토큰, GB300 GPU 1,000장으로 약 5일.</li>
+<li>실행용 Rust 하네스·CLI <a href="https://github.com/perplexityai/hydra">perplexityai/hydra</a>는 Apache-2.0(작성 시점 76★).</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>‘에이전트에게 일을 잘 시키는 법’이 <strong>모델이 아니라 절차 파일</strong>로 공유되고 있다. 투자 리서치도 예외가 아니다.</li>
+<li>자동매매를 하는 입장에선 이런 플러그인을 <strong>주문 엔진이 아니라 리서치·점검 보조</strong>로 보는 게 맞다. 실적 프리뷰나 촉매 캘린더처럼 사람이 검토하는 문서 작업에 쓰기 좋다.</li>
+</ul>
+<p>
+출처: <a href="https://github.com/openai/plugins">GitHub — openai/plugins</a> · <a href="https://github.com/openai/plugins/tree/main/plugins/public-equity-investing">public-equity-investing README</a> · <a href="https://gitstock.org/trending/2026-12-17">GitStock — 12/17 트렌딩</a> · <a href="https://huggingface.co/perplexity-ai/hydra-1-flash">Hugging Face — Perplexity Hydra 1 Flash</a> · <a href="https://github.com/perplexityai/hydra">GitHub — perplexityai/hydra</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/18] 새로운 각도: HSBC, ‘제3자 AI 에이전트는 고객 계좌에 접근할 수 없다’ 공식 선언 — 결제·송금·보안 설정 변경·위임까지 포함. 같은 주 Nordnet은 자율 매매 베타를 열어, 금융권이 ‘AI에게 돈을 맡기는 문제’에서 두 갈래로 갈렸다</title>
+<link>https://codemwk.github.io/aipaper-newspaper/hsbc-no-third-party-ai-agents-dfa6ba857a08/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/hsbc-no-third-party-ai-agents-dfa6ba857a08</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+<category>새로운 각도</category>
+<description>HSBC가 12/16 공지로, 제3자 AI 에이전트가 고객 계좌에 접근하거나 디지털 뱅킹 플랫폼 안에서 거래하는 것을 허용하지 않는다고 밝혔다. 대상은 결제, 예금, 보관, 계약 체결, 제한 없는 자금 이체, 보안 설정 변경, 개인정보, 권한 위임이다. 위험을 안전하게 관리할 수 있을 때만 이 입장을 다시 검토하겠다고 했다. 고객에게는 은행 정보·비밀번호를 제3자(AI 에이전트나 개발사 포함)와 공유하지 말 것, 일회용 비밀번호(OTP)나 Secure Key 코드를 제3자 AI 에이전트에 알려주지 말 것을 당부했다. 공지는 영어 외에 한국어를 포함한 여러 언어 PDF로도 제공된다. 하루 뒤인 12/17 북유럽 Nordnet은 AI 자율 주식 매매 MCP 베타를 열었다.</description>
+<content:encoded><![CDATA[<p><em>HSBC가 12/16 공지로, 제3자 AI 에이전트가 고객 계좌에 접근하거나 디지털 뱅킹 플랫폼 안에서 거래하는 것을 허용하지 않는다고 밝혔다. 대상은 결제, 예금, 보관, 계약 체결, 제한 없는 자금 이체, 보안 설정 변경, 개인정보, 권한 위임이다. 위험을 안전하게 관리할 수 있을 때만 이 입장을 다시 검토하겠다고 했다. 고객에게는 은행 정보·비밀번호를 제3자(AI 에이전트나 개발사 포함)와 공유하지 말 것, 일회용 비밀번호(OTP)나 Secure Key 코드를 제3자 AI 에이전트에 알려주지 말 것을 당부했다. 공지는 영어 외에 한국어를 포함한 여러 언어 PDF로도 제공된다. 하루 뒤인 12/17 북유럽 Nordnet은 AI 자율 주식 매매 MCP 베타를 열었다.</em></p>
+<p><strong>분류:</strong> 새로운 각도</p>
+<h2>한줄 요약</h2>
+<p>
+어떤 금융사는 AI 에이전트에게 <strong>문을 열고</strong>, 어떤 금융사는 <strong>“우리 계좌엔 들어오지 말라”</strong>고 못 박았다. 같은 주에 두 방향이 동시에 나왔다(<a href="https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents">HSBC 공지, 12/16</a>).
+</p>
+<h2>HSBC가 말한 것</h2>
+<ul>
+<li><strong>원칙:</strong> “HSBC는 제3자 AI 에이전트가 고객 계좌에 접근하거나 디지털 뱅킹 플랫폼 안에서 거래하는 것을 허용하지 않는다.”</li>
+<li><strong>포함 범위:</strong> 결제, 예금, 보관(custody), 계약 체결, 제한 없는 자금 이체, 보안 설정 변경, 개인정보, <strong>권한 위임</strong>.</li>
+<li><strong>조건부:</strong> 관련 위험을 안전하게 관리할 수 있게 될 때에만 입장 변경을 검토.</li>
+<li><strong>고객 행동 수칙:</strong></li>
+<li>은행 정보·비밀번호를 제3자(제3자 AI 에이전트나 그 개발사 포함)와 공유하지 말 것.</li>
+<li>HSBC는 제3자에게 OTP나 Secure Key 코드를 알려 달라고 요구하지 않으며, 제3자 AI 에이전트에게도 주지 말 것.</li>
+</ul>
+<h2>같은 주 반대편</h2>
+<table>
+<tr><th></th><th>HSBC (12/16)</th><th>Nordnet (12/17)</th></tr>
+<tr><td>입장</td><td>제3자 AI 에이전트 접근 <strong>불허</strong></td><td>공식 MCP로 연결 <strong>허용</strong>(베타)</td></tr>
+<tr><td>대상</td><td>은행 계좌 전반(결제·송금 등)</td><td>증권 계좌(처음엔 주식)</td></tr>
+<tr><td>방식</td><td>고객이 로그인 정보를 넘기는 경로를 경계</td><td>고객이 자기 AI 도구를 공식 연결로 붙임, 기본 읽기 전용</td></tr>
+</table>
+<ul>
+<li>둘은 업종(은행 vs 증권)도, 대상 행위도 다르다. 그래서 ‘HSBC가 틀리고 Nordnet이 맞다’는 식의 비교는 아니다.</li>
+<li>다만 차이는 분명하다. HSBC가 문제 삼는 것은 <strong>로그인 정보를 제3자 에이전트에 넘기는 방식</strong>이고, Nordnet은 <strong>증권사가 직접 만든 연결 통로</strong>를 제공한다. 금융사가 ‘비공식 접근’과 ‘공식 연결’을 구분해 보기 시작했다는 점이 눈에 띈다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>에이전트가 브라우저를 대신 조작해 은행·증권 사이트에 로그인하는 식의 사용이 늘면서, <strong>누가 무엇을 허용했는지</strong>가 분쟁의 핵심이 될 수 있다. 은행이 약관·공지로 선을 긋기 시작하면, 에이전트에게 금융 업무를 맡기는 개인·기업은 해당 기관의 입장을 먼저 확인해야 한다.</li>
+<li>자동매매 쪽에서도 같은 질문이 나온다: 거래소·브로커가 <strong>공식 API·MCP로 허용한 연결</strong>인지, 아니면 화면을 대신 누르는 방식인지. 전자는 권한·한도가 설계돼 있고, 후자는 계정 보호 정책과 충돌할 수 있다.</li>
+</ul>
+<p>
+출처: <a href="https://www.hsbc.com/news-and-views/news/media-releases/2026/keep-your-online-banking-safe-do-not-share-login-details-with-third-party-agents">HSBC 공지 — 온라인 뱅킹 보안, 제3자 에이전트에 로그인 정보 공유 금지(12/16)</a> · <a href="https://nordnetab.com/press_release/nordnet-first-in-the-nordics-to-enable-autonomous-stock-trading-via-ai-starts-beta-test-with-customers">Nordnet 보도자료(12/17)</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/18] AI 비즈니스: KIME — “AI가 왜 경쟁사를 추천하지?”에 답하고, 그 답을 고치는 일까지 에이전트가 대신한다. ChatGPT·제미나이 등 AI 엔진 10곳을 매일 추적하는 ‘AI 검색 최적화’ 회사, 620만 달러 시드. 고객 마케팅팀 400곳+, 시작가 월 99유로</title>
+<link>https://codemwk.github.io/aipaper-newspaper/kime-ai-business-dbd588ff35e4/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/kime-ai-business-dbd588ff35e4</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+<category>AI 비즈니스</category>
+<description>코펜하겐·스톡홀름에 기반을 둔 KIME(Kime ApS)가 Seed Capital 주도로 620만 달러(580만 유로) 시드를 유치했다고 12/17 전후 발표했다. 기존 투자자 PSV Tech·Nordic Makers와 King 창업자 리카르도 자코니 등 엔젤이 참여했다. KIME은 ChatGPT, Gemini, Google AI Mode, AI Overviews, Perplexity, Claude 등 AI 엔진 10곳에서 브랜드가 어떻게 묘사·인용·추천되는지 매일 추적하고, 에이전트 실행 계층 ‘AWX’가 콘텐츠 작성, 기술 문제 수정, 제3자 게재 확보 같은 개선 작업을 직접 수행한다. ChatGPT 안의 광고도 다룬다: 어떤 브랜드가 광고하는지 보여 주고, OpenAI Ads로 ChatGPT 광고 캠페인을 운영한다(고객 승인 전에는 전송되지 않는 초안). MCP 서버로 Claude·Cursor 등에 연결. 요금(회사 llms.txt 기준, 11/12 확인분): Explorer 월 €99(프롬프트 50개, 엔진 2개, AWX 실행 월 10회), Core 월 €399(프롬프트 200개, 엔진 3개, 실행 30회), 에이전시 스타터 월 €499. 분기 결제 5%, 연간 15% 할인, 7일 무료 체험. 고객은 마케팅팀 400곳 이상(Saxo, McDonald's, Flatpay 등), 25개국 이상. 2025년 가을 상업 출시.</description>
+<content:encoded><![CDATA[<p><em>코펜하겐·스톡홀름에 기반을 둔 KIME(Kime ApS)가 Seed Capital 주도로 620만 달러(580만 유로) 시드를 유치했다고 12/17 전후 발표했다. 기존 투자자 PSV Tech·Nordic Makers와 King 창업자 리카르도 자코니 등 엔젤이 참여했다. KIME은 ChatGPT, Gemini, Google AI Mode, AI Overviews, Perplexity, Claude 등 AI 엔진 10곳에서 브랜드가 어떻게 묘사·인용·추천되는지 매일 추적하고, 에이전트 실행 계층 ‘AWX’가 콘텐츠 작성, 기술 문제 수정, 제3자 게재 확보 같은 개선 작업을 직접 수행한다. ChatGPT 안의 광고도 다룬다: 어떤 브랜드가 광고하는지 보여 주고, OpenAI Ads로 ChatGPT 광고 캠페인을 운영한다(고객 승인 전에는 전송되지 않는 초안). MCP 서버로 Claude·Cursor 등에 연결. 요금(회사 llms.txt 기준, 11/12 확인분): Explorer 월 €99(프롬프트 50개, 엔진 2개, AWX 실행 월 10회), Core 월 €399(프롬프트 200개, 엔진 3개, 실행 30회), 에이전시 스타터 월 €499. 분기 결제 5%, 연간 15% 할인, 7일 무료 체험. 고객은 마케팅팀 400곳 이상(Saxo, McDonald&#x27;s, Flatpay 등), 25개국 이상. 2025년 가을 상업 출시.</em></p>
+<p><strong>분류:</strong> AI 비즈니스</p>
+<h2>한줄 요약</h2>
+<p>
+검색창 대신 <strong>AI 비서에게 “뭐 살까”를 묻는</strong> 사람이 늘면서, ‘검색 순위’가 아니라 <strong>‘AI의 추천’을 관리하는</strong> 시장이 생겼다. KIME은 보여 주는 데서 끝내지 않고 <strong>고치는 작업까지 에이전트에게 맡긴다</strong>고 판다(<a href="https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/">Tech.eu, 12/17</a>).
+</p>
+<h2>누구에게 무엇을 파나</h2>
+<ul>
+<li><strong>고객:</strong> 기업 마케팅팀과 에이전시(B2B·B2C). 2025년 가을 상업 출시 이후 <strong>25개국 이상</strong>에서 고객을 확보했다.</li>
+<li><strong>문제:</strong> 구매자가 AI 비서에게 제품·서비스를 묻는다. 기업은 AI가 자사를 어떻게 말하는지, 어떤 출처가 영향을 주는지, <strong>왜 경쟁사를 추천하는지</strong> 알아야 한다.</li>
+<li><strong>측정:</strong> 고객이 고른 질문(프롬프트)을 시장별 언어로 <strong>매일</strong> 10개 AI 엔진에 던지고, 노출·순위·감성·점유율을 점수화하고 인용 출처를 지도로 만든다.</li>
+<li><strong>실행(AWX, Agentic Workforce Execution):</strong> 대시보드와 권고 목록에서 멈추지 않고, 에이전트가 <strong>콘텐츠 작성, 기술 구조 수정, 제3자 게재 확보</strong> 같은 일을 수행한다. 유료 영역도 포함 — ChatGPT 답변 안 광고에서 경쟁사가 어디에 광고하는지 보여 주고, OpenAI Ads를 통해 캠페인을 운영한다. 광고 초안은 예산 0달러로 만들어지며 <strong>사람이 승인하기 전에는 전송되지 않는다</strong>.</li>
+<li>회사는 이 흐름을 <strong>B2A(Business-to-Agent)</strong>, 즉 AI 에이전트가 사람 대신 발견·평가·추천·거래하는 구조라고 부른다.</li>
+</ul>
+<h2>어떻게 돈을 버나</h2>
+<table>
+<tr><th>요금제</th><th>월 요금</th><th>추적 프롬프트</th><th>AI 엔진</th><th>AWX 실행/월</th><th>좌석</th></tr>
+<tr><td>KIME Explorer</td><td><strong>€99</strong></td><td>50</td><td>10개 중 2개</td><td>10</td><td>5</td></tr>
+<tr><td>KIME Core</td><td><strong>€399</strong></td><td>200</td><td>10개 중 3개</td><td>30</td><td>10</td></tr>
+<tr><td>KIME Agency Starter</td><td><strong>€499</strong></td><td>200</td><td>10개 중 3개</td><td>40</td><td>10</td></tr>
+</table>
+<ul>
+<li>구독형이며, 가격은 <strong>추적 프롬프트 수·엔진 수·에이전트 실행 횟수</strong>로 나뉜다. 좌석당·모델당 추가 요금과 설치비는 없다고 안내한다.</li>
+<li>분기 결제 5%, 연간 결제 15% 할인. Explorer·Core는 영업 통화 없이 7일 무료 체험. Enterprise와 에이전시 상위 요금제는 데모로 시작.</li>
+<li>모든 요금제에 MCP 서버(Claude, Cursor 등에서 가시성·감성·인용 데이터 조회)와 API가 포함된다.</li>
+<li>주의: 위 가격은 KIME이 공개한 llms.txt의 <strong>11/12 확인분</strong>이다. 현재 가격 페이지는 브랜드 요금제를 ‘맞춤형’으로 안내하고 있어, 실제 견적은 달라질 수 있다.</li>
+</ul>
+<h2>숫자</h2>
+<table>
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td>투자</td><td>시드 <strong>620만 달러(580만 유로)</strong> — Seed Capital 주도, PSV Tech·Nordic Makers, King 창업자 등 엔젤</td></tr>
+<tr><td>이전 투자</td><td>PSV Tech 주도의 프리시드 <strong>200만 유로</strong>(회사 llms.txt)</td></tr>
+<tr><td>고객</td><td>마케팅팀 <strong>400곳 이상</strong> — Saxo, McDonald&#x27;s, Flatpay, TDC Erhverv 등</td></tr>
+<tr><td>창업자</td><td>Vasilij Brandt(CEO), Nikolaj Reissmann, Daniel Stein</td></tr>
+<tr><td>자금 용도</td><td>팀 확대, 기업·에이전시용 에이전트 기능 확장, 해외 진출</td></tr>
+</table>
+<h2>왜 중요한가</h2>
+<ul>
+<li><strong>‘AI 검색 가시성’은 이미 하나의 소프트웨어 시장</strong>이 됐고, 경쟁은 측정에서 <strong>실행</strong>으로 옮겨 가고 있다. 보고서만 주는 도구와, 고치는 일까지 대신하는 도구의 차이다.</li>
+<li>다만 ‘AI가 누구를 추천하느냐’를 바꾸는 작업은 효과가 외부 모델의 변화(모델 업데이트, 인용 정책)에 크게 좌우된다. 에이전트가 만든 콘텐츠가 품질 낮은 대량 글로 흐르지 않도록 관리하는 것도 고객의 몫이다.</li>
+</ul>
+<p>
+출처: <a href="https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/">Tech.eu — KIME raises €5.8M(12/17)</a> · <a href="https://kime.ai/blog/kime-raises-seed-round">KIME 블로그 — $6.2M seed round</a> · <a href="https://kime.ai/llms.txt">KIME llms.txt(요금·고객 정보)</a> · <a href="https://kime.ai/pricing">KIME 가격 페이지</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/18] 세컨드 브레인: 옵시디언 ‘Karpathy LLM Wiki’ 1.34.0 — 검토해 둔 페이지는 지키고 위키 전체를 다시 짓는 ‘모든 소스에서 위키 재구축’ 명령. 실행 전에 소스 수·예상 토큰·페이지 수를 먼저 보여 준다. 다음 날 1.34.1은 버그 24개 수정</title>
+<link>https://codemwk.github.io/aipaper-newspaper/llm-wiki-1-34-rebuild-128331ae78ae/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/llm-wiki-1-34-rebuild-128331ae78ae</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+<category>세컨드 브레인</category>
+<description>옵시디언용 Karpathy LLM Wiki 플러그인(GD4AI/obsidian-llm-wiki, 약 905★)이 12/17 새벽(한국시간) 1.34.0을, 12/18 0시 34분(한국시간) 1.34.1을 냈다. 1.34.0의 핵심은 ‘Rebuild wiki from all sources’(reindex-sources) 명령: 가져올 수 있는 모든 노트를 현재 모델·설정으로 다시 읽는다. 소스 하나가 소유한 페이지는 깨끗이 다시 만들고(성능 낮은 모델이 남긴 낡은 ‘Related’ 링크 제거), 여러 소스가 공유하는 페이지는 섹션 스키마를 지키며 병합하며, reviewed: true로 표시한 페이지는 건드리지 않는다. 확인 창이 토큰을 쓰기 전에 소스 수, 예상 토큰, 페이지 수를 알려 준다. 그 밖에 설정을 LLM 설정·위키 설정·고급 설정 세 탭으로 재정리, MinerU 변환 때 추출한 이미지를 볼트에 저장(파일당 5MB, 총 50MB, 50개 상한), 작업별 추출 세밀도(granularityScope), 번들 크기 23% 감소(2.46MB), Anthropic 스트리밍 캐시 지원 추가. 1.34.1은 새 기능 없이 UI·상태 동기화·스트리밍 버그 24개 수정. 이 플러그인을 마지막으로 다룬 것은 12/5호 1.33.0(그래프 보기).</description>
+<content:encoded><![CDATA[<p><em>옵시디언용 Karpathy LLM Wiki 플러그인(GD4AI/obsidian-llm-wiki, 약 905★)이 12/17 새벽(한국시간) 1.34.0을, 12/18 0시 34분(한국시간) 1.34.1을 냈다. 1.34.0의 핵심은 ‘Rebuild wiki from all sources’(reindex-sources) 명령: 가져올 수 있는 모든 노트를 현재 모델·설정으로 다시 읽는다. 소스 하나가 소유한 페이지는 깨끗이 다시 만들고(성능 낮은 모델이 남긴 낡은 ‘Related’ 링크 제거), 여러 소스가 공유하는 페이지는 섹션 스키마를 지키며 병합하며, reviewed: true로 표시한 페이지는 건드리지 않는다. 확인 창이 토큰을 쓰기 전에 소스 수, 예상 토큰, 페이지 수를 알려 준다. 그 밖에 설정을 LLM 설정·위키 설정·고급 설정 세 탭으로 재정리, MinerU 변환 때 추출한 이미지를 볼트에 저장(파일당 5MB, 총 50MB, 50개 상한), 작업별 추출 세밀도(granularityScope), 번들 크기 23% 감소(2.46MB), Anthropic 스트리밍 캐시 지원 추가. 1.34.1은 새 기능 없이 UI·상태 동기화·스트리밍 버그 24개 수정. 이 플러그인을 마지막으로 다룬 것은 12/5호 1.33.0(그래프 보기).</em></p>
+<p><strong>분류:</strong> 세컨드 브레인</p>
+<h2>한줄 요약</h2>
+<p>
+LLM이 대신 써 주는 위키는 시간이 지나면 <strong>모델을 바꾸거나 규칙을 고친 뒤 “전부 다시 만들고 싶다”</strong>는 순간이 온다. 1.34.0은 그때 <strong>사람이 손본 페이지를 지키면서</strong> 다시 짓는 버튼을 넣었다(<a href="https://github.com/GD4AI/obsidian-llm-wiki/releases/tag/1.34.0">1.34.0 릴리스</a>).
+</p>
+<h2>‘모든 소스에서 위키 재구축’은 어떻게 동작하나</h2>
+<table>
+<tr><th>페이지 종류</th><th>재구축 때 처리</th></tr>
+<tr><td>소스 하나가 소유한 페이지</td><td>깨끗이 다시 생성 — 성능 낮은 모델이 남긴 낡은 ‘Related’ 링크 제거</td></tr>
+<tr><td>여러 소스가 공유하는 페이지</td><td>섹션 스키마를 지키며 <strong>병합</strong></td></tr>
+<tr><td><code>reviewed: true</code> 표시 페이지</td><td><strong>건드리지 않음</strong></td></tr>
+</table>
+<ul>
+<li>실행 전 확인 창이 <strong>소스 수, 예상 토큰, 페이지 수</strong>를 보여 준다. 토큰을 쓰기 전에 비용을 가늠할 수 있다.</li>
+<li>의미: LLM Wiki를 오래 쓰면 초기 모델이 만든 품질 낮은 연결이나 바뀐 규칙이 쌓인다. 전부 지우고 다시 만들면 사람이 검토·수정한 내용까지 날아간다. ‘검토됨’ 표시를 보호 장치로 쓴 것이 이번 설계의 핵심이다.</li>
+</ul>
+<h2>1.34.0의 나머지 변경</h2>
+<ul>
+<li><strong>설정 화면 재정리:</strong> 모든 설정이 <strong>LLM 설정 / 위키 설정 / 고급 설정</strong> 세 탭으로. 상단 카드에서 ‘새 소식’, ‘사용 가이드’, 왼쪽 리본의 세 입구(가져오기·질의·그래프)로 바로 이동.</li>
+<li><strong>MinerU 이미지 보존:</strong> PDF 등을 MinerU로 변환할 때 추출한 이미지가 압축 파일 안에 갇히지 않고 볼트 폴더에 저장된다. 파일당 5MB, 총 50MB, 50개 상한. 참조되지 않는 이미지 폴더는 정리하고, 누락된 이미지는 이유와 함께 가져오기 보고서에 표시.</li>
+<li><strong>작업별 추출 세밀도(<code>granularityScope</code>):</strong> 기본은 한 가지 세밀도. ‘작업별 선택’을 켜면 폴더 일괄 처리는 굵게, 의도적으로 한 파일만 가져올 때는 세밀하게.</li>
+<li><strong>가벼워진 번들:</strong> 비영어 언어팩을 빌드 때 압축해 필요할 때 풀도록 바꿔 <strong>23% 감소(2.46MB)</strong>. Anthropic 스트리밍 호출에도 캐시 지점 지원 추가.</li>
+</ul>
+<h2>1.34.1 (12/18 00:34 KST)</h2>
+<ul>
+<li>새 기능 없는 패치. 보고서 창, 상태 표시줄 진행률, 작업 기록 창, 설정 인증 정보, 위키 질의 패널 등에서 <strong>UI·상태 동기화·스트리밍 버그 24개</strong> 수정.</li>
+<li>눈에 띄는 것: 질의 중 <strong>정지 버튼이 실제로 스트림을 중단</strong>, 작업 기록이 20개 제한을 넘어 ‘더 보기’로 넘어감, 린트의 ‘빈 스텁 삭제’ 앞에 확인 창 추가.</li>
+<li>1.34.0을 쓰고 있다면 바로 올려도 되는 업데이트라고 릴리스가 안내한다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>LLM Wiki를 만들 계획이 있다면, 핵심 과제는 ‘처음 만들기’보다 <strong>시간이 지나며 나빠지는 위키를 다시 정리하는 방법</strong>이다. 12/16호 Holon(스스로 정리하는 노트는 몰래 나빠진다)과 같은 문제의식이다.</li>
+<li>‘검토됨’ 표시처럼 <strong>사람이 확인한 것과 AI가 만든 것을 구분하는 표시</strong>가 재구축의 기준이 된다는 점이 실용적인 설계 교훈이다.</li>
+</ul>
+<p>
+출처: <a href="https://github.com/GD4AI/obsidian-llm-wiki/releases/tag/1.34.0">GD4AI/obsidian-llm-wiki 1.34.0 릴리스</a> · <a href="https://github.com/GD4AI/obsidian-llm-wiki/releases/tag/1.34.1">1.34.1 릴리스</a> · <a href="https://github.com/GD4AI/obsidian-llm-wiki">저장소</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/18] AI 콘텐츠: 메타 ‘Muse Realtime Voice’ — 이미 돌리고 있는 에이전트에 ‘목소리’만 붙이는 실시간 음성 모델. 어려운 일은 뒤에서 기존 에이전트에 넘기고 대화는 계속한다. 200개+ 목소리, 한국어 포함 11개 언어, 분당 0.02달러</title>
+<link>https://codemwk.github.io/aipaper-newspaper/meta-muse-realtime-voice-35eb171df8c0/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/meta-muse-realtime-voice-35eb171df8c0</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+<category>AI 콘텐츠</category>
+<description>메타가 Meta Model API에 실시간 음성-음성 모델 Muse Realtime Voice를 공개했다. 에이전트의 도구·정책·워크플로는 그대로 두고 대화만 맡기는 구조다. 조회·추론·행동이 필요하면 작업을 위임하는데, 내 앱의 기존 에이전트에 넘기는 ‘클라이언트 측 위임’과 메타가 운영하는 Muse 모델이 처리하는 ‘서버 측 위임’이 있다. 위임은 비동기 도구 호출처럼 동작해 뒤에서 일하는 동안 음성 모델은 계속 대화하고, 결과가 오면 자기 말로 전달한다. 목소리 200개 이상, 영어·프랑스어·독일어·스페인어·포르투갈어·이탈리아어·중국어·일본어·한국어·힌디어·말레이어 등 11개 언어, 대화 중 언어 전환 가능. 사용자가 말을 멈춘 뒤 응답까지 기다리는 시간은 200~1,000ms로 조절. 가격은 세션 연결 시간 분당 $0.02(+위임 추론 토큰), 세션 최대 60분. 예시로 코딩 에이전트 Muse Code에 음성으로 “테스트 실패 원인 찾아 고쳐 줘”라고 시키는 레시피를 공개했다.</description>
+<content:encoded><![CDATA[<p><em>메타가 Meta Model API에 실시간 음성-음성 모델 Muse Realtime Voice를 공개했다. 에이전트의 도구·정책·워크플로는 그대로 두고 대화만 맡기는 구조다. 조회·추론·행동이 필요하면 작업을 위임하는데, 내 앱의 기존 에이전트에 넘기는 ‘클라이언트 측 위임’과 메타가 운영하는 Muse 모델이 처리하는 ‘서버 측 위임’이 있다. 위임은 비동기 도구 호출처럼 동작해 뒤에서 일하는 동안 음성 모델은 계속 대화하고, 결과가 오면 자기 말로 전달한다. 목소리 200개 이상, 영어·프랑스어·독일어·스페인어·포르투갈어·이탈리아어·중국어·일본어·한국어·힌디어·말레이어 등 11개 언어, 대화 중 언어 전환 가능. 사용자가 말을 멈춘 뒤 응답까지 기다리는 시간은 200~1,000ms로 조절. 가격은 세션 연결 시간 분당 $0.02(+위임 추론 토큰), 세션 최대 60분. 예시로 코딩 에이전트 Muse Code에 음성으로 “테스트 실패 원인 찾아 고쳐 줘”라고 시키는 레시피를 공개했다.</em></p>
+<p><strong>분류:</strong> AI 콘텐츠</p>
+<h2>한줄 요약</h2>
+<p>
+음성 AI를 새로 만드는 대신, <strong>이미 있는 에이전트에 ‘입과 귀’만 달아 주는</strong> 모델이다(<a href="https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice">Meta 개발자 블로그</a>).
+</p>
+<h2>구조: 말하는 모델과 일하는 에이전트의 분리</h2>
+<ul>
+<li>앱은 WebSocket으로 사용자 음성을 보내고, 생성되는 음성 응답을 바로 재생한다. 세션 첫 메시지에서 키, 모델, 지시, 목소리, 턴 방식, 위임 대상을 정한다.</li>
+<li>요청에 도구·데이터·긴 추론이 필요하면 음성 모델이 “처리 중”이라고 말하고 <strong>작업을 위임</strong>한다.</li>
+</ul>
+<table>
+<tr><th></th><th>클라이언트 측 위임</th><th>서버 측 위임</th></tr>
+<tr><td>일하는 쪽</td><td><strong>내 앱의 기존 에이전트</strong></td><td>메타가 운영하는 Muse 모델(Responses API)</td></tr>
+<tr><td>내가 주는 것</td><td>에이전트가 할 수 있는 일 설명</td><td>도구 정의 + 내장 웹 검색</td></tr>
+<tr><td>적합한 경우</td><td>대화와 백엔드 모델의 동기화를 직접 통제하고 싶을 때</td><td>최소 설정으로 음성 에이전트를 만들고 싶을 때</td></tr>
+</table>
+<ul>
+<li>위임은 <strong>비동기 도구 호출</strong>처럼 작동한다. 뒤에서 일이 진행되는 동안 음성 모델은 대화를 이어 가고, 사용자가 “어떻게 돼 가?”라고 물으면 진행 상황을 짧게 말할 수 있다. 끝나면 결과를 받아 자기 말로 전달한다.</li>
+</ul>
+<h2>사양</h2>
+<table>
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td>목소리</td><td>200개 이상</td></tr>
+<tr><td>언어</td><td>11개(한국어 포함), 대화 중 전환 가능</td></tr>
+<tr><td>응답 대기(endpointing)</td><td>200~1,000ms — 짧게 하면 빠른 응답, 길게 하면 생각하느라 멈춘 말을 끊지 않음</td></tr>
+<tr><td>가격</td><td>세션 연결 시간 <strong>분당 $0.02</strong> + 위임 추론 토큰</td></tr>
+<tr><td>세션 길이</td><td>최대 60분</td></tr>
+<tr><td>기록</td><td>양쪽 발화 텍스트(자막·대화 보기용)</td></tr>
+</table>
+<ul>
+<li>예시 레시피: 음성 모델이 대화를 맡고, 코딩 에이전트 <strong>Muse Code</strong>가 파일을 읽고 고치며 샌드박스 안에서 명령을 실행한다. 시작 전에 사용자에게 확인하고, “멈춰”라고 하면 멈춘다.</li>
+<li>보안 주의: 첫 메시지에 Model API 키가 들어가므로, 웹·모바일 앱에서는 키를 기기에 두지 말고 <strong>서버 중계(relay)</strong>를 두라고 메타가 안내한다. LiveKit·Pipecat 같은 프레임워크도 쓸 수 있다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>12/17호의 구글 Gemini Live Duplex 1처럼 음성 모델이 ‘기다리지 않고 끼어드는’ 방향으로 가는 가운데, 메타는 <strong>대화 품질보다 ‘기존 에이전트와의 결합’</strong>을 앞세웠다.</li>
+<li>콘텐츠 제작자 입장에선 이미 만들어 둔 워크플로(대본 작성, 편집 자동화, 고객 응대)에 음성 인터페이스를 얹는 비용이 <strong>분당 과금</strong>으로 계산 가능해졌다는 점이 실용적이다. 한국어가 포함된 점도 국내 사용자에게 의미가 있다.</li>
+</ul>
+<p>
+출처: <a href="https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice">Meta — Muse Realtime Voice: Give a voice to your agent</a> · <a href="https://dev.meta.ai/docs/muse-realtime-voice">Meta Model API 문서 — Muse Realtime Voice</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/18] AI 모델: 미스트랄 ‘Mistral 5 Nano·Flash’ 프리뷰 — 엔비디아와 함께 만든 오픈 웨이트, 별명은 ‘NemoChonk’. Flash는 422B(활성 24B)로 입력 100만 토큰당 0.21달러, Nano는 95B(활성 7B)로 GPU 한 장에서. 라이선스는 ‘돈 많이 버는 곳만 별도 계약’</title>
+<link>https://codemwk.github.io/aipaper-newspaper/mistral-5-nano-flash-144bbf32a9d0/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/mistral-5-nano-flash-144bbf32a9d0</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+<category>AI 모델</category>
+<description>미스트랄 AI가 Mistral 5 제품군의 첫 두 모델 Nano와 Flash를 오픈 웨이트 프리뷰로 공개했다(12/17 전후 보도). 엔비디아·Nemotron Coalition과 함께 사전학습했고 사후학습은 미스트랄이 맡았다. Nano는 950억(활성 70억) 파라미터로 엔비디아 Hopper GPU 한 장에서 돌아가고, Flash는 4,220억(활성 240억)에 100만 토큰 컨텍스트, 에이전트·코딩용이다. API 가격은 Flash 입력 $0.21/출력 $0.60(캐시 입력 $0.025), Nano 입력 $0.105/출력 $0.30(캐시 $0.0125) per 100만 토큰. AA 지능지수에서 Flash 40.4, Nano 35.6. 사내 모노레포 PR 200개 코딩 과제 통과율은 Devstral 2 6% → Mistral Large 4 60% → Flash 77%. 라이선스는 수정 MIT인 ‘Mistral 5 Ecosystem Open-Weight License’로, 모델 서비스(MaaS) 사업이나 연매출 10억 달러 초과 조직은 별도 계약이 필요하다.</description>
+<content:encoded><![CDATA[<p><em>미스트랄 AI가 Mistral 5 제품군의 첫 두 모델 Nano와 Flash를 오픈 웨이트 프리뷰로 공개했다(12/17 전후 보도). 엔비디아·Nemotron Coalition과 함께 사전학습했고 사후학습은 미스트랄이 맡았다. Nano는 950억(활성 70억) 파라미터로 엔비디아 Hopper GPU 한 장에서 돌아가고, Flash는 4,220억(활성 240억)에 100만 토큰 컨텍스트, 에이전트·코딩용이다. API 가격은 Flash 입력 $0.21/출력 $0.60(캐시 입력 $0.025), Nano 입력 $0.105/출력 $0.30(캐시 $0.0125) per 100만 토큰. AA 지능지수에서 Flash 40.4, Nano 35.6. 사내 모노레포 PR 200개 코딩 과제 통과율은 Devstral 2 6% → Mistral Large 4 60% → Flash 77%. 라이선스는 수정 MIT인 ‘Mistral 5 Ecosystem Open-Weight License’로, 모델 서비스(MaaS) 사업이나 연매출 10억 달러 초과 조직은 별도 계약이 필요하다.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+“크기 대비 가장 좋은 오픈 모델”을 내세운 미스트랄의 새 제품군. 성능 1등보다 <strong>‘같은 성능을 더 작고 싸게, 그리고 내 서버에서’</strong>를 판다(<a href="https://mistral.ai/news/mistral-5/">Mistral 발표</a>).
+</p>
+<h2>두 모델</h2>
+<table>
+<tr><th></th><th>Mistral 5 Nano</th><th>Mistral 5 Flash</th></tr>
+<tr><td>크기</td><td>950억(활성 70억) MoE</td><td>4,220억(활성 240억) MoE</td></tr>
+<tr><td>특징</td><td>Hopper GPU <strong>한 장</strong>에서 실행</td><td>100만 토큰 컨텍스트, 에이전트·코딩용</td></tr>
+<tr><td>API 입력 / 캐시 입력 / 출력 (100만 토큰당)</td><td>$0.105 / $0.0125 / $0.30</td><td>$0.21 / $0.025 / $0.60</td></tr>
+<tr><td>AA 지능지수</td><td>35.6</td><td>40.4</td></tr>
+</table>
+<ul>
+<li>발표문 기준 AA 지능지수 비교: Inkling 2 Small 30.7, Tencent Hy4 34.6, Grok 4.7 35.4, Claude Haiku 5.5 36.5, DeepSeek V4.1 Flash 1214 40.6, Kimi K3.1 Pro 46.5. 미스트랄은 Flash·Nano가 오픈 웨이트 상위 5위 안에 2개 들었다며, 미국산 오픈 웨이트 모델보다 확실히 앞선다고 주장했다.</li>
+<li>가중치는 Hugging Face에 저장소 이름 ‘NemoChonk-Nano-95B-A7B-Preview’, ‘NemoChonk-Flash-422B-A24B-Preview’로 올라와 있다. OpenRouter와 미스트랄 플랫폼에서도 쓸 수 있고, 유료 사용자는 Mistral Vibe에서도 쓸 수 있다.</li>
+</ul>
+<h2>미스트랄이 내세운 숫자</h2>
+<ul>
+<li><strong>사내 코딩 과제:</strong> 학습에 쓰지 않은 사내 모노레포의 병합 PR 200개를 과제로 만들었다. 통과율이 Devstral 2 <strong>6%</strong> → 10월 Mistral Large 4 <strong>60%</strong> → Mistral 5 Flash <strong>77%</strong>. Flash는 DeepSeek V4.1 Flash와 비슷하고 Claude Opus 5.5에 근접한다고 했다. Nano는 Mistral Large 4보다 잘하면서 <strong>15배 넘게 빠르다</strong>고 밝혔다.</li>
+<li><strong>어려운 에이전트 과제(사내 301개 멀티턴):</strong> Flash 72.1%, Nano 66.7%, Mistral Large 4 27.6%, DeepSeek V4.1 Flash 1214 59.3%. 폐쇄형 최고 수준인 GPT-6.1 Sol 82.9%, Claude Opus 5.5 75.5%에는 못 미친다.</li>
+<li><strong>사이버 방어:</strong> AA 사이버 지수에서 Nano 64, Flash 65. 미스트랄은 Nano가 자기보다 28배 큰 모델과 함께 오픈 모델 최고점을 공동 기록했고, GPU 한 장에서 돌아간다고 강조했다. 악성 사이버 요청 거부율도 높다고 했다. 정당한 공격 보안 작업은 KYC를 거치는 ‘Cyber Program’ 심사 파트너에게만 연다.</li>
+<li><strong>프런트엔드 디자인(사내 100과제):</strong> Flash 74.6%, Nano 68.8%, Claude Haiku 5.5 69.7%, Claude Opus 5.5 88.7%.</li>
+</ul>
+<h2>라이선스 주의</h2>
+<ul>
+<li>‘Mistral 5 Ecosystem Open-Weight License’는 <strong>수정 MIT</strong>다. 미스트랄 표현으로는 “돈을 많이 버는 곳(모델 호스팅 사업자나 대기업)이 아니면 무료”.</li>
+<li>Hugging Face 모델 카드 기준으로 <strong>모델 서비스(MaaS) 사업</strong>을 하거나 <strong>연매출 10억 달러 초과</strong> 조직이 쓰려면 별도 계약이 필요하다. 테스트·벤치마크는 허용된다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>오픈 모델 경쟁의 축이 ‘가장 큰 모델’에서 <strong>‘같은 점수를 더 적은 파라미터·비용으로’</strong>로 옮겨 가고 있다. 자체 서버나 VPC에서 돌려야 하는 기업, 데이터가 밖으로 나가면 안 되는 금융·제조 쪽에 특히 의미가 있다.</li>
+<li>다만 발표 수치가 대부분 <strong>미스트랄 자체 평가</strong>이거나 미스트랄이 인용한 제3자 지수다. ‘프리뷰’라는 표시대로 앞으로 개선이 예정돼 있다.</li>
+</ul>
+<p>
+출처: <a href="https://mistral.ai/news/mistral-5/">Mistral — Mistral 5. Nano and Flash</a> · <a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview">Hugging Face — Mistral 5 Nano Preview</a> · <a href="https://docs.mistral.ai/models/mistral-5-flash">Mistral 문서 — Mistral 5 Flash</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/18] AI 트레이딩: 북유럽 증권 플랫폼 Nordnet, MCP로 ‘AI 자율 주식 매매’ 베타 — 기본은 읽기 전용, 매매를 켜면 ‘주문마다 승인’ 또는 ‘자율 매매’ 중 선택. 처음엔 주식만, 내년 초 확대</title>
+<link>https://codemwk.github.io/aipaper-newspaper/nordnet-mcp-autonomous-trading-beta-ce6c7978d091/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/nordnet-mcp-autonomous-trading-beta-ce6c7978d091</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+<category>AI 트레이딩</category>
+<description>스웨덴 Nordnet이 12/17 MCP 기반 연결 ‘Nordnet MCP’ 베타를 시작했다. 고객이 Claude·ChatGPT·Gemini 같은 자기 AI 도구를 Nordnet 계좌에 직접 연결해 보유 종목·거래 내역·섹터/지역 비중을 조회하고, 원하면 주식 주문까지 낼 수 있다. 기본값은 읽기 전용이고, 매매 기능은 따로 켜야 하며 ‘주문마다 수동 승인’과 ‘자율 매매’ 두 설정이 있다. 두 경우 모두 AI는 고객의 지시와 정해진 보안 틀 안에서 움직인다고 회사는 밝혔다. 처음엔 일부 북유럽 고객만 초대하고, 내년 초 확대 예정. 초기엔 주식만, 이후 ETF·펀드로 넓힌다. 참여 희망은 mcp.beta@nordnet.se로 등록. Nordnet은 북유럽 최초라고 주장.</description>
+<content:encoded><![CDATA[<p><em>스웨덴 Nordnet이 12/17 MCP 기반 연결 ‘Nordnet MCP’ 베타를 시작했다. 고객이 Claude·ChatGPT·Gemini 같은 자기 AI 도구를 Nordnet 계좌에 직접 연결해 보유 종목·거래 내역·섹터/지역 비중을 조회하고, 원하면 주식 주문까지 낼 수 있다. 기본값은 읽기 전용이고, 매매 기능은 따로 켜야 하며 ‘주문마다 수동 승인’과 ‘자율 매매’ 두 설정이 있다. 두 경우 모두 AI는 고객의 지시와 정해진 보안 틀 안에서 움직인다고 회사는 밝혔다. 처음엔 일부 북유럽 고객만 초대하고, 내년 초 확대 예정. 초기엔 주식만, 이후 ETF·펀드로 넓힌다. 참여 희망은 mcp.beta@nordnet.se로 등록. Nordnet은 북유럽 최초라고 주장.</em></p>
+<p><strong>분류:</strong> AI 트레이딩</p>
+<h2>한줄 요약</h2>
+<p>
+AI 트레이딩 연결의 설계가 점점 비슷해지고 있다: <strong>기본은 읽기, 주문은 켜야 열리고, 열어도 ‘매번 승인’과 ‘자율’을 고르게 한다</strong>(<a href="https://nordnetab.com/press_release/nordnet-first-in-the-nordics-to-enable-autonomous-stock-trading-via-ai-starts-beta-test-with-customers">Nordnet 보도자료, 12/17</a>).
+</p>
+<h2>무엇이 열렸나</h2>
+<table>
+<tr><th>항목</th><th>내용</th></tr>
+<tr><td>연결 방식</td><td>오픈 표준 <strong>MCP</strong>(Model Context Protocol)로 고객의 AI 도구 ↔ Nordnet 계좌</td></tr>
+<tr><td>지원 AI</td><td>Anthropic, Google, OpenAI 서비스(Claude·ChatGPT 등)</td></tr>
+<tr><td>기본 권한</td><td><strong>읽기 전용</strong> — 보유 종목, 거래 내역, 섹터·지역 비중 등 조회</td></tr>
+<tr><td>매매 권한</td><td>별도로 켜야 함. ① <strong>주문마다 수동 승인</strong> ② <strong>자율 매매</strong></td></tr>
+<tr><td>대상 상품</td><td>처음엔 <strong>주식만</strong>, 이후 ETF·뮤추얼펀드</td></tr>
+<tr><td>공개 범위</td><td>일부 북유럽 고객 대상 베타 → <strong>내년 초</strong> 더 넓게</td></tr>
+</table>
+<ul>
+<li>CEO 라스무스 예르보리(Rasmus Järborg)는 “AI가 주식 거래의 다음 큰 인터페이스가 될 잠재력이 있다”며, 고객이 이미 쓰는 도구 안에서 만나게 하겠다고 말했다.</li>
+<li>베타는 고객이 개발팀과 직접 소통하며 <strong>실제 환경</strong>에서 시험하는 방식으로 운영된다.</li>
+</ul>
+<h2>권한 구조로 읽기</h2>
+<ul>
+<li><strong>읽기가 기본값</strong>이라는 점이 핵심이다. 연결했다고 바로 주문이 나가지 않는다.</li>
+<li>매매를 켜더라도 <strong>‘주문마다 승인’과 ‘자율’이 나뉘어</strong> 있다. 12/16호 MetroTrade(읽기 전용) vs Alpaca(실주문 허용), 12/17호 cTrader×Zapier(주문 불가)에서 본 ‘AI 권한 단계 나누기’와 같은 흐름이다.</li>
+<li>다만 보도자료는 ‘정해진 보안 틀(security frameworks)’이 구체적으로 무엇인지(금액 한도, 종목 제한 등)는 밝히지 않았다. 베타 결과가 나와야 판단할 수 있다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>브로커가 직접 ‘자율 매매’라는 단어를 전면에 내세운 사례다. 개인 투자자용 증권사까지 AI 에이전트 연결을 <strong>공식 기능</strong>으로 내놓기 시작했다는 신호다.</li>
+<li>자동매매를 운영하는 입장에선, 브로커 공식 MCP가 <strong>읽기 전용 모니터링 통로</strong>로는 안전하고, 주문 권한은 기존 엔진·리스크 규칙에 남겨 두는 분리가 여전히 현실적이다.</li>
+</ul>
+<p>
+출처: <a href="https://nordnetab.com/press_release/nordnet-first-in-the-nordics-to-enable-autonomous-stock-trading-via-ai-starts-beta-test-with-customers">Nordnet 보도자료(12/17)</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/18] 세컨드 브레인: Obsidian Copilot 4.2.0 — 후원자가 먼저 써 본 ‘팀원(Teammates)’과 ‘커넥터’가 Plus로 내려왔다. Copilot 홈 화면을 새로 짜서 ‘나를 기다리는 대화’를 가운데 두고, 노트·대화·프로젝트·팀원을 한 번에 찾는 ‘Copilot 검색’은 데스크톱 무료</title>
+<link>https://codemwk.github.io/aipaper-newspaper/obsidian-copilot-4-2-0-8890bd1bc3aa/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/obsidian-copilot-4-2-0-8890bd1bc3aa</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+<category>세컨드 브레인</category>
+<description>옵시디언 AI 플러그인 Copilot이 12/17 새벽 3시(한국시간) 4.2.0을 냈다. 후원자 프리뷰였던 Copilot Teammates와 Connectors가 Plus 요금제로 옮겨졌다. 예: 프로젝트 관리 팀원 ‘Venkat’에게 내 노트와 다가오는 Todoist 할 일로 주간 리뷰를 준비해 달라고 요청. Copilot Navigator가 Copilot Chat의 새 홈이 됐고 모두에게 무료다. 홈 가운데에는 읽지 않은 답장, 질문, 승인 요청 등 주의가 필요한 대화가 놓이고, 아래에 고정·최근 대화가 온다. 데스크톱의 Copilot 검색도 무료로, 파일 이름과 마크다운 본문을 기기 안에서 찾고, Miyo를 설치·연결하면 정확한 단어가 기억나지 않아도 의미로 노트를 찾는다. Plus에서는 Miyo 검색에 ‘AI boost’를 켜 관련도 순으로 정렬할 수 있지만 기본값은 꺼짐이며, 켜면 검색어와 일치한 노트의 세부 정보·발췌가 순위 매기기를 위해 Brevilabs로 전송된다. 그 밖에 대화 안 찾기(Cmd/Ctrl+F), 표·PDF·LaTeX에서 텍스트를 골라 ‘대화에 추가’해 코멘트, Codex에서 GPT-6.3 Astra 켜기, 대화별 탭 관리 옵션.</description>
+<content:encoded><![CDATA[<p><em>옵시디언 AI 플러그인 Copilot이 12/17 새벽 3시(한국시간) 4.2.0을 냈다. 후원자 프리뷰였던 Copilot Teammates와 Connectors가 Plus 요금제로 옮겨졌다. 예: 프로젝트 관리 팀원 ‘Venkat’에게 내 노트와 다가오는 Todoist 할 일로 주간 리뷰를 준비해 달라고 요청. Copilot Navigator가 Copilot Chat의 새 홈이 됐고 모두에게 무료다. 홈 가운데에는 읽지 않은 답장, 질문, 승인 요청 등 주의가 필요한 대화가 놓이고, 아래에 고정·최근 대화가 온다. 데스크톱의 Copilot 검색도 무료로, 파일 이름과 마크다운 본문을 기기 안에서 찾고, Miyo를 설치·연결하면 정확한 단어가 기억나지 않아도 의미로 노트를 찾는다. Plus에서는 Miyo 검색에 ‘AI boost’를 켜 관련도 순으로 정렬할 수 있지만 기본값은 꺼짐이며, 켜면 검색어와 일치한 노트의 세부 정보·발췌가 순위 매기기를 위해 Brevilabs로 전송된다. 그 밖에 대화 안 찾기(Cmd/Ctrl+F), 표·PDF·LaTeX에서 텍스트를 골라 ‘대화에 추가’해 코멘트, Codex에서 GPT-6.3 Astra 켜기, 대화별 탭 관리 옵션.</em></p>
+<p><strong>분류:</strong> 세컨드 브레인</p>
+<h2>한줄 요약</h2>
+<p>
+지난번 저장하신 <strong>Obsidian Copilot</strong>의 새 버전이다. 이번 업데이트의 방향은 기능 추가보다 <strong>여러 AI 대화와 팀원을 한 화면에서 관리하는 ‘집’</strong>을 만드는 쪽이다(<a href="https://github.com/logancyang/obsidian-copilot/releases/tag/4.2.0">4.2.0 릴리스</a>).
+</p>
+<h2>무엇이 바뀌었나</h2>
+<table>
+<tr><th>항목</th><th>내용</th><th>이용 조건</th></tr>
+<tr><td>Teammates(팀원)·Connectors</td><td>후원자 프리뷰에서 <strong>Plus</strong>로 이동</td><td>Plus</td></tr>
+<tr><td>새 Copilot 홈</td><td>주의가 필요한 대화를 가운데, 고정·최근 대화를 아래</td><td>무료</td></tr>
+<tr><td>Copilot 검색</td><td>노트·대화·프로젝트·팀원을 한곳에서 검색</td><td>데스크톱 무료</td></tr>
+<tr><td>AI boost</td><td>Miyo 검색 결과를 관련도 순 정렬</td><td>Plus, 기본 꺼짐</td></tr>
+</table>
+<h2>새 홈 화면</h2>
+<ul>
+<li>대화가 다섯 개쯤 쌓이면 전부 열어 봐야 누가 답을 기다리는지 알 수 있었다. 새 홈은 <strong>읽지 않은 답장, 답해야 할 질문, 승인 요청</strong>을 가운데 모아 보여 준다.</li>
+<li>Teammates를 쓰면 입력창 위에서 함께 일할 팀원을 고르고, 즐겨찾기를 기본값으로 정할 수 있다.</li>
+<li>대화 중에도 상단 <strong>Chats</strong>를 열어 다른 대화로 바로 넘어가고, 오래된 대화는 프로젝트나 팀원별로 거른다.</li>
+</ul>
+<h2>Copilot 검색</h2>
+<ul>
+<li>예: “교토에서 붐비는 곳을 피하는 팁”이 노트에 있었는지 대화에 있었는지 모를 때, 한 번의 검색으로 노트·대화·프로젝트·팀원을 찾는다.</li>
+<li>기본은 <strong>기기 안에서</strong> 파일 이름과 마크다운 본문을 검색. Miyo를 설치·연결하면 <strong>의미 기반</strong> 검색도 된다.</li>
+<li><strong>프라이버시 메모:</strong> Plus의 ‘AI boost’를 켜면 검색어와 일치한 노트의 세부 정보·발췌가 순위 매기기를 위해 <strong>Brevilabs로 전송</strong>된다. 기본값은 꺼짐이다. 볼트에 민감한 내용이 있다면 켜기 전에 확인할 부분이다.</li>
+</ul>
+<h2>작은 개선</h2>
+<ul>
+<li>대화 안 찾기: Cmd+F(맥) / Ctrl+F(윈도우·리눅스), Enter·Shift+Enter로 일치 항목 이동.</li>
+<li>실시간 미리보기의 <strong>표</strong>, <strong>PDF</strong>, LaTeX 원문에서 텍스트를 골라 ‘대화에 추가’로 코멘트. 대화 속 인용을 누르면 원래 위치로 돌아간다.</li>
+<li>Codex 모델 설정에서 <strong>GPT-6.3 Astra</strong> 사용 가능. 대화마다 탭을 두는 옵션(고급 설정).</li>
+<li>진행 중인 대화를 보관하려 하면 작업을 멈출지 먼저 묻는다.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>볼트 안의 AI가 ‘채팅창 하나’에서 <strong>여러 팀원·여러 대화</strong>로 늘면서, 병목이 <strong>무엇이 나를 기다리는지 파악하는 일</strong>로 옮겨 가고 있다. 12/17호 Orca의 활동 센터, 앤트로픽의 에이전트 검토 부담 이야기와 같은 문제다.</li>
+<li>팀원·커넥터가 유료 Plus로 내려온 것은 반갑지만, 검색 순위 보강 기능이 외부 전송을 동반한다는 점은 로컬 우선을 중시하는 사용자에게 판단 거리다.</li>
+</ul>
+<p>
+출처: <a href="https://github.com/logancyang/obsidian-copilot/releases/tag/4.2.0">logancyang/obsidian-copilot 4.2.0 릴리스</a> · <a href="https://docs.obsidiancopilot.com/copilot-search/#what-gets-shared">Copilot 검색 문서 — 무엇이 공유되나</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/18] AI 모델: 씽킹머신즈 ‘Inkling Interaction’ 공개 체험 — 말을 끊을지 기다릴지 스스로 정하고, 대화하면서 뒤에서 차트·3D 모델·웹페이지를 동시에 만든다. 미국 18세 이상, 하루 15회·회당 6분. 백엔드는 Inkling 2 Small</title>
+<link>https://codemwk.github.io/aipaper-newspaper/thinking-machines-inkling-interaction-6eb76db3c7dd/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/thinking-machines-inkling-interaction-6eb76db3c7dd</guid>
+<pubDate>Thu, 17 Dec 2026 22:00:00 +0000</pubDate>
+<category>AI 모델</category>
+<description>씽킹머신즈 랩이 12/17 ‘Inkling Interaction’을 공개 체험용으로 열었다. 5월 연구 프리뷰로 공개한 ‘상호작용 모델’의 연장으로, 상호작용 능력을 외부 장치가 아니라 모델 자체에 넣는다는 생각이다. 두 가지를 내세운다. 첫째, 항상 켜져 있으면서 보고 듣고 하는 것을 따라가며 언제 끼어들고 언제 조용할지 스스로 판단한다. 둘째, 에이전트 작업을 별도 흐름으로 갈라 처리하고 결과를 본 대화에 합쳐, 말하면서 검색·표시·제작을 동시에 한다. 데모: Brilliant 튜터 Koji가 학생 실수를 제때 짚기, Abridge 보조가 진료 중 조용히 기록하다 부를 때만 말하기, MCP로 소형 로봇 실시간 제어, 화면 공유로 맥 설정 안내, 함께 작곡. 플레이그라운드는 미국 18세 이상, 결제수단 확인 후 무료, 하루 최대 15세션·세션당 최대 6분, 카메라는 기본 꺼짐. 백엔드는 Inkling 2 Small(전체 5,940억 파라미터, 낮은 추론 강도). 만든 결과물은 세션 동안만 남고 내보낼 수 없다. API는 소수 디자인 파트너 프리뷰, 대기자 명단 접수.</description>
+<content:encoded><![CDATA[<p><em>씽킹머신즈 랩이 12/17 ‘Inkling Interaction’을 공개 체험용으로 열었다. 5월 연구 프리뷰로 공개한 ‘상호작용 모델’의 연장으로, 상호작용 능력을 외부 장치가 아니라 모델 자체에 넣는다는 생각이다. 두 가지를 내세운다. 첫째, 항상 켜져 있으면서 보고 듣고 하는 것을 따라가며 언제 끼어들고 언제 조용할지 스스로 판단한다. 둘째, 에이전트 작업을 별도 흐름으로 갈라 처리하고 결과를 본 대화에 합쳐, 말하면서 검색·표시·제작을 동시에 한다. 데모: Brilliant 튜터 Koji가 학생 실수를 제때 짚기, Abridge 보조가 진료 중 조용히 기록하다 부를 때만 말하기, MCP로 소형 로봇 실시간 제어, 화면 공유로 맥 설정 안내, 함께 작곡. 플레이그라운드는 미국 18세 이상, 결제수단 확인 후 무료, 하루 최대 15세션·세션당 최대 6분, 카메라는 기본 꺼짐. 백엔드는 Inkling 2 Small(전체 5,940억 파라미터, 낮은 추론 강도). 만든 결과물은 세션 동안만 남고 내보낼 수 없다. API는 소수 디자인 파트너 프리뷰, 대기자 명단 접수.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+‘대화형 AI’의 다음 단계는 <strong>얼마나 똑똑한가</strong>보다 <strong>언제 말하고 언제 참는가</strong>, 그리고 <strong>말하면서 동시에 일하는가</strong>라는 주장이다(<a href="https://thinkingmachines.ai/news/inkling-interaction/">Thinking Machines 발표</a>).
+</p>
+<h2>두 가지 핵심</h2>
+<ul>
+<li><strong>상호작용 자체의 지능:</strong> 모델이 항상 켜져 있고, 사용자가 보고·말하고·하는 것을 따라간다. 그래서 상황에 맞게 <strong>앞서 반응하거나, 끼어들거나, 조용히 있는다</strong>.</li>
+<li><strong>병렬 출력:</strong> 에이전트 작업을 별도 흐름으로 <strong>갈라서(fork)</strong> 처리하고 결과를 본 흐름에 합친다. 대화는 계속하면서 검색하고 보여 주고 만든다.</li>
+</ul>
+<h2>공개된 데모</h2>
+<table>
+<tr><th>데모</th><th>내용</th></tr>
+<tr><td>끼어들 때 알기</td><td>Brilliant 튜터 Koji가 학생의 풀이를 듣고 수식을 써 주며, 실수하면 제때 개입</td></tr>
+<tr><td>참을 때 알기</td><td>Abridge 보조가 진료 전 브리핑 후 의사·환자 대화 중엔 조용히 기록, 의사가 부를 때만 말함</td></tr>
+<tr><td>멀티태스킹</td><td>아이디어 하나를 차트·3D 모델·웹페이지로 <strong>동시에</strong> 만들며 대화 유지</td></tr>
+<tr><td>실시간 제어</td><td>MCP로 소형 로봇을 빠르게 제어(보안상 MCP는 API에서만)</td></tr>
+<tr><td>화면 안내</td><td>화면을 공유하면 맥 설정 변경을 한 단계씩 안내, 잘못 가면 먼저 알려 줌</td></tr>
+<tr><td>창작 협업</td><td>함께 곡을 쓰며 코드·멜로디·드럼 제안</td></tr>
+<tr><td>조정 가능성</td><td>“이탈리아어로 통역”, “스포츠 해설자처럼” 같은 지시를 즉시 반영</td></tr>
+</table>
+<h2>이용 조건과 한계</h2>
+<ul>
+<li><strong>플레이그라운드:</strong> 미국, 18세 이상, Tinker 계정 + 결제수단 확인(청구는 없음), 하루 최대 <strong>15세션</strong>, 세션당 최대 <strong>6분</strong>. 일부 기능은 모바일 미지원.</li>
+<li><strong>결과물:</strong> 세션 동안만 남고 내보내기·다운로드 불가. 만든 웹페이지는 버튼·메뉴가 동작하는 단일 HTML.</li>
+<li><strong>스스로 밝힌 한계:</strong> 수십 번 이어지는 복잡한 도구 호출 연쇄에서 흔들릴 수 있음. 플레이그라운드 영상은 <strong>초당 1프레임</strong>이라 빠른 움직임을 놓칠 수 있음.</li>
+<li><strong>데이터:</strong> 세션은 신뢰·안전 목적으로 기록·저장되며 검토될 수 있다. 학습에는 쓰지 않는다고 밝혔다.</li>
+<li><strong>API:</strong> 디자인 파트너 프리뷰. 자체 도구·시스템 프롬프트·백엔드 모델, 더 긴 세션, 높은 프레임률 지원. 몇 달 안에 전체 공개 계획.</li>
+</ul>
+<h2>왜 중요한가</h2>
+<ul>
+<li>12/17호에서 다룬 구글 Gemini Live Duplex 1과 같은 흐름이다. 음성 비서가 ‘질문-응답’에서 <strong>‘함께 일하기’</strong>로 옮겨 가고 있다.</li>
+<li>차이는 강조점이다. 씽킹머신즈는 대화하면서 <strong>차트·3D·웹페이지 같은 결과물을 동시에 만들어 내는 병렬 작업</strong>을 전면에 세웠다. 다만 지금은 미국 한정 체험판이고, 결과물을 꺼낼 수 없어 실무 활용은 API 공개 이후로 봐야 한다.</li>
+</ul>
+<p>
+출처: <a href="https://thinkingmachines.ai/news/inkling-interaction/">Thinking Machines Lab — Introducing Inkling Interaction</a> · <a href="https://www.unite.ai/thinking-machines-lab-launches-inkling-interaction-for-real-time-ai/">Unite.AI — Inkling Interaction 공개 테스트</a>
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
 <item>
 <title>[12/17] 디자인: 어도비, 포토샵·라이트룸에 ‘생성형 AI 끄기’ 스위치 — 뉴욕타임스가 프리랜서 사진가들에게 최신 포토샵 사용 자제를 요청한 뒤. 꺼도 ‘피사체 선택’ 같은 비생성 AI는 남고, 1월 일러스트레이터·인디자인으로</title>
 <link>https://codemwk.github.io/aipaper-newspaper/adobe-genai-off-switch-97126ebace2b/</link>
@@ -1165,627 +1729,6 @@ AI 에이전트의 입구가 <strong>앱스토어가 아니라 전화번호·문
 <p>
 출처: <a href="https://sandflow.ai/press/dust-9b/">Sandflow — Dust 9B 보도자료</a> · <a href="https://huggingface.co/collections/Sandflow/dust">Hugging Face — Dust 컬렉션</a> · <a href="https://pypi.org/project/sand3d/">sand3d(PyPI)</a>
 </p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/15] AI 트레이딩: 브로커 Axi, MT5 계좌를 Grok·Claude에 연결 — ‘감시 에이전트 → 계획 에이전트 → 주문 준비 에이전트’, 마지막 체결은 사람이 확인. 함정은 ‘항상 허용’ 버튼</title>
-<link>https://codemwk.github.io/aipaper-newspaper/axi-mcp-grok-claude-mt5-c38349997b5f/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/axi-mcp-grok-claude-mt5-c38349997b5f</guid>
-<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
-<category>AI 트레이딩</category>
-<description>호주 FX·CFD 브로커 Axi가 12/14 자사 MCP 연결을 Grok과 Claude에 열었다. 고객은 MT5·ATP 계좌의 실시간 호가, 미체결·대기 주문, 과거 시세, 거래 내역을 AI에 넘겨 ‘시장 감시 → 매매 계획 → 주문 준비’ 에이전트를 나눠 돌릴 수 있고, 계좌에 영향을 주는 동작은 고객이 명시적으로 확인해야 실행된다. 12/4호에서 ‘Claude 전용 알파’로 소개했던 그 연결이 Grok까지 넓어진 것. 다만 외부 비교 자료에 따르면 거래 도구에 ‘항상 허용’을 누르면 개별 승인 없이 주문이 나갈 수 있다 — 안전장치의 최종 스위치는 결국 사용자 손에 있다.</description>
-<content:encoded><![CDATA[<p><em>호주 FX·CFD 브로커 Axi가 12/14 자사 MCP 연결을 Grok과 Claude에 열었다. 고객은 MT5·ATP 계좌의 실시간 호가, 미체결·대기 주문, 과거 시세, 거래 내역을 AI에 넘겨 ‘시장 감시 → 매매 계획 → 주문 준비’ 에이전트를 나눠 돌릴 수 있고, 계좌에 영향을 주는 동작은 고객이 명시적으로 확인해야 실행된다. 12/4호에서 ‘Claude 전용 알파’로 소개했던 그 연결이 Grok까지 넓어진 것. 다만 외부 비교 자료에 따르면 거래 도구에 ‘항상 허용’을 누르면 개별 승인 없이 주문이 나갈 수 있다 — 안전장치의 최종 스위치는 결국 사용자 손에 있다.</em></p>
-<p><strong>분류:</strong> AI 트레이딩</p>
-<h2>한줄 요약</h2>
-<p>
-MT5 계좌를 AI에 붙이는 일이 <strong>브로커 공식 기능</strong>이 됐다. 이번엔 Claude에 더해 <strong>Grok</strong>까지(<a href="https://www.globenewswire.com/news-release/2026/12/14/3420939/0/en/axi-connects-client-trading-accounts-to-grok-and-claude-putting-ai-agents-to-work-on-real-market-data.html">GlobeNewswire 보도자료, 12/14</a>).
-</p>
-<ul>
-<li>지난번 저장하신 MT5 에이전트 안전 레이어(RiskGate·mt5-trading-mcp)와 이어지는 소식입니다.</li>
-</ul>
-<h2>무엇이 열렸나</h2>
-<ul>
-<li><strong>연결 대상:</strong> Axi의 MT5·ATP(자체 플랫폼) 계좌 → Grok, Claude. 고객 승인 기반 인증.</li>
-<li><strong>넘겨주는 데이터:</strong> 실시간 호가, 미체결·대기 주문, 과거 가격 데이터, 거래 내역. 스크린샷이나 숫자 복붙이 필요 없어진다.</li>
-<li><strong>회사가 제안하는 분업:</strong></li>
-</ul>
-<p>
-  - <strong>Grok</strong> — X·웹 실시간 정보와 묶어 ‘미리 정한 조건이 오면 알려 주는’ 감시 에이전트, 신호를 진입가·손절·포지션 크기로 정리하는 계획 에이전트.
-<br/>
-  - <strong>Claude</strong> — 과거 캔들로 ‘말로 쓴 전략’을 여러 시장 구간에 대보는 리서치·검증.
-<br/>
-  - <strong>실행 에이전트</strong> — 주문을 *준비*만 하고, 고객이 검토·확인해야 실제로 나간다.
-</p>
-<h2>안전장치, 어디까지인가</h2>
-<table>
-<tr><th>항목</th><th>내용</th></tr>
-<tr><td>기본 원칙</td><td>계좌에 영향 주는 모든 동작은 명시적 확인 후 실행(회사 발표)</td></tr>
-<tr><td>거래 가능 계좌</td><td>MT5만(MT4·Axi 플랫폼 계좌는 조회 전용) — <a href="https://tradingagentstack.com/broker-mcp-safety-controls/">외부 비교표</a></td></tr>
-<tr><td>출금·이체</td><td>불가</td></tr>
-<tr><td>함정</td><td>거래 도구에 <strong>‘항상 허용(Always allow)’</strong>을 켜면 이후 주문이 개별 승인 없이 실행될 수 있다고 Axi 도움말이 경고(같은 비교표 인용)</td></tr>
-</table>
-<h2>맥락: MT5 쪽도 같은 방향</h2>
-<ul>
-<li>MetaQuotes는 12/3 MT5 빌드 6380에서 AI 비서용 MCP 도구를 40개 넘게 추가했다(12/5호). 그중엔 <strong>실제 주문을 보내지 않고 증거금·손익을 미리 계산</strong>하는 점검 도구도 있다. 플랫폼은 “미리 계산”, 브로커는 “사람 확인”을 기본값으로 깔고 있는 셈.</li>
-<li>남은 빈칸은 사용자 쪽 설정이다. 편하다고 ‘항상 허용’을 누르는 순간, 그 두 겹의 안전장치는 사실상 하나로 줄어든다.</li>
-</ul>
-<h2>실전 체크리스트</h2>
-<ul>
-<li>처음엔 <strong>데모 계좌</strong>로 연결하고, 거래 도구는 끝까지 ‘매번 확인’으로 둔다.</li>
-<li>감시·계획 에이전트(읽기)와 실행 에이전트(쓰기)는 <strong>다른 대화/다른 권한</strong>으로 분리한다.</li>
-<li>프롭 펌 계좌처럼 일일 손실 한도가 있는 계좌라면, AI가 준비한 주문의 <strong>증거금·손절 거리</strong>를 MT5 점검 도구로 먼저 계산해 보고 확인 버튼을 누른다.</li>
-</ul>
-<h2>출처</h2>
-<ul>
-<li><a href="https://www.globenewswire.com/news-release/2026/12/14/3420939/0/en/axi-connects-client-trading-accounts-to-grok-and-claude-putting-ai-agents-to-work-on-real-market-data.html">GlobeNewswire — Axi Connects Client Trading Accounts to Grok and Claude (12/14)</a></li>
-<li><a href="https://tradingagentstack.com/broker-mcp-safety-controls/">Trading Agent Stack — Safety controls of broker MCP servers compared</a></li>
-<li><a href="https://www.metatrader5.com/en/releasenotes/terminal/2492">MetaTrader 5 Build 6380 릴리스 노트 (12/3)</a></li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/15] AI 모델: DeepSeek V4.1-Flash-1214 — 오픈 웨이트(MIT) 모델이 맥·윈도 화면을 직접 조작한다. 도구 여러 개를 한 번에 불러 터미널 작업 시간 약 3분의 1 단축. 단, 직접 돌리려면 GPU 서버급</title>
-<link>https://codemwk.github.io/aipaper-newspaper/deepseek-v4-1-flash-1214-computer-use-1abdfef76f82/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/deepseek-v4-1-flash-1214-computer-use-1abdfef76f82</guid>
-<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
-<category>AI 모델</category>
-<description>DeepSeek가 12/14 V4.1-Flash의 중간 업그레이드 ‘1214’를 MIT 라이선스 오픈 웨이트로 공개했다. 핵심은 두 가지 — 여러 도구를 한 번에 부르는 ‘병렬 도구 호출’과, 화면을 읽고 클릭·입력하는 ‘컴퓨터 사용(Computer Use)’. 회사 수치로 Terminal-Bench 4.1이 39.2→61.1, OSWorld V2.1이 74.9→83.3으로 올랐고, 같은 과제 소요 시간은 약 1.45시간→0.97시간으로 줄었다(차트 판독치). API 모델 ID는 그대로 deepseek-flash. 다만 전체 552B MoE라 체크포인트만 약 511GB — 맥 미니에서 직접 돌리는 모델은 아니다.</description>
-<content:encoded><![CDATA[<p><em>DeepSeek가 12/14 V4.1-Flash의 중간 업그레이드 ‘1214’를 MIT 라이선스 오픈 웨이트로 공개했다. 핵심은 두 가지 — 여러 도구를 한 번에 부르는 ‘병렬 도구 호출’과, 화면을 읽고 클릭·입력하는 ‘컴퓨터 사용(Computer Use)’. 회사 수치로 Terminal-Bench 4.1이 39.2→61.1, OSWorld V2.1이 74.9→83.3으로 올랐고, 같은 과제 소요 시간은 약 1.45시간→0.97시간으로 줄었다(차트 판독치). API 모델 ID는 그대로 deepseek-flash. 다만 전체 552B MoE라 체크포인트만 약 511GB — 맥 미니에서 직접 돌리는 모델은 아니다.</em></p>
-<p><strong>분류:</strong> AI 모델</p>
-<h2>한줄 요약</h2>
-<p>
-“싸고 빠른 Flash 모델”이 이제 <strong>내 컴퓨터 화면을 직접 만지는 에이전트</strong>가 됐다. 그것도 MIT 라이선스 오픈 웨이트로(<a href="https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/">The Decoder</a>, <a href="https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/">MarkTechPost</a>).
-</p>
-<h2>무엇이 바뀌었나</h2>
-<ul>
-<li><strong>병렬 도구 호출:</strong> 서로 상관없는 도구 호출(파일 읽기 3개, 검색 2개 등)을 <strong>한 번에</strong> 요청한다. 출력 길이는 이전(1017)과 비슷한데 왕복 횟수가 줄어 전체 시간이 짧아진다. Terminal-Bench 4.1 최대 노력 설정에서 약 1.45시간 → 0.97시간(DeepSeek 차트를 MarkTechPost가 읽은 값).</li>
-<li><strong>컴퓨터 사용:</strong> 앱 창을 보고 어디를 클릭·입력·스크롤할지 정하면, 클라이언트가 실행하고 결과를 돌려준다. 공식 가이드는 <strong>1214 이상만 권장</strong>(1017·V4-Pro는 비권장).</li>
-<li><strong>지원 환경:</strong> macOS 14 이상, Windows 11 x64(WSL 불가). DeepSeek Harness(DSH), Codex, Claude Code, OpenCode에서 쓸 수 있고, DSH는 <strong>컴퓨터 사용 MCP 서버</strong>도 제공한다.</li>
-<li><strong>안전 기본값:</strong> DSH는 기본적으로 <strong>앱마다 사용 동의</strong>를 묻는다(<code>DSH_CUA_CONSENT=elicit</code>). 무인 실행용 ‘전부 허용’은 따로 켜야 한다. 윈도에서 화면 잠금·UAC 창이 뜨면 에이전트가 멈춘다.</li>
-</ul>
-<h2>숫자(모두 DeepSeek 자체 발표)</h2>
-<table>
-<tr><th>벤치마크</th><th>1214</th><th>이전(1017)</th><th>참고: Claude Opus 5.5</th></tr>
-<tr><td>Terminal-Bench 4.1</td><td>61.1</td><td>39.2</td><td>66.4</td></tr>
-<tr><td>OSWorld V2.1(컴퓨터 사용)</td><td>83.3</td><td>74.9</td><td>87.2</td></tr>
-<tr><td>SWE-sweep</td><td>13.1</td><td>4.9</td><td>10.1</td></tr>
-<tr><td>THU-ResearchMath(칭화대 비공개)</td><td>65.7</td><td>42.7</td><td>81.3</td></tr>
-</table>
-<ul>
-<li>코딩 에이전트 평가는 <strong>Claude Code를 하네스로</strong> 돌렸다고 밝혔다. The Decoder는 “여전히 서방 최상위 폐쇄 모델엔 못 미치고, 격차를 좁히는 속도도 예전보다 느리다”고 평했다.</li>
-</ul>
-<h2>규모와 가격</h2>
-<ul>
-<li>552B MoE + 196B ‘Engram’ 메모리, 활성 파라미터 8B(입력 처리)·16B(생성), 컨텍스트 100만 토큰. 체크포인트 약 511GB, vLLM 기준 최소 VRAM 614GB(H200 8장 한 노드 수준).</li>
-<li>웹·앱·API에 바로 적용. 외부 정리 기사들은 <strong>API 가격이 이전과 같다</strong>고 전한다(입력 100만 토큰당 비혼잡 시간 0.15달러 등, <a href="https://opentools.ai/news/deepseek-v4-1-flash-1214-open-weights-computer-use-parallel-tool-calls-api-pricing-guide">OpenTools</a> 정리).</li>
-<li>커뮤니티 쪽 반응도 빠르다. ‘DeepSeek Harness를 휴대폰에 넣어 컴퓨터를 원격 조종’하는 오픈소스 dsh-Go가 지난주 GitHub에서 별 약 1.2만 개를 모았다(<a href="https://gittrend.io/weekly/2026-W50">GitTrend W50</a>).</li>
-</ul>
-<h2>왜 중요한가</h2>
-<ul>
-<li>지금까지 ‘컴퓨터 사용’은 폐쇄형 대형 모델의 전유물에 가까웠다. 이제 <strong>싼 API + 오픈 웨이트</strong>로도 같은 카테고리의 기능을 쓸 수 있다. 반복적인 화면 작업(웹 대시보드 확인, 파일 정리)을 값싸게 자동화할 후보가 하나 늘었다.</li>
-<li>맥 미니에서 쓴다면 현실적인 방법은 <strong>API + DSH(또는 Claude Code 등)</strong> 조합이다. 앱별 동의를 끄지 말고, 거래소·증권사 앱처럼 돈이 걸린 창은 처음부터 허용 목록에서 빼 두는 것이 안전하다.</li>
-</ul>
-<h2>출처</h2>
-<ul>
-<li><a href="https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control">VentureBeat — DeepSeek V4.1-Flash-1214 arrives as open weights (12/14)</a></li>
-<li><a href="https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/">The Decoder — parallel tool calls and expanded computer control (12/14)</a></li>
-<li><a href="https://www.marktechpost.com/2026/12/14/deepseek-v4-1-flash-1214-computer-use/">MarkTechPost — Adds Computer Use and Parallel Tool Calls (12/14)</a></li>
-<li><a href="https://api-docs.deepseek.com/guides/computer_use/">DeepSeek API Docs — Computer Use</a></li>
-<li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">Hugging Face — deepseek-ai/DeepSeek-V4.1-Flash-1214</a></li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/15] 디자인: 피그마, ‘커넥터’를 커뮤니티에서 찾게 했다 — 고객 리서치·제품 데이터·티켓·PR을 피그마 에이전트로 끌어오고, 결과를 다시 원래 도구로 보낸다. 사내 MCP 서버용 IP 허용 목록도 공개</title>
-<link>https://codemwk.github.io/aipaper-newspaper/figma-connectors-community-c10c22a22a1f/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/figma-connectors-community-c10c22a22a1f</guid>
-<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
-<category>디자인 / UI·UX</category>
-<description>피그마가 12/14 두 가지를 내놨다. 첫째, 피그마 에이전트에 외부 도구 맥락을 넣어 주는 ‘커넥터’를 Figma Community에서 검색·설치할 수 있게 했다. Design·FigJam·Slides·Specs·Make 어디서든 고객 리서치, 제품 데이터, 팀 논의, 티켓, PR을 끌어와 작업에 반영하고, 업데이트를 원래 도구로 돌려보낼 수 있다. 둘째, 피그마의 외부 발신 IP 대역을 공개해 IP로 접근을 막아 둔 GitHub Enterprise Cloud나 사내 커스텀 MCP 서버에도 피그마 에이전트·Make가 연결되게 했다. 12/10 ‘에이전트가 프로토타입 연결’ 업데이트의 후속 작업이다.</description>
-<content:encoded><![CDATA[<p><em>피그마가 12/14 두 가지를 내놨다. 첫째, 피그마 에이전트에 외부 도구 맥락을 넣어 주는 ‘커넥터’를 Figma Community에서 검색·설치할 수 있게 했다. Design·FigJam·Slides·Specs·Make 어디서든 고객 리서치, 제품 데이터, 팀 논의, 티켓, PR을 끌어와 작업에 반영하고, 업데이트를 원래 도구로 돌려보낼 수 있다. 둘째, 피그마의 외부 발신 IP 대역을 공개해 IP로 접근을 막아 둔 GitHub Enterprise Cloud나 사내 커스텀 MCP 서버에도 피그마 에이전트·Make가 연결되게 했다. 12/10 ‘에이전트가 프로토타입 연결’ 업데이트의 후속 작업이다.</em></p>
-<p><strong>분류:</strong> 디자인 / UI·UX</p>
-<h2>한줄 요약</h2>
-<p>
-피그마 에이전트가 <strong>캔버스 밖 정보</strong>를 읽기 시작했다. 디자인 결정의 근거(리서치·데이터·티켓)를 손으로 옮겨 붙이던 일이 줄어든다(<a href="https://www.figma.com/release-notes/">Figma 릴리스 노트, 12/14</a>).
-</p>
-<h2>1. 커뮤니티에서 커넥터 찾기</h2>
-<ul>
-<li>커넥터 = 외부 서비스의 맥락을 피그마 에이전트 대화에 넣어 주는 연결(내부적으로 MCP 기반).</li>
-<li>이제 <strong>Figma Community</strong>에서 ‘추천 커넥터’를 검색하고, 페이지의 *Try in*으로 원하는 파일에 바로 붙인다. 처음이면 해당 서비스에 로그인.</li>
-<li>파일 안 에이전트 채팅에서도 <strong>+ → Connectors → Manage</strong>로 추가 가능.</li>
-<li>쓰임새(피그마 설명): 고객 리서치, 제품 데이터, 팀 논의, 프로젝트 티켓·PR을 끌어와 화면을 만들고, <strong>결과 업데이트를 원래 도구로 회신</strong>.</li>
-</ul>
-<h2>2. 피그마 발신 IP 허용 목록</h2>
-<p>
-IP로 접근을 막아 둔 사내 서비스에 피그마를 붙일 수 있게 됐다. 피그마가 이 IP 대역을 쓰는 경우:
-</p>
-<table>
-<tr><th>용도</th><th>예</th></tr>
-<tr><td>소스 코드 연결</td><td>Figma Make·코드 레이어의 Git 요청(GitHub Enterprise Cloud 등)</td></tr>
-<tr><td>MCP 커넥터 요청</td><td>피그마 에이전트·Make의 추천·<strong>커스텀</strong> 커넥터 호출</td></tr>
-<tr><td>웹훅 전송</td><td>재시도 포함</td></tr>
-<tr><td>샌드박스 요청</td><td>에이전트·Make에 인터넷 읽기/쓰기 허용한 도메인</td></tr>
-</table>
-<ul>
-<li>모든 요금제에서 사용 가능.</li>
-</ul>
-<h2>흐름으로 보면</h2>
-<ul>
-<li>12/4 에이전트에 영상 첨부 → 12/10 에이전트가 프레임을 연결해 프로토타입 제작, 외부 에이전트(Codex·Cursor)도 MCP로 프로토타입 편집 → 12/14 <strong>외부 맥락 유입 + 사내망 연결</strong>. 피그마가 ‘그리는 도구’에서 <strong>‘제품 정보가 모이는 작업대’</strong>로 자리를 옮기는 중이다.</li>
-</ul>
-<h2>실무 팁</h2>
-<ul>
-<li>사내 디자인 시스템을 MCP 서버로 노출해 둔 팀(예: 12/14호 여기어때 YDS MCP 같은 구조)이라면, 이번 IP 허용 목록으로 <strong>피그마 에이전트가 그 서버를 직접 참조</strong>하게 만들 수 있다.</li>
-<li>커넥터는 외부 데이터에 쓰기 권한까지 가질 수 있다. 처음엔 읽기 위주 커넥터부터, 회신(쓰기)은 팀 규칙을 정한 뒤 켜는 편이 안전하다.</li>
-</ul>
-<h2>출처</h2>
-<ul>
-<li><a href="https://www.figma.com/release-notes/">Figma Release Notes — Discover connectors in the Community / Allow Figma&#x27;s Outbound IP Addresses (12/14)</a></li>
-<li><a href="https://ux-news.com/figma-agent-prototyping-motion-variables/">UX News — Figma Adds Agent-Built Prototypes and Motion Variables (12/11)</a></li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/15] AI 콘텐츠: Fish Audio ‘Realtime1-Mini’ 공개 — 활성 3B짜리 오픈 웨이트 음성 에이전트가 전화 상담 벤치마크 1위. 말 끊기·맞장구를 0.32초마다 판단하는 ‘턴 감지’ 모델도 따로 풀었다</title>
-<link>https://codemwk.github.io/aipaper-newspaper/fish-audio-realtime1-mini-c52ff0e36441/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/fish-audio-realtime1-mini-c52ff0e36441</guid>
-<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
-<category>AI 콘텐츠</category>
-<description>TTS로 알려진 Fish Audio가 12/14 실시간 음성 에이전트의 핵심 ‘Realtime1-Mini’를 오픈 웨이트로 공개했다. 35B 중 3B만 쓰는 MoE 오디오 추론 모델(Thinker)이 받아쓰기 없이 음성을 바로 듣고 생각한 뒤 답하거나 도구를 부르고, 별도 턴 감지 모델(ATD)이 320ms마다 ‘지금 말할지·기다릴지·멈출지’를 정한다. 회사 발표로 Artificial Analysis 음성-대-음성 지수 84.9(23개 중 5위), τ-Voice 2.0 80.7로 비교 대상 중 1위(통신 상담 95.3). 첫 토큰 77–85ms. 라이선스는 연매출 50만 달러 미만이면 상업 사용 무료인 자체 커뮤니티 라이선스.</description>
-<content:encoded><![CDATA[<p><em>TTS로 알려진 Fish Audio가 12/14 실시간 음성 에이전트의 핵심 ‘Realtime1-Mini’를 오픈 웨이트로 공개했다. 35B 중 3B만 쓰는 MoE 오디오 추론 모델(Thinker)이 받아쓰기 없이 음성을 바로 듣고 생각한 뒤 답하거나 도구를 부르고, 별도 턴 감지 모델(ATD)이 320ms마다 ‘지금 말할지·기다릴지·멈출지’를 정한다. 회사 발표로 Artificial Analysis 음성-대-음성 지수 84.9(23개 중 5위), τ-Voice 2.0 80.7로 비교 대상 중 1위(통신 상담 95.3). 첫 토큰 77–85ms. 라이선스는 연매출 50만 달러 미만이면 상업 사용 무료인 자체 커뮤니티 라이선스.</em></p>
-<p><strong>분류:</strong> AI 콘텐츠</p>
-<h2>한줄 요약</h2>
-<p>
-음성 AI의 진짜 난제는 목소리가 아니라 <strong>“언제 말하고 언제 입을 다무느냐”</strong>다. Fish Audio가 그 부분까지 통째로 공개했다(<a href="https://fish.audio/blog/fish-audio-realtime1-mini/">Fish Audio 블로그, 12/14</a>).
-</p>
-<ul>
-<li>지난번 저장하신 Fish Audio Drama 3(감정 연기 TTS)와 이어지는 소식입니다. 이번엔 ‘읽어 주는 목소리’가 아니라 ‘대화하는 에이전트’ 쪽입니다.</li>
-</ul>
-<h2>구조: 세 부품</h2>
-<ul>
-<li><strong>Thinker(35B-A3B):</strong> 발신자 음성을 실시간으로 받아 <strong>텍스트 변환 없이</strong> 바로 이해하고, 생각한 뒤 ‘말할 문장’이나 ‘도구 호출’을 낸다. Qwen3.5-35B-A3B 기반.</li>
-<li><strong>ATD(턴 감지):</strong> 사용자 음성 + ‘지금 AI가 말하는 중인지’ 신호만 보고 320ms마다 판단 — 미리 답 준비, 말하기, 맞장구(“네네”)엔 계속 말하기, 진짜 끼어들면 양보. 별도 VAD 없이 동작하며 <strong>단독 모듈</strong>로도 공개돼 기존 STT+LLM+TTS 파이프라인에 끼울 수 있다.</li>
-<li><strong>목소리:</strong> 직접 설치 시엔 스트리밍 TTS(S3 Pro·S2 등)와 붙이고, 회사 호스팅 API는 전이중 모델 Live 3를 쓴다.</li>
-</ul>
-<h2>숫자(회사 발표)</h2>
-<table>
-<tr><th>항목</th><th>값</th></tr>
-<tr><td>AA Speech-to-Speech v2.1 지수</td><td>84.9 (23개 중 5위; Gemini 4 Live High 86.6, Grok Voice 3.0 85.5)</td></tr>
-<tr><td>τ-Voice 2.0(상담 과제)</td><td>80.7, 비교 대상 1위 — 통신 분야 95.3</td></tr>
-<tr><td>Big Bench Audio</td><td>99.7, 비교 대상 1위</td></tr>
-<tr><td>약점</td><td>열린 대화 속 도구 호출 완료율(Arena 과제 성공 82.6)</td></tr>
-<tr><td>턴 감지 정확도</td><td>영어 실제 대화 92.5%(F1), 10개 언어 85.3–92.8%</td></tr>
-<tr><td>지연</td><td>첫 토큰 77–85ms; H200 1장으로 턴 감지 640세션 동시 처리</td></tr>
-</table>
-<ul>
-<li>벤치마크 수치는 회사가 자사 프로덕션 엔드포인트로 낸 것이다. 10개 언어에 <strong>한국어가 포함되는지는 공개 자료에서 확인되지 않았다</strong>(모델 카드 언어 표기는 영어·중국어).</li>
-</ul>
-<h2>라이선스와 비용</h2>
-<ul>
-<li><strong>Fish Audio Community License 1.1:</strong> 연구·비상업 무료, <strong>연매출 50만 달러 미만이면 상업 사용도 무료</strong>. 호스팅 서비스나 그 이상 매출은 별도 계약.</li>
-<li>직접 돌리려면 데이터센터 GPU급(H200 한 장에 Thinker·ATD·TTS를 올리는 예시가 SGLang 문서에 있다). 개인은 호스팅 API로 체험하는 편이 현실적.</li>
-</ul>
-<h2>왜 중요한가</h2>
-<ul>
-<li>전화 예약·상담 같은 음성 에이전트를 만들 때 지금까지는 <strong>폐쇄형 실시간 API</strong>(Gemini Live, GPT 실시간 모델 등)가 사실상 유일한 고품질 선택지였다. 상위권 근처 성능의 오픈 웨이트가 나오면서 <strong>비용·데이터 보관 위치를 직접 정하는</strong> 길이 열렸다.</li>
-<li>턴 감지 모델을 따로 푼 것이 실속 있다. 음성 봇이 “말 끊고 들어오는” 문제는 대개 모델이 아니라 이 타이밍 판단에서 생긴다.</li>
-</ul>
-<h2>출처</h2>
-<ul>
-<li><a href="https://fish.audio/blog/fish-audio-realtime1-mini/">Fish Audio — Open-Sources Realtime1-Mini (12/14)</a></li>
-<li><a href="https://huggingface.co/fishaudio/realtime1-mini-thinker">Hugging Face — fishaudio/realtime1-mini-thinker (라이선스)</a></li>
-<li><a href="https://github.com/fishaudio/fish-realtime">GitHub — fishaudio/fish-realtime</a></li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/15] GitHub 트렌드: awesome-claude-trading — ‘샤프 지수가 뭐죠?’에서 시작해 전략 설계·백테스트·안전 운용까지, Claude를 과외 선생 삼는 무료 퀀트 교과서. 공개 1주 만에 별 4,500개</title>
-<link>https://codemwk.github.io/aipaper-newspaper/github-awesome-claude-trading-fa39b1996e52/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/github-awesome-claude-trading-fa39b1996e52</guid>
-<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
-<category>GitHub 트렌드</category>
-<description>12/8 생성된 RitOnchain/awesome-claude-trading이 지난주 GitHub에서 별 약 3,700개를 더해 4,500개를 넘겼다. 이름은 ‘awesome 목록’이지만 실제로는 7단계 학습 지도·30일 계획, 논문에서 가져와 쉬운 말로 다시 쓴 전략 44개(아이디어→이유→규칙→실패하는 경우→원 논문), 미래 정보 누수 없이 비용까지 넣은 파이썬 백테스트 13개, Claude 프롬프트 100개와 Claude Code·MCP·가드레일 설정을 묶은 ‘교과서 + 도구 상자’다. 페이지마다 ‘Ask Claude’ 버튼이 준비된 프롬프트를 열어 준다. 라이선스는 MIT + CC BY 4.0. 개인이 만든 자료라 전략 성과는 검증된 것이 아니다.</description>
-<content:encoded><![CDATA[<p><em>12/8 생성된 RitOnchain/awesome-claude-trading이 지난주 GitHub에서 별 약 3,700개를 더해 4,500개를 넘겼다. 이름은 ‘awesome 목록’이지만 실제로는 7단계 학습 지도·30일 계획, 논문에서 가져와 쉬운 말로 다시 쓴 전략 44개(아이디어→이유→규칙→실패하는 경우→원 논문), 미래 정보 누수 없이 비용까지 넣은 파이썬 백테스트 13개, Claude 프롬프트 100개와 Claude Code·MCP·가드레일 설정을 묶은 ‘교과서 + 도구 상자’다. 페이지마다 ‘Ask Claude’ 버튼이 준비된 프롬프트를 열어 준다. 라이선스는 MIT + CC BY 4.0. 개인이 만든 자료라 전략 성과는 검증된 것이 아니다.</em></p>
-<p><strong>분류:</strong> GitHub 트렌드</p>
-<h2>한줄 요약</h2>
-<p>
-“AI가 대신 돈 벌어 주는 봇”이 아니라 <strong>“AI와 함께 퀀트를 처음부터 배우는 교과서”</strong>다. 그래서 오히려 오래 쓸 만하다(<a href="https://github.com/RitOnchain/awesome-claude-trading">GitHub — RitOnchain/awesome-claude-trading</a>).
-</p>
-<h2>안에 무엇이 있나</h2>
-<table>
-<tr><th>섹션</th><th>내용</th></tr>
-<tr><td>학습 지도</td><td>7단계, 30일 계획, 단계별 체크포인트</td></tr>
-<tr><td>전략</td><td>공개 연구에서 가져온 44개를 ‘아이디어 → 왜 되나 → 규칙 → <strong>어떻게 실패하나</strong> → 원 논문’ 순서로 정리</td></tr>
-<tr><td>코드</td><td>파이썬 백테스트 13개 — 미래 정보 누수(look-ahead) 없음, 실제 비용 반영, 검증용 데이터 따로 떼어 둠, 오프라인 실행 가능</td></tr>
-<tr><td>Claude</td><td>프롬프트 100개, 워크플로, Claude Code 설정, MCP 서버, 스킬·에이전트, <strong>가드레일</strong></td></tr>
-<tr><td>백테스트·리스크</td><td>“스스로 속지 않고 계좌를 날리지 않는 법”</td></tr>
-<tr><td>온체인·크립토</td><td>펀딩비, 베이시스, AMM, MEV, 예측 시장</td></tr>
-</table>
-<ul>
-<li>각 페이지의 <strong>Ask Claude</strong> 버튼은 claude.ai를 미리 써 둔 프롬프트와 함께 열고, <strong>Open in Claude Code</strong> 버튼은 저장소를 작업이 채워진 상태로 연다.</li>
-<li>수학은 별도 사이트(hft.md)의 인터랙티브 3D 설명으로 연결된다.</li>
-</ul>
-<h2>왜 뜨나</h2>
-<ul>
-<li>이번 주 GitHub 상위권이 대부분 ‘코딩 에이전트 도구’였는데, 그 흐름이 <strong>트레이딩 학습</strong>으로 번졌다. 코드를 짜 주는 AI가 생기자, 병목이 “코딩”에서 <strong>“무엇을, 어떤 함정 없이 검증할지 아는 것”</strong>으로 옮겨 갔다는 신호다.</li>
-<li>전략마다 <strong>‘어떻게 실패하나’ 항목</strong>을 둔 점이 좋다. AI와 백테스트를 돌리면 과최적화된 좋은 숫자가 너무 쉽게 나온다.</li>
-</ul>
-<h2>활용 팁</h2>
-<ul>
-<li>이미 쓰고 있는 전략(예: 오실레이터 기반 진입)을 이 저장소의 <strong>백테스트 체크리스트</strong>(누수·비용·홀드아웃)에 대어 보는 용도로 쓰면 가장 실용적이다.</li>
-<li>44개 전략은 ‘아이디어 사전’으로 보고, 실전 투입 전엔 내 데이터·내 수수료로 다시 검증할 것.</li>
-</ul>
-<h2>주의할 점</h2>
-<ul>
-<li>개인 계정이 X 팔로우를 함께 홍보하는 큐레이션이다. 전략 성과·코드 품질은 외부 검증을 거치지 않았다.</li>
-<li>특정 AI(Claude) 중심으로 짜여 있지만, 원리 부분은 어떤 모델에도 그대로 통한다.</li>
-</ul>
-<h2>출처</h2>
-<ul>
-<li><a href="https://github.com/RitOnchain/awesome-claude-trading">GitHub — RitOnchain/awesome-claude-trading (2026-12-08 생성)</a></li>
-<li><a href="https://gittrend.io/weekly/2026-W50">GitTrend — Trending GitHub Repos, Week 50 (12/7–12/13)</a></li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/15] 디자인: GitHub에서 뜬 ‘Liquid Glass UI’ — 버튼·스위치·슬라이더 하나하나가 뒤 화면을 굴절시키는 WebGL 렌즈. 컴포넌트마다 ‘누르다·합쳐지다·이동하다’ 동사 하나씩, AI용 llms.txt까지</title>
-<link>https://codemwk.github.io/aipaper-newspaper/github-liquid-glass-react-0e1f7f863ede/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/github-liquid-glass-react-0e1f7f863ede</guid>
-<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
-<category>디자인 / UI·UX</category>
-<description>bilalgursen/liquid-glass가 지난주 GitHub에서 별 약 4,800개를 더해 6,700개를 넘겼다(MIT). 애플식 ‘리퀴드 글래스’ 느낌을 CSS 흐림이 아니라 WebGL2 굴절 렌즈와 스프링 물리로 구현한 React 컴포넌트 모음으로, 버튼(Press)·비동기 실행 버튼(Merge)·탭(Travel)·밀어서 확인(Drag)·카드(Hold)·메뉴(Grow)·대화상자(Rise)·아코디언(Part)·토스트(Arrive) 등 컴포넌트마다 ‘하는 일’을 동사 하나로 정의했다. shadcn 레지스트리 명령 한 줄로 설치하고, 문서 사이트는 AI 에이전트가 읽을 llms.txt를 제공한다. 요구 사항은 React 19 + Tailwind v4.</description>
-<content:encoded><![CDATA[<p><em>bilalgursen/liquid-glass가 지난주 GitHub에서 별 약 4,800개를 더해 6,700개를 넘겼다(MIT). 애플식 ‘리퀴드 글래스’ 느낌을 CSS 흐림이 아니라 WebGL2 굴절 렌즈와 스프링 물리로 구현한 React 컴포넌트 모음으로, 버튼(Press)·비동기 실행 버튼(Merge)·탭(Travel)·밀어서 확인(Drag)·카드(Hold)·메뉴(Grow)·대화상자(Rise)·아코디언(Part)·토스트(Arrive) 등 컴포넌트마다 ‘하는 일’을 동사 하나로 정의했다. shadcn 레지스트리 명령 한 줄로 설치하고, 문서 사이트는 AI 에이전트가 읽을 llms.txt를 제공한다. 요구 사항은 React 19 + Tailwind v4.</em></p>
-<p><strong>분류:</strong> 디자인 / UI·UX</p>
-<h2>한줄 요약</h2>
-<p>
-‘유리 질감’ UI는 많았지만 대부분 <strong>뿌옇게 흐린 배경</strong>이었다. 이 키트는 뒤에 있는 화면을 <strong>실제로 휘게(굴절)</strong> 만든다(<a href="https://github.com/bilalgursen/liquid-glass">GitHub — bilalgursen/liquid-glass</a>, <a href="https://liquidglass.onemorethink.dev">문서</a>).
-</p>
-<h2>컴포넌트를 ‘동사’로 고른다</h2>
-<table>
-<tr><th>동사</th><th>컴포넌트</th><th>하는 일</th></tr>
-<tr><td>Press</td><td>GlassButton</td><td>포인터 아래서 부풀어 오르는 유리 버튼(투명/틴트)</td></tr>
-<tr><td>Merge</td><td>GlassActionButton</td><td>화살표 ‘물방울’이 눌리면 본체로 녹아들고, 배포 중… → 완료 ✓까지 합쳐진 상태 유지</td></tr>
-<tr><td>Travel</td><td>GlassTabs</td><td>선택 표시가 렌즈처럼 미끄러져 이동</td></tr>
-<tr><td>Drag</td><td>GlassSlideToConfirm</td><td>끝까지 밀어야 실행, 중간에 놓으면 튕겨 돌아감</td></tr>
-<tr><td>Hold</td><td>GlassCard</td><td>테두리가 뒤에 지나가는 내용을 휘게 하는 카드</td></tr>
-<tr><td>Grow / Unfold / Open</td><td>메뉴·팝오버·드롭다운</td><td>버튼에서 그 자리로 ‘자라나는’ 메뉴</td></tr>
-<tr><td>Rise / Part / Arrive</td><td>대화상자·아코디언·토스트</td><td>떠오르고, 갈라지고, 도착하는 움직임</td></tr>
-</table>
-<ul>
-<li>원칙은 <strong>“기능이 겹치지 않게, 고르는 데 1초”</strong>. 디자인 시스템 문서로 봐도 배울 점이 있는 이름 짓기다.</li>
-</ul>
-<h2>쓰는 법(코드 없이 요약)</h2>
-<ul>
-<li>shadcn 레지스트리 명령 한 줄로 추가하거나 폴더째 복사. React 19, Tailwind CSS v4 필요. Vue·Svelte·Solid·Angular는 “곧”.</li>
-<li>문서 사이트가 <strong>llms.txt</strong>를 제공해, Claude Code·Cursor 같은 에이전트에게 “이 키트로 화면 만들어”라고 시키기 쉽다.</li>
-</ul>
-<h2>왜 뜨나</h2>
-<ul>
-<li>애플이 OS 전반에 ‘리퀴드 글래스’ 디자인 언어를 깐 뒤 웹에서도 같은 질감을 원하는 수요가 커졌다. 그런데 CSS만으로는 굴절·탄성 움직임을 흉내 내기 어렵다.</li>
-<li>최근 화제였던 ‘AI 티 안 나는 UI’ 흐름과도 맞닿는다. 기본 shadcn 화면은 금방 AI가 만든 티가 나는데, <strong>움직임과 재질</strong>은 차별화가 쉬운 영역이다.</li>
-</ul>
-<h2>체크할 점</h2>
-<ul>
-<li>WebGL 렌즈는 화면마다 GPU를 쓴다. 저사양 모바일 성능, 배경 위 글자 대비(가독성), ‘움직임 줄이기’ 설정 대응은 직접 확인할 것.</li>
-<li>개인 프로젝트이고 별 수가 빠르게 늘었을 뿐, 장기 유지보수는 아직 검증 전이다.</li>
-</ul>
-<h2>출처</h2>
-<ul>
-<li><a href="https://github.com/bilalgursen/liquid-glass">GitHub — bilalgursen/liquid-glass (MIT)</a></li>
-<li><a href="https://gittrend.io/weekly/2026-W50">GitTrend — Week 50 (12/7–12/13), +4.8k stars</a></li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/15] 새로운 각도: AI 에이전트가 모니터 펌웨어 814개를 뒤져 HDMI 복제 방지(HDCP 2.x) 비밀 키 12개를 찾았다 — 31개 브랜드 303개 모델, 한성·프리즘코리아도 포함. ‘싸고 끝없는 전수 조사’가 보안의 판을 바꾼다</title>
-<link>https://codemwk.github.io/aipaper-newspaper/hdcp-keys-ai-agent-firmware-9dc09a003ba3/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/hdcp-keys-ai-agent-firmware-9dc09a003ba3</guid>
-<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
-<category>새로운 각도</category>
-<description>Binary Ninja(Vector 35)의 연구원 쉬성 리가 12/10 공개한 연구. 스마트 TV식 시청 추적이 모니터에도 있는지 AI에게 펌웨어를 보게 했다가, 공개 업데이트 파일 안에 HDMI 영상 암호화(HDCP 2.x)용 수신기 인증서와 개인 키가 들어 있는 것을 우연히 발견했다. 에이전트에게 ‘가능한 한 전부’ 모으라고 시키자 814개 펌웨어, 31개 브랜드 303개 모델에서 유효한 키 12개가 나왔다(삼성 71, LG 68, ASUS 27개 모델 등). 실제 모니터 2종이 유출 키로 인증하는 것을 확인했고, 다른 비밀값까지 확보해 FPGA 보드로 보호된 HDMI 영상을 복호화했다. 폐기(revocation) 제도는 한 번도 쓰인 적이 없고, 쓰면 정품 모니터 주인들이 넷플릭스 재생을 잃는다.</description>
-<content:encoded><![CDATA[<p><em>Binary Ninja(Vector 35)의 연구원 쉬성 리가 12/10 공개한 연구. 스마트 TV식 시청 추적이 모니터에도 있는지 AI에게 펌웨어를 보게 했다가, 공개 업데이트 파일 안에 HDMI 영상 암호화(HDCP 2.x)용 수신기 인증서와 개인 키가 들어 있는 것을 우연히 발견했다. 에이전트에게 ‘가능한 한 전부’ 모으라고 시키자 814개 펌웨어, 31개 브랜드 303개 모델에서 유효한 키 12개가 나왔다(삼성 71, LG 68, ASUS 27개 모델 등). 실제 모니터 2종이 유출 키로 인증하는 것을 확인했고, 다른 비밀값까지 확보해 FPGA 보드로 보호된 HDMI 영상을 복호화했다. 폐기(revocation) 제도는 한 번도 쓰인 적이 없고, 쓰면 정품 모니터 주인들이 넷플릭스 재생을 잃는다.</em></p>
-<p><strong>분류:</strong> 새로운 각도</p>
-<h2>한줄 요약</h2>
-<p>
-이번 이야기의 주인공은 HDMI가 아니라 <strong>“사람이라면 지루해서 안 했을 전수 조사를 AI가 해 버렸다”</strong>는 사실이다(<a href="https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html">Binary Ninja 블로그, 12/10</a>).
-</p>
-<h2>무슨 일이 있었나</h2>
-<ul>
-<li><strong>시작은 엉뚱한 질문:</strong> 스마트 TV처럼 모니터도 화면 내용을 인식해 보고하는지(ACR) 궁금해 ChatGPT에게 펌웨어를 살펴보게 했다. 그런 기능은 없었는데, 대신 <strong>HDCP 수신기 인증서 + 짝이 맞는 개인 키</strong>가 보였다.</li>
-<li><strong>확인:</strong> 인증서에 라이선스 기관(DCP)의 유효한 서명이 있고, 개인 키가 공개 키와 맞았다. 실제로 작동하는 ‘신원’이다.</li>
-<li><strong>전수 조사:</strong> “공개된 모니터 펌웨어를 최대한 모아 체계적으로 검사하라.” → <strong>814개 펌웨어, 31개 브랜드 303개 모델, 서로 다른 키 12개.</strong> 어떤 키는 인증서 바로 옆에 있었고, 소니 INZONE M9 II처럼 암호화된 저장 영역 안에 숨은 것도 에이전트가 압축을 풀고 같은 파일 안의 복호화 상수를 찾아 꺼냈다.</li>
-<li><strong>실물 검증:</strong> HDMI 핀에 로직 분석기를 물려 인증 과정을 캡처 — Pixio PX278 Wave, 삼성 U32J590이 유출된 신원을 실제로 사용. Pixio는 확인 후 수정 중이라고 답했다. LG 27GR83Q-B는 펌웨어 속 키와 다른 인증서를 썼다(LG도 확인).</li>
-<li><strong>끝까지:</strong> HDCP의 또 다른 전역 비밀값(LC128)을 OnePlus 7 Pro의 보안 영역 앱을 공략해 회수, FPGA 개발 보드로 수신기를 만들어 <strong>보호된 HDMI 영상을 복호화</strong>했다.</li>
-</ul>
-<h2>영향받은 브랜드(모델 수)</h2>
-<table>
-<tr><th>브랜드</th><th>모델 수</th></tr>
-<tr><td>삼성</td><td>71</td></tr>
-<tr><td>LG</td><td>68</td></tr>
-<tr><td>ASUS</td><td>27</td></tr>
-<tr><td>기가바이트/AORUS</td><td>18</td></tr>
-<tr><td>HP, I-O DATA</td><td>각 13</td></tr>
-<tr><td>MSI</td><td>11</td></tr>
-<tr><td><strong>한성</strong></td><td>9</td></tr>
-<tr><td><strong>프리즘코리아</strong>, 델, 에이서, 에일리언웨어 등</td><td>각 1</td></tr>
-</table>
-<ul>
-<li>같은 키가 여러 모델에 퍼진 것은 동일한 스케일러 칩이나 부품에 키가 미리 들어 있었기 때문으로 추정된다.</li>
-</ul>
-<h2>왜 고치기 어려운가</h2>
-<ul>
-<li>HDCP에는 유출된 신원을 <strong>폐기 목록</strong>에 올리는 제도가 있다. 그런데 공개된 HDCP 2.x 폐기 목록은 <strong>비어 있다</strong> — 한 번도 쓰인 적이 없는 듯하다.</li>
-<li>폐기하면 그 키를 쓰는 <strong>정품 모니터</strong>가 맥·넷플릭스의 보호 콘텐츠를 못 띄우게 된다. 새 개인 키를 펌웨어 업데이트로 보내면 또 추출당한다.</li>
-<li>DCP는 제보를 접수했지만 “외부와 논의하지 않는다”고만 답했다. 라이선스 계약상 기밀 유출엔 100만 달러 손해배상 조항이 있다.</li>
-</ul>
-<h2>새로운 각도: 보안의 ‘비용 곡선’이 바뀌었다</h2>
-<ul>
-<li>814개 펌웨어를 받아 풀고, 형식을 해독하고, 키를 검증하는 일은 예전엔 몇 주짜리 노가다였다. 이제 <strong>‘끝까지 다 뒤져’라는 한 문장</strong>이다. 공격자도 똑같이 할 수 있다.</li>
-<li>공개 배포 파일(펌웨어, 앱 번들, 설치 파일)에 비밀을 넣어 두는 관행은 이제 “언젠가 누가 찾겠지”가 아니라 <strong>“곧 누군가의 에이전트가 찾는다”</strong>로 봐야 한다.</li>
-<li>개인에게 주는 교훈도 같다. 봇 설정 파일·스크립트 저장소에 API 키를 넣어 둔 채 공개하는 실수는, 에이전트 시대엔 발견까지 걸리는 시간이 훨씬 짧다.</li>
-</ul>
-<h2>출처</h2>
-<ul>
-<li><a href="https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html">Binary Ninja — Breaking HDCP 2.x, Part 1: Keys in the Firmware (12/10)</a></li>
-<li><a href="https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models">Tom&#x27;s Hardware — AI agent cracks HDMI video encryption</a></li>
-<li><a href="https://www.techspot.com/news/114943-hdcp-2x-copy-protection-cracked-keys-ai-agent.html">TechSpot — monitor makers left the keys in plain sight</a></li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/15] 세컨드 브레인: ‘기억 시스템은 필요 없다, 원본 로그 + 검색이면 된다’ vs ‘배운 걸 쌓아야 한다’ — 에이전트 메모리 논쟁에 숫자가 나왔다. 데이터 구조가 바뀌자 원본 로그 방식 정확도 반토막</title>
-<link>https://codemwk.github.io/aipaper-newspaper/hindsight-raw-log-vs-memory-23acc3cb2e08/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/hindsight-raw-log-vs-memory-23acc3cb2e08</guid>
-<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
-<category>세컨드 브레인</category>
-<description>에이전트 메모리 스타트업 Hatchery가 ‘모든 이벤트를 그대로 남기고 SQL·전문 검색만 주면, 좋은 모델이 메모리 시스템보다 낫다’는 글을 내자, 오픈소스 메모리 Hindsight(별 7.3만, MIT)가 12/7 실제 에이전트 안에서 잰 반론을 냈다. 질문 답하기에선 원본 로그도 정확도가 같았지만 더 느렸다. 그러나 학습이 쌓여야 하는 CL Bench에서 20번째 문제 뒤 DB 구조가 바뀌자 원본 로그는 .451→.215로 반토막, Hindsight는 .581→.449. 헬프데스크에선 원본 로그의 티켓당 비용이 이력과 함께 불어 40% 더 비싸졌다. 결론은 ‘둘 중 하나’가 아니라 원본은 진실의 원천으로 남기고, 학습된 메모리는 그 위의 캐시로 쓰라는 것. 메모리 회사가 직접 잰 수치라는 점은 감안해야 한다.</description>
-<content:encoded><![CDATA[<p><em>에이전트 메모리 스타트업 Hatchery가 ‘모든 이벤트를 그대로 남기고 SQL·전문 검색만 주면, 좋은 모델이 메모리 시스템보다 낫다’는 글을 내자, 오픈소스 메모리 Hindsight(별 7.3만, MIT)가 12/7 실제 에이전트 안에서 잰 반론을 냈다. 질문 답하기에선 원본 로그도 정확도가 같았지만 더 느렸다. 그러나 학습이 쌓여야 하는 CL Bench에서 20번째 문제 뒤 DB 구조가 바뀌자 원본 로그는 .451→.215로 반토막, Hindsight는 .581→.449. 헬프데스크에선 원본 로그의 티켓당 비용이 이력과 함께 불어 40% 더 비싸졌다. 결론은 ‘둘 중 하나’가 아니라 원본은 진실의 원천으로 남기고, 학습된 메모리는 그 위의 캐시로 쓰라는 것. 메모리 회사가 직접 잰 수치라는 점은 감안해야 한다.</em></p>
-<p><strong>분류:</strong> 세컨드 브레인</p>
-<h2>한줄 요약</h2>
-<p>
-LLM Wiki를 만들 때 생기는 고민 — <strong>“원문만 잘 쌓아 두고 검색하면 되나, 정리된 위키를 따로 만들어야 하나?”</strong> — 에 대한 첫 정량 비교다(<a href="https://hindsight.ai/oss/blog/2026/12/07/bitter-lesson-of-the-bitter-lesson">Hindsight 블로그, 12/7</a>).
-</p>
-<h2>두 진영</h2>
-<table>
-<tr><th></th><th>원본 로그(Hatchery 주장)</th><th>학습된 메모리(Hindsight)</th></tr>
-<tr><td>저장</td><td>모든 메시지를 도착한 그대로, 요약·추출 없음</td><td>쓸 때 작은 모델이 사실·교훈을 뽑아 정리</td></tr>
-<tr><td>비용 지불 시점</td><td><strong>읽을 때마다</strong> 메인 모델이 검색 결과를 읽음</td><td><strong>쓸 때 한 번</strong>, 이후 재사용</td></tr>
-<tr><td>강점</td><td>단순, 정보 손실 없음, 모델이 좋아질수록 유리</td><td>빠른 응답, 쌓이는 교훈, 일정한 비용</td></tr>
-</table>
-<ul>
-<li>Hindsight는 서튼의 ‘쓴 교훈’에 나오는 확장 가능한 방법이 <strong>검색과 학습 두 가지</strong>인데, 원본 로그 진영은 검색만 쓴다고 꼬집는다.</li>
-</ul>
-<h2>측정 결과(같은 에이전트, 같은 소형 모델)</h2>
-<ul>
-<li><strong>대화형 비서(과거 질문에 답하기):</strong> 정확도는 같음. 원본 로그가 더 느렸고, 늘어난 시간은 검색이 아니라 <strong>검색 결과를 읽는 모델 호출</strong>에서 나왔다. Hindsight 기본 설정이 약 3분의 1 더 빨랐다.</li>
-<li><strong>깊은 작업(CL Bench, 채점된 시도에서 배우기):</strong> 20번째 문제 뒤 벤치마크가 제품 DB를 바꾼다(테이블 이름 변경, 낡은 값이 남은 옛 칼럼, 소프트 삭제된 행). 이후 20문제에서 <strong>원본 로그 .451 → .215</strong>, Hindsight .581 → .449.</li>
-<li><strong>백그라운드(헬프데스크 티켓):</strong> 원본 로그는 이력이 쌓일수록 티켓당 비용이 커져 <strong>Hindsight보다 40% 비싸졌고</strong>, Hindsight는 평평했다.</li>
-<li><strong>불러올 기억의 양도 설정값:</strong> 메시지당 1,024토큰이면 원본 로그의 절반 비용, 4,096토큰이면 같은 정확도에 20% 저렴.</li>
-</ul>
-<h2>내 세컨드 브레인에 옮기면</h2>
-<ul>
-<li>결론이 의외로 화해적이다. <strong>원본(로그·원문)은 진실의 원천으로 남기고, 정리된 메모리는 그 위의 ‘캐시’</strong>로 쓰라는 것. Hatchery가 제안한 다음 설계(핫 캐시 → 포인터 색인 → 무손실 로그)도 같은 모양이다.</li>
-<li>LLM Wiki 구조로 번역하면: <code>raw/</code>(클리핑·원문)는 절대 지우지 않고, <code>wiki/</code>(요약·개념 노트)는 언제든 다시 만들 수 있는 캐시로 취급. 자료의 <strong>구조가 바뀌는 순간</strong>(폴더 재편, 용어 변경)에 낡은 요약이 틀린 답을 내기 쉬우니, 그때는 wiki를 원문에서 다시 생성한다.</li>
-</ul>
-<h2>주의할 점</h2>
-<ul>
-<li>Hindsight는 메모리 시스템을 파는 쪽이다. 본인들도 “그 점을 감안해 읽으라”고 썼다. 모든 실행 기록과 재현 명령은 공개 벤치마크 저장소에 있다.</li>
-<li>Hindsight 최신판(v1.3.2, 12/10)은 MCP로 ‘정리된 지식(mental models)’ 검색 도구를 추가했다. 지난주 GitHub에서 별 약 7,300개가 늘었다.</li>
-</ul>
-<h2>출처</h2>
-<ul>
-<li><a href="https://hindsight.ai/oss/blog/2026/12/07/bitter-lesson-of-the-bitter-lesson">Hindsight — The bitter lesson of the bitter lesson for agent memory (12/7)</a></li>
-<li><a href="https://github.com/hindsightai/hindsight/releases">GitHub — hindsightai/hindsight 릴리스 v1.3.2 (12/10)</a></li>
-<li><a href="https://gittrend.io/weekly/2026-W50">GitTrend — Week 50</a></li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/15] AI 콘텐츠: Kling 4.5 Preview — 한 번에 45초, 프롬프트는 최대 1만6천 토큰짜리 ‘콘티’. 480p로 싸게 시험하는 Draft 모드와 MCP·CLI 지원까지, 영상 AI가 ‘한 컷’에서 ‘한 장면’으로</title>
-<link>https://codemwk.github.io/aipaper-newspaper/kling-4-5-preview-57267fc68075/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/kling-4-5-preview-57267fc68075</guid>
-<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
-<category>AI 콘텐츠</category>
-<description>콰이쇼우의 Kling AI가 12/14 차세대 영상 모델 Kling 4.5의 프리뷰를 구독자에게 열었다. 한 번에 최대 45초, 프롬프트 최대 16,000토큰으로 컷 순서·동작·대사·페이싱을 한꺼번에 지시할 수 있고, 대사·음악·효과음을 함께 만든다(스테레오). 대사 언어는 한국어 등 기존 8개에 18개를 더했다. 480p ‘Draft 모드’로 방향을 싸게 시험한 뒤 1080p로 최종 생성하는 흐름, 대본·스토리보드가 있는 기업용 ‘Precision 모드’(API), MCP·CLI 지원도 들어갔다. 가격과 정식 출시일은 공개되지 않았다.</description>
-<content:encoded><![CDATA[<p><em>콰이쇼우의 Kling AI가 12/14 차세대 영상 모델 Kling 4.5의 프리뷰를 구독자에게 열었다. 한 번에 최대 45초, 프롬프트 최대 16,000토큰으로 컷 순서·동작·대사·페이싱을 한꺼번에 지시할 수 있고, 대사·음악·효과음을 함께 만든다(스테레오). 대사 언어는 한국어 등 기존 8개에 18개를 더했다. 480p ‘Draft 모드’로 방향을 싸게 시험한 뒤 1080p로 최종 생성하는 흐름, 대본·스토리보드가 있는 기업용 ‘Precision 모드’(API), MCP·CLI 지원도 들어갔다. 가격과 정식 출시일은 공개되지 않았다.</em></p>
-<p><strong>분류:</strong> AI 콘텐츠</p>
-<h2>한줄 요약</h2>
-<p>
-12월 영상 AI의 기준선이 <strong>‘45초 한 번에’</strong>로 올라갔다. 알리바바 HappyWan(12/8)에 이어 Kling도 같은 길이를 들고 나왔다(<a href="https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access">Kling AI 블로그, 12/14</a>).
-</p>
-<h2>무엇이 새로워졌나</h2>
-<ul>
-<li><strong>길이:</strong> 한 번 생성에 최대 45초. 이야기의 도입 → 전개 → 전환점까지 한 클립 안에 담을 수 있다는 것이 회사 설명.</li>
-<li><strong>긴 지시:</strong> 프롬프트 최대 <strong>16,000토큰</strong>. 컷 순서, 화면 디테일, 인물 동작, 리듬을 한 번에 적으면 끝까지 따라간다고 주장. 비워 둔 부분은 모델이 메운다.</li>
-<li><strong>카메라·동작:</strong> 트래킹·오빗·플라이스루 같은 복잡한 카메라 이동과 빠른 동작의 안정성 개선. 컷이 바뀌어도 색감·조명·미술 톤 유지.</li>
-<li><strong>소리:</strong> 대사(립싱크), 음악(멜로디·보컬까지 줄거리 따라 변화, 2채널 스테레오), 환경음·효과음을 함께 생성.</li>
-<li><strong>언어:</strong> 기존 중국어·영어·일본어·<strong>한국어</strong>·스페인어·독일어·포르투갈어·힌디어에 프랑스어·아랍어·이탈리아어·태국어 등 <strong>18개 추가</strong>. 대화 중 언어를 바꿔도 이어 받는다고 설명.</li>
-<li><strong>작업 방식:</strong> 480p <strong>Draft 모드</strong>로 여러 연출을 싸게 시험 → 방향이 정해지면 1080p 최종본. 대본·스토리보드가 확정된 기업 사용자는 API의 <strong>Precision 모드</strong>로 더 직접 통제.</li>
-<li><strong>연결성:</strong> 구독자 프리뷰 + 일부 기업·개발자 API, <strong>MCP와 CLI 지원</strong> — 에이전트가 영상 생성을 직접 부르는 흐름에 맞춘 것.</li>
-</ul>
-<h2>맥락</h2>
-<table>
-<tr><th>모델(12월)</th><th>최대 길이</th><th>특징</th></tr>
-<tr><td>Kling 4.5 Preview (12/14)</td><td>45초</td><td>1.6만 토큰 프롬프트, Draft 480p, MCP·CLI</td></tr>
-<tr><td>알리바바 HappyWan (12/8)</td><td>45초</td><td>참조 이미지·영상·오디오 최대 70개</td></tr>
-<tr><td>FLUX 3.1 Video (12/10호)</td><td>—</td><td>참조 기반 영상(이미지·클립·오디오 최대 8개)</td></tr>
-</table>
-<h2>크리에이터 관점</h2>
-<ul>
-<li>‘45초 원테이크’는 쇼츠 한 편 분량이다. 컷을 이어 붙이며 생기던 <strong>인물·톤 불일치</strong>가 줄어들 가능성이 핵심 가치다.</li>
-<li>Draft 모드는 비용 구조를 바꾼다. 1080p 생성은 비싸므로 <strong>“480p로 10번 연출 실험 → 1번 본 생성”</strong> 습관이 크레딧을 아낀다.</li>
-<li>가격, 생성 1회당 크레딧, 정식판 일정은 아직 비공개. 예시 영상은 회사가 고른 결과물이다.</li>
-</ul>
-<h2>출처</h2>
-<ul>
-<li><a href="https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access">Kling AI — Kling 4.5 Preview is Now Live (12/14)</a></li>
-<li><a href="https://technode.com/2026/12/08/alibaba-launches-happywan-video-model-with-45-second-generation-and-70-reference-inputs/">TechNode — Alibaba launches HappyWan (12/8)</a></li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/15] AI 도구: “모든 요청을 최고급 모델로”는 낭비였다 — 랭체인 사내 에이전트 Robin, ‘얼마나 막연한 요청인가’ 하나만 보고 모델을 갈랐더니 스레드당 비용 1.94→1.13달러(−42%). 성공률은 그대로</title>
-<link>https://codemwk.github.io/aipaper-newspaper/langchain-robin-routing-42-7484fe18bc91/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/langchain-robin-routing-42-7484fe18bc91</guid>
-<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
-<category>AI 도구</category>
-<description>랭체인이 12/12 사내 범용 에이전트 Robin(슬랙에서 코드·PR·리서치·보고서 처리)의 비용 절감 실험을 공개했다. 실제 트래픽을 GPT-6.1 Sol(중간 노력)과 Claude Opus 5.5(높은 노력)에 반반 나눠 보니, 작업 유형별(버그 수정·기능 개발 등)로는 차이가 없었다. 차이는 ‘요청이 얼마나 열려 있나’에서 났다 — 원인 조사처럼 막연한 요청에선 Opus가 사용자 재지시(마찰)를 덜 불렀고, 위치가 정해진 수정에선 3.9배 비싼데 이점이 없었다. 첫 메시지를 작은 판정 모델이 예/아니오 두 질문으로 분류해 막연하면 Opus, 명확하면 Sol로 보내자 평균 비용이 42% 줄었다(70%가 Sol). 회사 자체 측정이며 코드 품질 등은 아직 평가에 없다.</description>
-<content:encoded><![CDATA[<p><em>랭체인이 12/12 사내 범용 에이전트 Robin(슬랙에서 코드·PR·리서치·보고서 처리)의 비용 절감 실험을 공개했다. 실제 트래픽을 GPT-6.1 Sol(중간 노력)과 Claude Opus 5.5(높은 노력)에 반반 나눠 보니, 작업 유형별(버그 수정·기능 개발 등)로는 차이가 없었다. 차이는 ‘요청이 얼마나 열려 있나’에서 났다 — 원인 조사처럼 막연한 요청에선 Opus가 사용자 재지시(마찰)를 덜 불렀고, 위치가 정해진 수정에선 3.9배 비싼데 이점이 없었다. 첫 메시지를 작은 판정 모델이 예/아니오 두 질문으로 분류해 막연하면 Opus, 명확하면 Sol로 보내자 평균 비용이 42% 줄었다(70%가 Sol). 회사 자체 측정이며 코드 품질 등은 아직 평가에 없다.</em></p>
-<p><strong>분류:</strong> AI 도구</p>
-<h2>한줄 요약</h2>
-<p>
-에이전트 비용을 줄이는 가장 쉬운 레버는 더 싼 모델이 아니라 <strong>“이 요청이 얼마나 막연한가”를 묻는 질문 두 개</strong>였다(<a href="https://www.langchain.com/blog/second-frontier-of-intelligence">LangChain 블로그, 12/12</a>).
-</p>
-<h2>실험 순서</h2>
-<ul>
-<li><strong>결과부터 정의:</strong> 사용자가 원하는 건 ‘머지된 PR’, ‘어려운 질문에 대한 명확한 답’. 하지만 리서치·답변은 머지처럼 셀 수 있는 신호가 없다.</li>
-<li><strong>평가 두 개를 모든 스레드에 자동 부착:</strong></li>
-</ul>
-<p>
-   - <strong>작업 완료</strong> — 의미 있는 진척? 요청을 끝냈나? 도구 호출 기록이 주장과 맞나? → 완료/부분/실패.
-<br/>
-   - <strong>사용자 마찰</strong> — 사람이 “테스트도 돌려”를 몇 번 다시 말해야 했나. 둘 다 PR이 머지돼도, 한쪽은 잔소리가 필요했다면 그 차이를 잡는다.
-</p>
-<ul>
-<li><strong>A/B:</strong> 실제 트래픽을 GPT-6.1 Sol(중간 노력) vs Claude Opus 5.5(높은 노력)로 반반.</li>
-<li><strong>발견:</strong> 전체 평균·작업 유형별로는 차이 없음. 658개 스레드를 <strong>“열린 요청 vs 정해진 요청”</strong>으로 나누자 차이가 보였다.</li>
-</ul>
-<table>
-<tr><th>요청 종류</th><th>예</th><th>결과</th></tr>
-<tr><td>열린 요청</td><td>“지난주 가입자가 왜 줄었는지 알아봐”</td><td>Opus가 마찰 점수 0.17 우세(p&lt;0.001)</td></tr>
-<tr><td>정해진 요청</td><td>“지난주 가입자를 일별 표로 뽑아”</td><td>Opus 이점 없음, 비용은 3.9배</td></tr>
-</table>
-<ul>
-<li>완료율만 봤다면 두 모델은 <strong>모든 요청에서 똑같아 보였을 것</strong>. 차이는 ‘마찰’에서만 드러났다.</li>
-</ul>
-<h2>라우터와 결과</h2>
-<ul>
-<li>스레드 <strong>첫 메시지에서 한 번만</strong> 판정. 작은 판정 모델(Jev)이 예/아니오 질문 두 개로 열린/정해진 요청을 가른다.</li>
-<li>실서비스 결과: 평균 비용 <strong>1.94 → 1.13달러(−42%)</strong>, 완료율·마찰·머지 PR 수에 의미 있는 저하 없음. 약 70%가 Sol, 30%가 Opus. 판정 호출 비용 포함.</li>
-</ul>
-<h2>개인 자동화에 옮기면</h2>
-<ul>
-<li>맥 미니에서 여러 봇·에이전트를 돌린다면, <strong>작업 유형이 아니라 ‘지시의 구체성’</strong>으로 모델을 나누는 규칙이 간단하고 효과적이다. “이 파일 이 줄 고쳐” = 싼 모델, “왜 이런지 찾아봐” = 비싼 모델.</li>
-<li>‘다시 말해야 했던 횟수’를 기록해 두면, 별도 평가 데이터 없이도 모델 선택의 근거가 생긴다.</li>
-</ul>
-<h2>주의할 점</h2>
-<ul>
-<li>LangSmith(자사 제품) 홍보를 겸한 글이고, 수치는 자체 측정이다. 저자들도 “PR 코드 품질 같은 건 아직 평가에 없다”고 인정했다.</li>
-<li>글의 출발점은 사티아 나델라가 쓴 ‘두 번째 프런티어(같은 결과를 얼마나 싸게)’ 프레임이다.</li>
-</ul>
-<h2>출처</h2>
-<ul>
-<li><a href="https://www.langchain.com/blog/second-frontier-of-intelligence">LangChain — What It Actually Takes to Build on the Second Frontier of Intelligence (12/12)</a></li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/15] 디자인: OSChina ‘MDSS’ — AI 코딩 에이전트가 우리 사이트의 내비게이션·로고·푸터를 ‘다시 그리지 않게’ 하는 오픈소스 엔진. URL 하나로 디자인 프로필을 뽑고, 만든 뒤엔 픽셀 비교로 스스로 고친다</title>
-<link>https://codemwk.github.io/aipaper-newspaper/mdss-design-system-engine-dec8caef7e6b/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/mdss-design-system-engine-dec8caef7e6b</guid>
-<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
-<category>디자인 / UI·UX</category>
-<description>중국 개발자 커뮤니티 OSChina가 MIT 라이선스로 공개한 MDSS는 ‘AI 에이전트용 제품 디자인 시스템 엔진’이다. 제품 URL을 주면 실제 브라우저로 색·폰트·모서리·아이콘·호버 색을 뽑아 토큰→컴포넌트→블록→페이지 4층 프로필을 만들고, 에이전트가 새 페이지를 만들 때 내비·푸터 같은 큰 블록은 새로 그리지 않고 가져다 쓰게 한다. 생성 후엔 ‘버튼 남발·보라 그라데이션·이모지 아이콘·Lorem ipsum’ 같은 AI 티를 정적 검사로 잡고, 원본·결과·차이 이미지를 세로로 붙여 비전 모델이 스스로 수정한다. Cloudflare 요금 페이지 실험에서 맨 Codex는 로고·푸터를 잃었고 MDSS 버전은 재현했다. 현재 출력은 React 18 + Tailwind v3뿐.</description>
-<content:encoded><![CDATA[<p><em>중국 개발자 커뮤니티 OSChina가 MIT 라이선스로 공개한 MDSS는 ‘AI 에이전트용 제품 디자인 시스템 엔진’이다. 제품 URL을 주면 실제 브라우저로 색·폰트·모서리·아이콘·호버 색을 뽑아 토큰→컴포넌트→블록→페이지 4층 프로필을 만들고, 에이전트가 새 페이지를 만들 때 내비·푸터 같은 큰 블록은 새로 그리지 않고 가져다 쓰게 한다. 생성 후엔 ‘버튼 남발·보라 그라데이션·이모지 아이콘·Lorem ipsum’ 같은 AI 티를 정적 검사로 잡고, 원본·결과·차이 이미지를 세로로 붙여 비전 모델이 스스로 수정한다. Cloudflare 요금 페이지 실험에서 맨 Codex는 로고·푸터를 잃었고 MDSS 버전은 재현했다. 현재 출력은 React 18 + Tailwind v3뿐.</em></p>
-<p><strong>분류:</strong> 디자인 / UI·UX</p>
-<h2>한줄 요약</h2>
-<p>
-AI가 예쁜 새 페이지를 만드는 건 쉽다. 어려운 건 <strong>“우리 제품과 똑같은 껍데기”</strong>를 매번 유지하는 것. MDSS는 그 문제를 <strong>검사 가능한 규칙</strong>으로 바꾼다(<a href="https://interfacewire.com/articles/oschina-open-sources-mdss-an-engine-that-stops-ai-agents-redrawing-your-navbar">Interface Wire, 12/11</a>).
-</p>
-<ul>
-<li>지난번 저장하신 ‘에이전트가 읽는 디자인 시스템’(DESIGN.md·Stitch)과 이어지는 소식입니다. 그쪽이 “규칙을 문서로 주자”였다면, 이건 “규칙을 <strong>뽑아내고, 검사까지</strong> 하자”입니다.</li>
-</ul>
-<h2>세 단계: 해체 → 생성 → 검증</h2>
-<ul>
-<li><strong>해체:</strong> URL을 주면 로컬 브라우저로 스타일 변수(색·폰트·모서리), 중복 제거한 SVG 아이콘, 호버 색 변화를 추출 → <strong>토큰 / 컴포넌트 / 블록 / 페이지</strong> 4층 ‘제품 프로필’로 저장.</li>
-<li><strong>생성:</strong> 수천 줄짜리 내비게이션·푸터 같은 큰 블록은 <strong>기존 파일에서 가져온다</strong>(세션마다 다시 그리지 않음). 생성 직전엔 수백 KB 문서에서 <strong>딱 20줄 정도의 제약</strong>만 골라 넣는다.</li>
-<li><strong>검증:</strong> 생성 후 정적 검사가 흔한 ‘AI 티’를 잡는다 — 주 버튼 여러 개, 아무 데나 쓴 보라·파랑 그라데이션, 업무 아이콘 대신 이모지, “100배 빠른” 같은 지어낸 문구·Lorem ipsum. 이어서 로컬 미리보기를 띄워 핵심 블록 존재, 기본 드롭다운 대신 자체 컴포넌트 사용, 호버 색·폰트 크기 오차를 잰다. <strong>원본 / 결과 / 차이 강조</strong> 세 장을 세로로 붙여 비전 모델이 읽고 스스로 고친다.</li>
-</ul>
-<h2>실험 결과(Cloudflare 요금 페이지를 참조해 ‘상태 모니터링 페이지’ 생성)</h2>
-<table>
-<tr><th>항목</th><th>Codex 단독</th><th>Codex + MDSS</th></tr>
-<tr><td>로고·다단 내비·7열 푸터</td><td>로고 분실, 내비 지어냄, 푸터 누락</td><td>모두 재현</td></tr>
-<tr><td>첫 실행 시간</td><td>14.5분</td><td>14.8분</td></tr>
-<tr><td>출력 토큰</td><td>35.0K</td><td>33.5K</td></tr>
-<tr><td>누적 입력 토큰</td><td>5.96M</td><td>9.00M(대부분 캐시 적중; 새 입력은 178K→201K)</td></tr>
-</table>
-<ul>
-<li>두 번째 페이지부터는 장당 3–5분. 도구 호출 횟수는 공개 안 됨. 검증은 <strong>참조 페이지 1개, 모델 1개</strong>뿐이다.</li>
-</ul>
-<h2>기존 저장소에 붙일 때</h2>
-<ul>
-<li>의존성·CSS 변수를 읽어 Ant Design, Element Plus, Naive UI, Tailwind 등 <strong>이미 있는 컴포넌트를 재사용</strong>하도록 묶는다.</li>
-<li>새 페이지는 별도 폴더에 더블클릭 미리보기로 떨어지고, 승인해야 프로필에 들어간다. 쓰기 전 스냅샷, 한 번에 되돌리기, 브랜치·PR 리뷰 지원.</li>
-</ul>
-<h2>한계</h2>
-<ul>
-<li>로그인 뒤 화면은 기본으로 못 긁는다(쿠키 가져오기 예정).</li>
-<li>차이 이미지를 보고 고치려면 <strong>비전 가능한 최상위 코딩 모델</strong>이 필요.</li>
-<li>출력은 React 18 + Tailwind v3만. Vue 3, 다크 테마 비교는 개발 중. 유료 폰트는 비슷한 오픈 폰트로 대체.</li>
-</ul>
-<h2>왜 중요한가</h2>
-<p>
-모델 실력이 비슷해질수록 결과물 차이는 <strong>“디자인 규칙이 코드 자산·자동 검사 규칙이 되어 있느냐”</strong>에서 난다. MDSS는 그 방향의 초기지만 솔직한(측정치까지 공개한) 사례다.
-</p>
-<h2>출처</h2>
-<ul>
-<li><a href="https://interfacewire.com/articles/oschina-open-sources-mdss-an-engine-that-stops-ai-agents-redrawing-your-navbar">Interface Wire — OSChina Open-Sources MDSS (12/11)</a></li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/15] AI 비즈니스: White Circle — AI 에이전트 옆에 붙는 ‘독립 감독관’. 프롬프트가 아니라 에이전트의 행동 전체를 실시간으로 막는다. 시드 7개월 만에 시리즈 A 6,000만 달러, 기업가치 5억 달러</title>
-<link>https://codemwk.github.io/aipaper-newspaper/white-circle-ai-business-69ce31d81be9/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/white-circle-ai-business-69ce31d81be9</guid>
-<pubDate>Mon, 14 Dec 2026 22:00:00 +0000</pubDate>
-<category>AI 비즈니스</category>
-<description>파리의 White Circle이 12/8 DST Global Partners 주도로 시리즈 A 6,000만 달러를 유치했다(발표상 기업가치 5억 달러, BOND·QuantumLight 신규 참여). 5월 시드 1,100만 달러 이후 7개월 만이다. 파는 것은 모델 회사와 분리된 ‘감독 레이어’ — 고객이 평문으로 정책을 쓰면, 자체 분류 모델이 사용자 입력·모델 답변·파일·이미지·에이전트 실행 그래프 전체를 실시간으로 검사해 위험한 출력, 프롬프트 인젝션, 허락 안 된 행동을 막는다. 공개 고객은 Lovable(“하루 수백만 건 상호작용 보호”). 요금은 Startup/Enterprise 두 플랜, 가격은 비공개(영업 협의). 매출·고객 수도 공개되지 않았다.</description>
-<content:encoded><![CDATA[<p><em>파리의 White Circle이 12/8 DST Global Partners 주도로 시리즈 A 6,000만 달러를 유치했다(발표상 기업가치 5억 달러, BOND·QuantumLight 신규 참여). 5월 시드 1,100만 달러 이후 7개월 만이다. 파는 것은 모델 회사와 분리된 ‘감독 레이어’ — 고객이 평문으로 정책을 쓰면, 자체 분류 모델이 사용자 입력·모델 답변·파일·이미지·에이전트 실행 그래프 전체를 실시간으로 검사해 위험한 출력, 프롬프트 인젝션, 허락 안 된 행동을 막는다. 공개 고객은 Lovable(“하루 수백만 건 상호작용 보호”). 요금은 Startup/Enterprise 두 플랜, 가격은 비공개(영업 협의). 매출·고객 수도 공개되지 않았다.</em></p>
-<p><strong>분류:</strong> AI 비즈니스</p>
-<h2>한줄 요약</h2>
-<p>
-에이전트가 ‘말’에서 ‘행동’으로 넘어가자, <strong>“모델을 만든 회사가 아닌 제3자가 실시간으로 지켜보는 것”</strong> 자체가 상품이 됐다(<a href="https://www.businesswire.com/news/home/20261208520276/en/White-Circle-Raises-%2460-Million-to-Build-Real-Time-Supervision-for-AI-Agents">BusinessWire, 12/8</a>).
-</p>
-<h2>무엇을 파나</h2>
-<ul>
-<li><strong>독립 통제 레이어:</strong> 어떤 모델·제공사를 쓰든 상관없이 붙는다. 고객은 세션의 새 이벤트를 <strong>API 엔드포인트 하나</strong>로 보내고, White Circle이 정책을 평가·집행한다.</li>
-<li><strong>정책은 평문으로:</strong> “피싱 사이트 생성 금지” 같은 규칙을 말로 쓰면 자체 분류 모델이 집행. 기능·용도·이벤트 종류·사용자 그룹별로 범위 지정, <strong>과거 트래픽에 백테스트</strong>한 뒤 배포.</li>
-<li><strong>검사 대상:</strong> 사용자 프롬프트, 모델 답변, 파일·이미지, <strong>에이전트 실행 전 과정</strong>. 막기·고쳐 쓰기·사람에게 넘기기 중 선택.</li>
-<li><strong>운영 도구:</strong> 실시간 대시보드, 이상 패턴 알림, 감사 로그, 사람 검토 큐, 사용자별 위험 점수(반복 악용자 추적).</li>
-</ul>
-<h2>고객 사례: Lovable</h2>
-<ul>
-<li>바이브 코딩 서비스 Lovable에선 사용자가 피싱 사이트·악성코드·도박 사이트를 만들게 하거나, 위험한 시스템 명령을 실행시키려는 시도가 끊이지 않는다. 모델 자체의 이탈도 위험 요인.</li>
-<li>White Circle은 이 파이프라인에 감독 레이어로 들어가 있고, Lovable CISO는 “하루 수백만 건의 AI 상호작용을 보호한다”고 말했다(회사 사례 페이지).</li>
-<li>회사는 고객 분야로 핀테크·교육·소프트웨어를 든다.</li>
-</ul>
-<h2>어떻게 돈을 버나</h2>
-<table>
-<tr><th>플랜</th><th>포함</th></tr>
-<tr><td>Startup</td><td>정책 기반 가드레일, 커스텀 정책, 실시간 분석</td></tr>
-<tr><td>Enterprise</td><td>+ 자동 레드팀, 자동 패치, 정책 제안, <strong>사용량 무제한</strong>, 우선 처리, 온프레미스/VPC, SSO, 규정 준수 보고, 전담 매니저</td></tr>
-</table>
-<ul>
-<li>가격표는 없다(영업 협의). ‘무제한 사용’이 상위 플랜 특전인 걸 보면 <strong>검사 트래픽량에 따라 과금되는 구조</strong>로 읽힌다.</li>
-<li>비교용 공개 가격: AWS Bedrock Guardrails는 텍스트 1,000단위당 0.15달러(<a href="https://enkitools.com/news/white-circle-gets-60m-from-dst-global-to-police-ai-agents-28f15a">Enki 정리</a>). White Circle은 ‘에이전트 실행 그래프 전체’를 본다는 점으로 프리미엄을 받으려 한다.</li>
-</ul>
-<h2>숫자</h2>
-<table>
-<tr><th>항목</th><th>내용</th></tr>
-<tr><td>시리즈 A</td><td>6,000만 달러, DST Global Partners 주도(12/8)</td></tr>
-<tr><td>기업가치</td><td>5억 달러(발표상 ‘헤드라인’ 가치, 공시 확인 안 됨)</td></tr>
-<tr><td>시드</td><td>1,100만 달러(2026년 5월, Hummingbird 주도)</td></tr>
-<tr><td>기존 투자자</td><td>Abstract, Saga VC, SV Angel, BoxGroup 등</td></tr>
-<tr><td>회사 형태</td><td>공익법인(PBC), CEO 데니스 실로프</td></tr>
-<tr><td>자금 용도</td><td>전용 GPU 확보, 에이전트 행동을 <strong>밀리초 단위</strong>로 검증하는 더 빠른 모델 학습(목표 100ms 미만)</td></tr>
-<tr><td>공개 안 된 것</td><td>가격, 매출, 고객 수</td></tr>
-</table>
-<h2>왜 중요한가</h2>
-<ul>
-<li>회사 추정으로 에이전트를 감독하려면 사용자 행동 하나당 2023–24년 챗봇보다 <strong>100–400배 많은 API 호출</strong>이 필요하다. 그만큼 ‘감시’ 자체가 큰 컴퓨트 시장이 된다.</li>
-<li>최근 다룬 Runlayer(에이전트 출입 기록)·Zo Computer(사람·에이전트 권한 체계)가 <strong>“누가 무엇을 만질 수 있나”</strong>라면, White Circle은 <strong>“지금 하는 행동이 괜찮은가”</strong>를 판다. 에이전트 인프라 매출이 ‘만들기’에서 ‘통제하기’로 이동하는 흐름이 뚜렷하다.</li>
-</ul>
-<h2>주의할 점</h2>
-<ul>
-<li>자사 벤치마크(CircleGuardBench)에서 경쟁사를 앞섰다는 주장은 외부 검증이 없다. 100ms 미만은 목표치다.</li>
-<li>CEO는 프런티어 연구소들의 안전 검증을 ‘안전 연극’이라 비판해 왔다 — 독립 감독 시장을 키우려는 입장이기도 하다.</li>
-<li>경쟁도 빠르다: Geordie AI(시리즈 A 3,000만 달러), Mindgard(3,000만 달러), 그리고 무료 오픈 웨이트 안전 분류기들.</li>
-</ul>
-<h2>출처</h2>
-<ul>
-<li><a href="https://www.businesswire.com/news/home/20261208520276/en/White-Circle-Raises-%2460-Million-to-Build-Real-Time-Supervision-for-AI-Agents">BusinessWire — White Circle Raises $60 Million (12/8)</a></li>
-<li><a href="https://whitecircle.com/case-study/lovable">White Circle — Lovable 사례</a></li>
-<li><a href="https://whitecircle.com/pricing">White Circle — Pricing</a></li>
-<li><a href="https://enkitools.com/news/white-circle-gets-60m-from-dst-global-to-police-ai-agents-28f15a">Enki — White Circle gets $60M from DST Global (12/8)</a></li>
-</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
 </item>
 </channel>
 </rss>
