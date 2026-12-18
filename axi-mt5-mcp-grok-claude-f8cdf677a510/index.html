@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/19] 브로커 Axi, MT5·ATP 계좌를 Grok·Claude에 직접 잇는 공식 MCP 개방 — 자연어 백테스트·실시간 감시, 주문은 최종 승인 필수 — AiPaper 뉴스</title>
+  <meta name="description" content="글로벌 브로커 Axi가 12/14 자사 MT5·ATP 트레이딩 계좌를 Grok과 Claude에 직접 연결하는 공식 MCP 서버(mcp.axi.com/mcp, 현재 알파)를 공개했다. 트레이더가 OAuth로 계좌 권한을 승인하면 에이전트가 실시간 시세, 미결제·대기 주문, 과거 캔들 데이터, 거래 내역을 읽고 시장 감시·자연어 백테스트·주문 초안 준비까지 수행한다. 단, 계좌에 영향을 주는 모든 주문 실행은 트레이더의 명시적 최종 확인이 필수이며 Claude 무료 플랜에서도 연결된다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 트레이딩 · 2026-12-19 07:06 KST</div>
+    <h1>[12/19] 브로커 Axi, MT5·ATP 계좌를 Grok·Claude에 직접 잇는 공식 MCP 개방 — 자연어 백테스트·실시간 감시, 주문은 최종 승인 필수</h1>
+  </header>
+  <article>
+<p><em>글로벌 브로커 Axi가 12/14 자사 MT5·ATP 트레이딩 계좌를 Grok과 Claude에 직접 연결하는 공식 MCP 서버(mcp.axi.com/mcp, 현재 알파)를 공개했다. 트레이더가 OAuth로 계좌 권한을 승인하면 에이전트가 실시간 시세, 미결제·대기 주문, 과거 캔들 데이터, 거래 내역을 읽고 시장 감시·자연어 백테스트·주문 초안 준비까지 수행한다. 단, 계좌에 영향을 주는 모든 주문 실행은 트레이더의 명시적 최종 확인이 필수이며 Claude 무료 플랜에서도 연결된다.</em></p>
+<p><strong>분류:</strong> AI 트레이딩</p>
+<h2>한줄 요약</h2>
+<p>
+그동안 서드파티 브리지나 로컬 스크립트로 우회하던 <strong>MetaTrader 5(MT5)와 AI 에이전트 연결을 브로커가 직접 공식 MCP 서버로 열기 시작</strong>했다(<a href="https://www.globenewswire.com/news-release/2026/12/14/3420939/0/en/axi-connects-client-trading-accounts-to-grok-and-claude-putting-ai-agents-to-work-on-real-market-data.html">GlobeNewswire, 12/14</a>, <a href="https://mcp.axi.com/">Axi MCP Guide</a>). *(지난번 <code>MT5</code> 태그로 저장하신 MT5 MCP 브리지·안전 계층 흐름과 직접 이어지는 소식이다.)*
+</p>
+<h2>어떻게 연결하고 무엇을 하나</h2>
+<ul>
+<li><strong>연결 방식:</strong> Claude나 Grok에 커스텀 커넥터(<code>mcp.axi.com/mcp</code>)를 추가하고 Axi 계정 OAuth로 로그인해 권한을 부여한다. 현재 알파 단계이며 활성 MT5 계좌가 있으면 <strong>Claude 무료 플랜</strong>에서도 연결 가능하다.</li>
+<li><strong>역할 분담 워크플로:</strong></li>
+</ul>
+<p>
+  - <strong>감시 에이전트(Grok 활용):</strong> X·실시간 웹 정보와 계좌 시세를 함께 보며 사전에 정한 시장 조건이 충족될 때 알림.
+<br/>
+  - <strong>전략·리서치 에이전트(Claude 활용):</strong> 과거 캔들 데이터를 바탕으로 코드 작성이나 엑셀 내보내기 없이 영어로 전략 아이디어를 백테스트하고 진입가·손절·포지션 사이징을 구조화.
+<br/>
+  - <strong>실행 에이전트:</strong> 주문 초안만 준비하고, <strong>실제 주문 전송·청산 등 계좌 변경 행위는 매번 트레이더가 검토 후 명시적으로 승인</strong>해야 실행된다.
+</p>
+<h2>MT5 MCP 생태계 3파전 구도</h2>
+<p>
+2026년 12월 현재 MT5를 AI 에이전트에 붙이는 경로는 세 갈래로 정리됐다(<a href="https://fivesocket.com/mt5-mcp-server-comparison">FiveSocket 비교</a>):
+</p>
+<ul>
+<li><strong>브로커 공식 MCP (Axi 등):</strong> OAuth 인증·공식 데이터 피드·승인 게이트 기본 제공. 대신 해당 브로커 계좌에 한정.</li>
+<li><strong>MT5 자체 내장 로컬 MCP (빌드 6060+):</strong> 로컬(<code>127.0.0.1:22346</code>)에서 실행, 터미널 설정으로 매매 실행 권한 제어.</li>
+<li><strong>호스팅 서드파티 MCP (fxapis·FiveSocket·Tickwire·Pipwire 등):</strong> 월 $5~$12 수준으로 여러 브로커 MT5 계좌를 클라우드 MCP로 감싸고, 종목별 수량 상한(per-symbol volume cap) 같은 외부 리스크 가드를 얹는 구조.</li>
+</ul>
+<h2>트레이더 관점</h2>
+<p>
+스크린샷을 찍어 챗봇에 올리던 단계는 끝났다. 핵심은 여전히 <strong>“누가 주문 전 마지막 안전장치(수량 제한·승인 게이트)를 쥐고 있는가”</strong>다. 브로커 공식 MCP가 ‘기본 읽기 전용 + 건별 승인’을 표준으로 못 박으면서, 리테일 계좌에서도 안전하게 에이전트 리서치·주문 준비를 실험할 수 있는 환경이 빠르게 열리고 있다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

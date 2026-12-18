@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/19] Webflow MCP 2.3·2.4 업데이트 — 에이전트가 만든 사이트를 스스로 성능·SEO·접근성 감사하고 백업·복구까지 처리한다 — AiPaper 뉴스</title>
+  <meta name="description" content="Webflow가 12/17 MCP 서버 2.3·2.4 업데이트를 공개했다. AI 에이전트가 Webflow 사이트를 수정한 뒤 스스로 검증할 수 있도록 성능 감사(performance_audits_tool, 렌더 블로킹 스크립트 탐지 등), 접근성·SEO 감사, 컴포넌트 슬롯 조작, 이미지 가져오기, 사이트 백업·복구 도구를 추가했다. 읽기·쓰기·퍼블리시 권한을 세분화해 에이전트가 실수로 프로덕션 사이트를 망가뜨리는 위험을 줄인 것이 핵심이다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 디자인 / UI·UX · 2026-12-19 07:05 KST</div>
+    <h1>[12/19] Webflow MCP 2.3·2.4 업데이트 — 에이전트가 만든 사이트를 스스로 성능·SEO·접근성 감사하고 백업·복구까지 처리한다</h1>
+  </header>
+  <article>
+<p><em>Webflow가 12/17 MCP 서버 2.3·2.4 업데이트를 공개했다. AI 에이전트가 Webflow 사이트를 수정한 뒤 스스로 검증할 수 있도록 성능 감사(performance_audits_tool, 렌더 블로킹 스크립트 탐지 등), 접근성·SEO 감사, 컴포넌트 슬롯 조작, 이미지 가져오기, 사이트 백업·복구 도구를 추가했다. 읽기·쓰기·퍼블리시 권한을 세분화해 에이전트가 실수로 프로덕션 사이트를 망가뜨리는 위험을 줄인 것이 핵심이다.</em></p>
+<p><strong>분류:</strong> 디자인 / UI·UX</p>
+<h2>한줄 요약</h2>
+<p>
+코드 프로젝트에는 린터·CI 테스트·PR 리뷰가 있지만, 에이전트가 노코드 웹 빌더에서 페이지를 고치면 <strong>“잘 바꿨습니다” 한마디만 믿고 배포해야 했던 빈틈</strong>을 Webflow가 MCP 2.3·2.4로 메웠다(<a href="https://webflow.com/blog/mcp-site-audits">Webflow Blog, 12/17</a>, <a href="https://webflow.com/updates/mcp-backup-restore-audits">Webflow Updates</a>).
+</p>
+<h2>새로 추가된 에이전트 도구</h2>
+<ul>
+<li><strong>성능·접근성·SEO 자동 감사:</strong> ChatGPT·Claude 등 연결된 에이전트에게 사이트 감사를 요청하면 <code>performance_audits_tool</code> 등을 호출해 <code>&lt;head&gt;</code> 안의 <strong>렌더 블로킹 동기 스크립트</strong>(<code>defer</code>/<code>async</code> 누락), 누락된 이미지 <code>alt</code> 텍스트, 깨진 헤딩 계층 구조, 메타 설명 누락 등을 자동으로 짚어 낸다.</li>
+<li><strong>사이트 백업 &amp; 복구:</strong> 에이전트가 대규모 레이아웃이나 CMS를 건드리기 전에 스냅샷을 백업하고, 문제가 생기면 되돌릴 수 있는 안전망이 MCP 도구로 들어왔다.</li>
+<li><strong>컴포넌트 슬롯 &amp; 세분화 권한:</strong> 컴포넌트 슬롯 관리와 이미지 임포트를 지원하면서, 에이전트에 부여하는 권한을 <strong>읽기(read)·쓰기(write)·퍼블리시(publish)</strong> 단위로 쪼개 통제할 수 있다.</li>
+</ul>
+<h2>디자인·프런트엔드 팀에 주는 시사점</h2>
+<p>
+Framer가 ChatGPT/Codex 안에서 “만들기·배포” 진입장벽을 낮췄다면, Webflow는 <strong>“에이전트가 만든 결과물에 CI 품질 게이트를 붙이는 쪽”</strong>을 먼저 쳤다. 디자인·마케팅 사이트도 이제 에이전트가 직접 편집하는 시대가 된 만큼, <strong>수정 전 자동 백업 → 수정 → 성능·접근성·SEO 자동 감사 → 사람 승인 후 퍼블리시</strong> 루프가 웹 운영의 새 표준으로 자리 잡을 가능성이 크다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
