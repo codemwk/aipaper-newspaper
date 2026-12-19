@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/20] AlgoWay, 클라우드 호스팅 ‘CloudMT5’ 공개 — VPS 없이 TradingView 웹훅을 MT5 주문으로 연결, 79개 리스크·분할익절 파라미터 제어 — AiPaper 뉴스</title>
+  <meta name="description" content="트레이딩 자동화 소프트웨어 업체 AlgoWay가 클라우드 호스팅 MetaTrader 5 환경 ‘CloudMT5’를 공개했다(12/17 발표). 개인 PC나 별도 VPS에 MT5 터미널과 EA를 상시 띄우지 않고 AlgoWay 인프라에서 MT5를 구동하며, TradingView 알림 웹훅을 받아 브로커 계좌로 주문을 전달한다. 웹 UI에서 79개 자동화 파라미터를 지원해 잔고·리스크 % 기반 포지션 사이징, 최대 4단계 분할 익절(pips·%·초기 손절 배수), 1차 익절 후 본절(breakeven) 이동, 일일 손익 한도 도달 시 자동매매 정지까지 시그널 소스와 독립적으로 통제한다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 트레이딩 / 자동화 · 2026-12-20 07:09 KST</div>
+    <h1>[12/20] AlgoWay, 클라우드 호스팅 ‘CloudMT5’ 공개 — VPS 없이 TradingView 웹훅을 MT5 주문으로 연결, 79개 리스크·분할익절 파라미터 제어</h1>
+  </header>
+  <article>
+<p><em>트레이딩 자동화 소프트웨어 업체 AlgoWay가 클라우드 호스팅 MetaTrader 5 환경 ‘CloudMT5’를 공개했다(12/17 발표). 개인 PC나 별도 VPS에 MT5 터미널과 EA를 상시 띄우지 않고 AlgoWay 인프라에서 MT5를 구동하며, TradingView 알림 웹훅을 받아 브로커 계좌로 주문을 전달한다. 웹 UI에서 79개 자동화 파라미터를 지원해 잔고·리스크 % 기반 포지션 사이징, 최대 4단계 분할 익절(pips·%·초기 손절 배수), 1차 익절 후 본절(breakeven) 이동, 일일 손익 한도 도달 시 자동매매 정지까지 시그널 소스와 독립적으로 통제한다.</em></p>
+<p><strong>분류:</strong> AI 트레이딩 / 자동화</p>
+<h2>한줄 요약</h2>
+<p>
+TradingView 전략 알림을 MetaTrader 5(MT5) 실계좌·프랍 계좌에 연결할 때 가장 번거로운 <strong>로컬 PC 상시 가동·윈도우 VPS 관리</strong>를 걷어낸 클라우드 호스팅 서비스 <strong>CloudMT5</strong>를 AlgoWay가 공개했다(<a href="https://markets.businessinsider.com/2026/12/17/algoway-launches-cloudmt5-for-metatrader-5-trading-automation-giyhbn">Business Insider / FinanceWire, 12/17</a>).
+</p>
+<h2>구조와 핵심 기능</h2>
+<ul>
+<li><strong>VPS 없는 호스팅 MT5:</strong> AlgoWay가 관리하는 클라우드 인프라에서 MT5 터미널과 집행 EA를 돌리고, 브로커 계좌에 연결한다. TradingView에서 알림 웹훅이 도착하면 호스팅 터미널이 브로커로 주문을 제출한다(웹훅 수신 자체는 체결 보장이 아니며 브로커 체결 결과를 별도 확인).</li>
+<li><strong>79개 웹 기반 자동화 파라미터:</strong> 코드 수정 없이 브라우저에서 심볼 매핑(TradingView 티커 ↔ 브로커 심볼), 거래 세션 제한, 동시 오픈 포지션 한도, 헤징/리버스 처리 방식을 바꾼다.</li>
+<li><strong>시그널과 분리된 자금·리스크 관리:</strong></li>
+</ul>
+<p>
+  - <strong>사이징:</strong> 고정 랏(수신 알림의 수량 덮어쓰기 가능)뿐 아니라 계좌 잔고 또는 지정 리스크 % 기반 자동 계산 지원.
+<br/>
+  - <strong>4단계 분할 익절 + 본절 이동:</strong> 최대 4개 목표가(pips, 가격 변동 %, 초기 손절폭 배수 기준)에서 비율·랏 단위로 부분 청산하고, 1차 부분 익절이 확인되면 잔여 포지션 손절을 진입가(breakeven)로 자동 이동한다.
+<br/>
+  - <strong>일일 손익 차단기:</strong> 당일 시작 에쿼티 대비 % 또는 달러($) 기준 일일 수익·손실 한도를 걸어 두고, 도달 시 신규 자동 주문 진입을 멈춘다.
+</p>
+<h2>실전 트레이딩 관점</h2>
+<p>
+프랍 펌 챌린지나 멀티 계좌 운용에서 일일 손실 한도(Daily Drawdown) 초과나 VPS 재부팅으로 인한 주문 누락은 치명적이다. 시그널 생성(TradingView)과 <strong>계좌 단위 리스크 가드레일(일일 손실 컷·분할 익절·본절)</strong>을 웹 UI 레벨에서 분리해 통제하는 구조는 개인 자동매매 아키텍처를 설계할 때도 참고할 만한 체크리스트다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

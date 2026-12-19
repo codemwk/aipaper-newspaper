@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/20] GitHub 급상승: DeskDive v0.4 — OpenAI Skydive의 오픈소스 Rust 대안, 14~18MB 단일 바이너리·6개 MCP 도구로 Claude Code·Cursor가 데스크톱 직접 제어 — AiPaper 뉴스</title>
+  <meta name="description" content="12/15 공개된 뒤 일주일도 안 돼 약 4,000스타를 모은 ‘lymvista/DeskDive’가 12/19 v0.4.0을 냈다. OpenAI의 데스크톱 제어 도구 Skydive를 겨냥한 오픈소스(Apache-2.0/MIT) 순수 Rust 대안으로, Linux·macOS·Windows용 14~18MB 단일 바이너리 안에 6개 MCP 도구(desktop_observe, desktop_act, overlay_annotate, session_status, session_resume, session_stop)를 담았다. ‘deskdive connect &lt;host&gt;’ 한 줄로 Claude Code·Codex·Cursor·OpenCode에 데스크톱 화면 관찰·클릭·오버레이 주석 기능을 붙일 수 있다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · GitHub 트렌드 · 2026-12-20 07:06 KST</div>
+    <h1>[12/20] GitHub 급상승: DeskDive v0.4 — OpenAI Skydive의 오픈소스 Rust 대안, 14~18MB 단일 바이너리·6개 MCP 도구로 Claude Code·Cursor가 데스크톱 직접 제어</h1>
+  </header>
+  <article>
+<p><em>12/15 공개된 뒤 일주일도 안 돼 약 4,000스타를 모은 ‘lymvista/DeskDive’가 12/19 v0.4.0을 냈다. OpenAI의 데스크톱 제어 도구 Skydive를 겨냥한 오픈소스(Apache-2.0/MIT) 순수 Rust 대안으로, Linux·macOS·Windows용 14~18MB 단일 바이너리 안에 6개 MCP 도구(desktop_observe, desktop_act, overlay_annotate, session_status, session_resume, session_stop)를 담았다. ‘deskdive connect &lt;host&gt;’ 한 줄로 Claude Code·Codex·Cursor·OpenCode에 데스크톱 화면 관찰·클릭·오버레이 주석 기능을 붙일 수 있다.</em></p>
+<p><strong>분류:</strong> GitHub 트렌드</p>
+<h2>한줄 요약</h2>
+<p>
+이번 주 GitHub MCP 트렌드에서 가파르게 치고 올라온 <strong>DeskDive</strong>(<code>lymvista/DeskDive</code>)가 12월 19일 <strong>v0.4.0</strong>을 냈다. OpenAI의 데스크톱 제어 기능 <strong>Skydive</strong>의 오픈소스(Apache-2.0/MIT) 대안으로, <strong>14~18MB 단일 Rust 바이너리</strong>만으로 내 코딩 에이전트에 데스크톱 제어 MCP를 붙여 준다(<a href="https://github.com/lymvista/DeskDive">GitHub</a>, <a href="https://lymvista.github.io/DeskDive/">Docs</a>).
+</p>
+<h2>핵심 구조와 6개 MCP 도구</h2>
+<ul>
+<li><strong>크로스플랫폼 단일 바이너리:</strong> Linux·macOS·Windows를 모두 지원하며 무거운 브라우저 자동화 스택 대신 약 14~18MB Rust 바이너리로 설치(<code>install.sh</code> 또는 <code>cargo install</code>)한다.</li>
+<li><strong>딱 6개 도구로 단순화한 MCP 인터페이스:</strong></li>
+</ul>
+<p>
+  - 화면 관찰·실행: <code>desktop_observe</code>, <code>desktop_act</code>
+<br/>
+  - 시각적 안내: <code>overlay_annotate</code> (화면 위에 직접 오버레이 주석 표시)
+<br/>
+  - 세션 제어: <code>session_status</code>, <code>session_resume</code>, <code>session_stop</code>
+</p>
+<ul>
+<li><strong>한 줄 연결:</strong> <code>deskdive connect &lt;host&gt;</code> 명령으로 <strong>Claude Code, Codex, Cursor, OpenCode</strong> 같은 기존 코딩 에이전트 호스트에 즉시 연동된다.</li>
+</ul>
+<h2>왜 주목받나</h2>
+<p>
+OpenAI가 Skydive를 특정 플랫폼·구독에 묶어 확장하는 동안, 개발자 생태계에서는 <strong>“내가 이미 쓰는 Claude Code·Cursor에서 같은 데스크톱 조작과 세션 중지/재개 제어를 쓰고 싶다”</strong>는 수요가 크다. DeskDive는 도구 수를 6개로 압축하고 <code>session_stop</code>·<code>overlay_annotate</code>처럼 사람이 개입·감독하기 쉬운 장치를 기본 MCP 스키마에 넣어, 일주일도 안 돼 약 4,000스타를 끌어모았다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
