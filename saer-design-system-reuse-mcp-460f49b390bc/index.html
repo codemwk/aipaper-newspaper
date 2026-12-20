@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/21] 코딩 에이전트는 왜 이미 있는 Button을 또 만들까 — 코드에서 디자인 시스템을 복원해 주는 로컬 MCP ‘Saer’, 컴포넌트 중복 제작 22건 → 5건 — AiPaper 뉴스</title>
+  <meta name="description" content="개발자 Sammii가 12월 19일 공개한 ‘Saer’는 코드베이스에 이미 있는 디자인 시스템(토큰·컴포넌트·훅)을 코드에서 거꾸로 복원해 코딩 에이전트에게 로컬 MCP 서버로 건네는 도구다. 에이전트는 화면을 쓰기 전에 기존 컴포넌트를 추천받고, 쓴 뒤에는 자신이 작성한 줄만 검사받는다. Codex로 실제 UI 티켓을 돌린 비교에서 기존 컴포넌트가 있는데도 새로 만든 경우가 Saer 없이 22회, 있을 때 5회로 줄었지만, 작업 완성도는 차이가 감지되지 않았고 입력 토큰은 늘었다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 디자인 / UI·UX · 2026-12-21 06:57 KST</div>
+    <h1>[12/21] 코딩 에이전트는 왜 이미 있는 Button을 또 만들까 — 코드에서 디자인 시스템을 복원해 주는 로컬 MCP ‘Saer’, 컴포넌트 중복 제작 22건 → 5건</h1>
+  </header>
+  <article>
+<p><em>개발자 Sammii가 12월 19일 공개한 ‘Saer’는 코드베이스에 이미 있는 디자인 시스템(토큰·컴포넌트·훅)을 코드에서 거꾸로 복원해 코딩 에이전트에게 로컬 MCP 서버로 건네는 도구다. 에이전트는 화면을 쓰기 전에 기존 컴포넌트를 추천받고, 쓴 뒤에는 자신이 작성한 줄만 검사받는다. Codex로 실제 UI 티켓을 돌린 비교에서 기존 컴포넌트가 있는데도 새로 만든 경우가 Saer 없이 22회, 있을 때 5회로 줄었지만, 작업 완성도는 차이가 감지되지 않았고 입력 토큰은 늘었다.</em></p>
+<p><strong>분류:</strong> 디자인 / UI·UX</p>
+<h2>한줄 요약</h2>
+<p>
+코딩 에이전트가 만든 화면은 <strong>작동하고 보기에도 멀쩡하지만</strong>, 이미 있는 디자인 시스템 컴포넌트를 두고 <strong>비슷한 것을 새로 만드는</strong> 문제가 있다. 개발자 Sammii가 이를 줄이려고 만든 로컬 MCP 도구가 <strong>Saer</strong>다(<a href="https://dev.to/technicalyblond/why-your-coding-agent-rebuilt-your-button-512p">DEV Community, 12/19</a>).
+</p>
+<h2>문제: ‘틀린 코드’가 아니라 ‘중복된 코드’</h2>
+<ul>
+<li>설정 화면을 요청하면 에이전트는 버튼 요소에 유틸리티 클래스를 잔뜩 붙여 <strong>색·둥글기·호버 상태가 거의 맞는</strong> 버튼을 만든다. 그런데 코드베이스에는 변형·포커스 링·로딩 상태를 갖춘 <code>Button</code> 컴포넌트가 이미 있다.</li>
+<li>타입 검사기·린터·테스트는 “이미 있는 것을 안 썼다”는 질문을 하지 않기 때문에 리뷰에서도 잘 드러나지 않는다.</li>
+<li>글쓴이는 원인을 <strong>에이전트가 ‘보이는 것’에서 쓴다</strong>는 점으로 본다. 티켓이 가리키는 파일만 읽고, 새 마크업을 쓰는 쪽이 더 짧은 길이기 때문이다.</li>
+</ul>
+<h2>Saer의 방식</h2>
+<ul>
+<li><strong>코드에서 디자인 시스템 복원:</strong> 토큰·컴포넌트·훅을 코드 자체에서 찾아내고, 로컬 MCP 서버로 에이전트에게 제공한다.</li>
+<li><strong>쓰기 전·후 두 번:</strong> 작성 전에는 기존 컴포넌트를 추천받고, 작성 후에는 파일 전체가 아니라 <strong>에이전트가 쓴 줄만</strong> 검사한다.</li>
+<li><strong>모른다고 말하기:</strong> 판단 결과를 known·observed·computed·inferred·conflicting·unknown·unresolved·proposed 8가지 상태로 표시하고, 근거가 부족하면 unknown으로 남긴 채 추측으로 채우지 않는다.</li>
+</ul>
+<h2>벤치마크 결과와 한계</h2>
+<ul>
+<li>조건: Codex 한 종류, 실제 UI 티켓, <strong>운영 코드베이스 3개</strong>, 티켓마다 Saer 없이 2회·있을 때 2회, 어느 쪽인지 모르는 AI 심사위원이 판정(10월 22일 종료).</li>
+<li><strong>기존 컴포넌트가 있는데 새로 만든 경우: 22회 → 5회.</strong> 특히 직접 만든 빈 상태(empty state)는 Saer 사용 시 사라졌다.</li>
+<li><strong>완성도는 차이 감지 안 됨.</strong> 글쓴이도 “차이가 감지되지 않았다”와 “차이가 없다”는 다르다고 선을 그었다.</li>
+<li>비용: 입력 토큰이 눈에 띄게 늘었다(대부분 캐시).</li>
+<li>Saer가 틀린 사례도 2건 공개됐다. 래퍼 컴포넌트가 받지 않는 prop을 받는다고 알려 타입 오류가 난 경우, 문법 오류가 있는 파일을 ‘이상 없음’으로 판정해 에이전트가 이를 근거로 인용한 경우다(둘 다 수정). <strong>디자인 시스템 검사가 깨끗하다고 코드가 맞는 것은 아니다.</strong></li>
+<li>에이전트·모델 1종, AI 심사, “Saer를 쓰라”는 추가 지시 문장만의 효과를 분리하지 않은 점 등 한계도 함께 밝혔다.</li>
+</ul>
+<h2>실전 시사점</h2>
+<p>
+Saer는 현재 비공개 베타(saer.app)다. 도구 없이도 적용할 수 있는 원칙은 분명하다. <strong>쓰기 전에 컴포넌트 목록을 한 페이지로 제공</strong>하고, 기능 폴더에서 날것의 <code>button</code>·<code>input</code> 요소를 막는 린트 규칙을 두고, <strong>완성률이 아니라 재사용률을 측정</strong>하는 것이다. 에이전트가 읽을 수 있는 디자인 시스템에 관심 있는 독자라면 ‘DESIGN.md’ 계열 흐름과 이어지는 사례로 볼 만하다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
