@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/22] 사내 비공개 npm 디자인 시스템으로 바로 화면을 그리는 Magic Patterns, 그리고 맥용 디자인 툴 Cape 0.3.11 업데이트 — AiPaper 뉴스</title>
+  <meta name="description" content="12월 21일 디자인 도구 진영에서 결이 다른 두 소식이 나왔다. AI 프로토타이핑 도구 Magic Patterns는 사내 비공개 npm 패키지로 배포된 디자인 시스템(컴포넌트·토큰·스타일 규칙)을 직접 연결해 실제 제품 부품으로만 AI 화면을 생성하는 워크플로를 정리했고, 맥 네이티브 디자인 툴 Cape는 0.3.11 업데이트로 프레임 프리셋과 고배율 확대·이동 시 작은 글자·가는 선 렌더링 선명도를 다듬었다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 디자인 / UI·UX · 2026-12-22 06:59 KST</div>
+    <h1>[12/22] 사내 비공개 npm 디자인 시스템으로 바로 화면을 그리는 Magic Patterns, 그리고 맥용 디자인 툴 Cape 0.3.11 업데이트</h1>
+  </header>
+  <article>
+<p><em>12월 21일 디자인 도구 진영에서 결이 다른 두 소식이 나왔다. AI 프로토타이핑 도구 Magic Patterns는 사내 비공개 npm 패키지로 배포된 디자인 시스템(컴포넌트·토큰·스타일 규칙)을 직접 연결해 실제 제품 부품으로만 AI 화면을 생성하는 워크플로를 정리했고, 맥 네이티브 디자인 툴 Cape는 0.3.11 업데이트로 프레임 프리셋과 고배율 확대·이동 시 작은 글자·가는 선 렌더링 선명도를 다듬었다.</em></p>
+<p><strong>분류:</strong> 디자인 / UI·UX</p>
+<h2>한줄 요약</h2>
+<p>
+AI UI 생성기가 ‘그럴듯한 가짜 목업’을 벗어나 <strong>사내 실제 컴포넌트 라이브러리</strong>로 들어오는 흐름(<strong>Magic Patterns</strong>)과, 네이티브 디자인 툴의 기본기·타이포그래피 선명도를 다듬는 흐름(<strong>Cape 0.3.11</strong>)이 12월 21일 나란히 업데이트됐다.
+</p>
+<h2>Magic Patterns: 비공개 npm 패키지를 AI 디자인 시스템으로</h2>
+<ul>
+<li>대부분 AI UI 생성기는 코드베이스와 무관한 진공 상태에서 화면을 그려, 막상 개발에 넘기면 사내에 없는 컴포넌트를 다시 짜야 했다. 특히 디자인 시스템이 <strong>사내 비공개 npm 패키지</strong>에 들어 있으면 외부 AI 도구가 아예 접근조차 못 하는 경우가 많았다.</li>
+<li>Magic Patterns는 12월 21일 공개한 가이드에서 <strong>배포된 비공개 npm 컴포넌트 패키지를 디자인 시스템에 직접 연결</strong>해 컴포넌트·색상·폰트·스타일 규칙을 자동 추출하고, 이후 모든 AI 화면 생성을 그 실제 부품으로만 조립하는 방식을 소개했다(<a href="https://www.magicpatterns.com/blog/aeo/design-system-private-npm-packages-ai-design-tools-build">Magic Patterns, 12/21</a>). 생성된 화면은 MCP로 Cursor나 Claude Code에 넘길 수 있다.</li>
+<li>지난번 저장하신 Magic Patterns 및 어제 다룬 로컬 MCP ‘Saer’와 같은 문제(“AI가 기존 Button을 무시하고 새로 짜는 현상”)를 디자인 프로토타이핑 앞단에서 푸는 접근이다.</li>
+</ul>
+<h2>Cape 0.3.11: 기본기와 타이포그래피 선명도</h2>
+<ul>
+<li>맥용 경량 디자인 툴 <strong>Cape</strong>는 12월 21일 0.3.11 릴리스에서 AI 기능 대신 <strong>작업 손맛과 화면 선명도</strong>에 집중했다(<a href="https://cape.so/changelog">Cape Changelog, 12/21</a>).</li>
+<li><code>F</code> 키 하나로 폰·태블릿·데스크톱·프레젠테이션·스마트워치·종이·SNS 규격 프레임을 바로 꺼내고, 모서리·변 드래그(Shift 비율 유지, Option 중심 기준, Control 스냅 해제)로 크기를 조절한다.</li>
+<li>특히 줌·패닝·페이지 전환 시 <strong>작은 글자와 가는 선이 뭉개지지 않게 캔버스 렌더링을 선명하게 개선</strong>했고, 프리뷰에서 방향키(<code>←</code>/<code>→</code>)로 프레임을 넘기는 기능을 추가했다.</li>
+</ul>
+<h2>실전 시사점</h2>
+<p>
+팀 단위 제품 개발에서는 <strong>사내 npm 디자인 시스템을 AI 도구에 직결</strong>해 “AI 특유의 제네릭 UI”를 없애는 쪽이 실질적 생산성을 가르고, 개인 크래프트 작업에서는 Cape처럼 <strong>가볍고 선명한 네이티브 캔버스</strong>가 여전히 매력적인 대안으로 남고 있다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
