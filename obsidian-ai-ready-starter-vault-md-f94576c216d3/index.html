@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/23] 세컨브레인 / PKM: “혼돈 위에 AI를 얹으면 더 큰 혼돈” — 옵시디언 ‘VAULT.md’ 규칙 파일과 AI 위키의 ‘졸업(Graduation)’ 워크플로우 — AiPaper 뉴스</title>
+  <meta name="description" content="옵시디언과 AI 에이전트를 묶어 쓰는 실전 노하우가 12월 19~21일 잇달아 공개됐다. PKM 전문가 Sebastien Dubois는 12월 21일 오픈소스 ‘AI Ready Starter’를 발표하며, AI에게 볼트를 맡기기 전에 규칙 파일(VAULT.md)을 먼저 작성시키고 AI가 만든 리서치 위키 중 검증된 것만 내 노트로 승격하는 ‘졸업(graduation)’ 구조를 제안했다. Zach Chmael의 6폴더 + CLAUDE.md 설계와 obsidian-second-brain v0.23.0도 같은 방향을 가리킨다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 세컨브레인 / PKM · 2026-12-23 06:55 KST</div>
+    <h1>[12/23] 세컨브레인 / PKM: “혼돈 위에 AI를 얹으면 더 큰 혼돈” — 옵시디언 ‘VAULT.md’ 규칙 파일과 AI 위키의 ‘졸업(Graduation)’ 워크플로우</h1>
+  </header>
+  <article>
+<p><em>옵시디언과 AI 에이전트를 묶어 쓰는 실전 노하우가 12월 19~21일 잇달아 공개됐다. PKM 전문가 Sebastien Dubois는 12월 21일 오픈소스 ‘AI Ready Starter’를 발표하며, AI에게 볼트를 맡기기 전에 규칙 파일(VAULT.md)을 먼저 작성시키고 AI가 만든 리서치 위키 중 검증된 것만 내 노트로 승격하는 ‘졸업(graduation)’ 구조를 제안했다. Zach Chmael의 6폴더 + CLAUDE.md 설계와 obsidian-second-brain v0.23.0도 같은 방향을 가리킨다.</em></p>
+<p><strong>분류:</strong> 세컨브레인 / PKM</p>
+<h2>한줄 요약</h2>
+<p>
+지난번 저장하신 <strong>옵시디언(obsidian) · LLM Wiki</strong> 흐름과 바로 맞닿은 실전 설계법이다. PKM 분야 베테랑 Sebastien Dubois가 12월 21일 공개한 무료 오픈소스 킷 <strong>‘AI Ready Starter’</strong>의 핵심 메시지는 단호하다 — <strong>“규칙 없는 볼트에 AI를 붙이면 추측과 혼돈만 증폭된다”</strong>(<a href="https://www.dsebastien.net/make-your-obsidian-vault-ai-ready/">Sebastien Dubois, 12/21</a>).
+</p>
+<h2>왜 AI가 내 옵시디언을 망치나</h2>
+<ul>
+<li>규칙이 적혀 있지 않은 노트 폴더에 에이전트를 넣고 “새 고객 노트 추가해 줘”, “회의록 정리해 줘”라고 시키면 AI는 매번 <strong>추측</strong>한다.</li>
+<li>결과적으로 고객 노트가 엉뚱한 폴더에 들어가고, 안 쓰는 상태(status) 값이 생기고, 같은 속성 이름이 세 가지 철자로 쪼개진다. 결국 사람이 뒤치다꺼리하다가 에이전트 연결을 끄게 된다.</li>
+</ul>
+<h2>해결책: VAULT.md(또는 CLAUDE.md) + ‘졸업’ 파이프라인</h2>
+<ul>
+<li><strong>규칙을 먼저 글로 고정:</strong> <code>AI Ready Starter</code>는 AI와 인터뷰를 거쳐 내 볼트의 폴더 구조·속성 규약·명명법을 <strong><code>VAULT.md</code></strong> 한 파일에 먼저 명문화한다. 12월 19일 자신의 실전 세팅을 공개한 Zach Chmael 역시 6개 번호 폴더(Capture·Active·Archive·Output·System·Knowledge)와 <strong><code>CLAUDE.md</code></strong> 지침 파일로 같은 원칙을 적용했다(<a href="https://zchmael.substack.com/p/steal-my-setup-1-the-obsidian-vault">Substack, 12/19</a>).</li>
+<li><strong>AI 위키와 내 노트의 분리(‘졸업’):</strong> AI가 출처를 읽어 자동 생성한 LLM 위키 페이지는 내 영구 노트와 섞지 않고 별도 구역에 둔다. 내가 직접 읽고 쓸 만하다고 판단한 내용만 <strong>‘졸업(graduation)’</strong> 절차를 거쳐 내 개인 노트로 승격시킨다.</li>
+<li>같은 주(12/19) <strong>obsidian-second-brain v0.23.0</strong>도 업데이트돼 Claude Code·Codex 등 여러 에이전트가 마크다운 기반 영속 메모리를 공유하는 흐름을 뒷받침했다(<a href="https://shadowgraph.io/eugeniughelbur/obsidian-second-brain">Shadowgraph</a>).</li>
+</ul>
+<h2>바로 써먹을 포인트</h2>
+<ul>
+<li>옵시디언에 화려한 플러그인을 하나 더 까는 것보다, 오늘 당장 볼트 루트에 <strong>“폴더별 역할, 허용 태그, 절대 건드리지 말아야 할 구역”</strong>을 30줄짜리 마크다운(<code>VAULT.md</code> 또는 <code>CLAUDE.md</code>)으로 적어 두는 것이 에이전트 품질을 가장 크게 끌어올리는 지름길이다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
