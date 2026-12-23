@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/24] 디자인 / UI·UX: Lovable, 모든 프리뷰를 Vite에서 자체 Rust 개발 서버 ‘OJ’로 전면 교체 — 첫 화면 렌더링 16.5초→9.1초, 핫 업데이트 오류 83% 감소 — AiPaper 뉴스</title>
+  <meta name="description" content="AI 앱 빌더 Lovable이 12월 22일 하루 100만 개가 넘는 모든 사용자 프리뷰 샌드박스를 Vite에서 자체 오픈소스 Rust 개발 서버 ‘OJ’로 전면 이전 완료했다고 밝혔다. 72시간 프로덕션 실측에서 첫 화면 렌더링(first paint) 중앙값이 16.5초에서 9.1초로 줄고, 상주 메모리는 절반 이하, 핫 업데이트 오류는 100회당 5.04건에서 0.83건으로 떨어졌다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 디자인 / UI·UX · 2026-12-24 06:49 KST</div>
+    <h1>[12/24] 디자인 / UI·UX: Lovable, 모든 프리뷰를 Vite에서 자체 Rust 개발 서버 ‘OJ’로 전면 교체 — 첫 화면 렌더링 16.5초→9.1초, 핫 업데이트 오류 83% 감소</h1>
+  </header>
+  <article>
+<p><em>AI 앱 빌더 Lovable이 12월 22일 하루 100만 개가 넘는 모든 사용자 프리뷰 샌드박스를 Vite에서 자체 오픈소스 Rust 개발 서버 ‘OJ’로 전면 이전 완료했다고 밝혔다. 72시간 프로덕션 실측에서 첫 화면 렌더링(first paint) 중앙값이 16.5초에서 9.1초로 줄고, 상주 메모리는 절반 이하, 핫 업데이트 오류는 100회당 5.04건에서 0.83건으로 떨어졌다.</em></p>
+<p><strong>분류:</strong> 디자인 / UI·UX</p>
+<h2>한줄 요약</h2>
+<p>
+AI 앱·프로토타입 빌더 <strong>Lovable</strong>이 12월 22일 모든 사용자 프리뷰 환경을 기존 Vite에서 자체 오픈소스 Rust 개발 서버 <strong>‘OJ’</strong>로 완전히 갈아탔다고 발표했다(<a href="https://lovable.dev/blog/every-preview-runs-on-oj">Lovable 공식 블로그, 12/22</a>, <a href="https://designtools.fyi/news">designtools.fyi, 12/22</a>). Lovable 본체 서비스 역시 이제 OJ로 빌드된다.
+</p>
+<h2>숫자로 본 전환 효과 (72시간 프로덕션 실측)</h2>
+<ul>
+<li><strong>첫 화면 렌더링(median first paint):</strong> <strong>16.5초 → 9.1초</strong>로 약 45% 단축.</li>
+<li><strong>메모리 사용량:</strong> 샌드박스당 상주 메모리(resident memory) <strong>절반 이하</strong>로 절감.</li>
+<li><strong>핫 업데이트(HMR) 오류율:</strong> 100회 로드당 <strong>5.04건 → 0.83건</strong>으로 약 83% 감소.</li>
+</ul>
+<h2>하루 100만 샌드박스를 무중단으로 바꾼 과정</h2>
+<ul>
+<li>Lovable은 사용자 앱 코드를 손대지 않고 개발 서버만 교체하기 위해 사내 전원 테스트 → 10월 말 전체 10% → 11월 초 50% → 12월 100%로 점진 배포했다.</li>
+<li>과정이 순탄치만은 않았다. 10% 단계에서 일부 프리뷰에 구버전 코드(stale code)가 뜨는 버그가 발견돼 OJ를 즉시 끄고 수정한 뒤 재개했고, 50% 단계에서도 특정 패턴의 오류를 잡아낸 뒤에야 전면 전환을 마쳤다.</li>
+</ul>
+<h2>디자인·프로토타이핑 실무에 주는 의미</h2>
+<ul>
+<li>AI로 UI를 생성하고 프롬프트로 5초마다 고치는 작업에서 가장 크게 흐름을 깨는 요소는 ‘모델 지능’이 아니라 <strong>프리뷰가 하얗게 멈추거나 HMR이 깨지는 대기 시간</strong>이다.</li>
+<li>지난번 AI 비즈니스 지면에서도 다뤘던 Lovable이 모델 선택지 경쟁보다 <strong>Rust 기반 프리뷰 인프라 자체를 새로 쓰는 데</strong> 공을 들인 이유는 분명하다. 에이전트 기반 디자인·앱 제작 도구의 체감 품질은 이제 ‘프롬프트 → 화면 반영’의 왕복 지연 시간(latency)에서 갈린다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/24] AI 콘텐츠: ElevenLabs, 영상 입모양 보정 ‘Lipsync API’ 출시·‘Dubbing v2.5’ 기본화 — 음성에서 영상 후반작업까지 한 API로 — AiPaper 뉴스</title>
+  <meta name="description" content="ElevenLabs가 12월 21일 체인지로그를 통해 사전 녹화 영상의 입모양을 오디오에 맞춰 보정하는 ‘Eleven Lipsync(eleven_lipsync_v1)’ API를 출시하고, ‘Dubbing v2.5’를 앱과 API 기본 모델로 전환했다. 프롬프트로 목소리를 설계하는 ‘Voice Design v4(eleven_ttv_v4)’ API 개방, 실시간 STT 조기 발화 종료(early end-of-turn) 이벤트, 지식베이스 웹 크롤링 마크다운 변환도 함께 포함됐다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 콘텐츠 · 2026-12-24 06:52 KST</div>
+    <h1>[12/24] AI 콘텐츠: ElevenLabs, 영상 입모양 보정 ‘Lipsync API’ 출시·‘Dubbing v2.5’ 기본화 — 음성에서 영상 후반작업까지 한 API로</h1>
+  </header>
+  <article>
+<p><em>ElevenLabs가 12월 21일 체인지로그를 통해 사전 녹화 영상의 입모양을 오디오에 맞춰 보정하는 ‘Eleven Lipsync(eleven_lipsync_v1)’ API를 출시하고, ‘Dubbing v2.5’를 앱과 API 기본 모델로 전환했다. 프롬프트로 목소리를 설계하는 ‘Voice Design v4(eleven_ttv_v4)’ API 개방, 실시간 STT 조기 발화 종료(early end-of-turn) 이벤트, 지식베이스 웹 크롤링 마크다운 변환도 함께 포함됐다.</em></p>
+<p><strong>분류:</strong> AI 콘텐츠</p>
+<h2>한줄 요약</h2>
+<p>
+<strong>ElevenLabs</strong>가 12월 21일 릴리스에서 영상 립싱크 API(<strong>Eleven Lipsync</strong>)를 정식 개방하고, 다국어 더빙 기본 모델을 <strong>Dubbing v2.5</strong>로 교체했다(<a href="https://releases.sh/elevenlabs/elevenlabs-changelog">ElevenLabs Changelog, 12/21</a>). 음성 합성 회사를 넘어 <strong>영상 로컬라이징·에이전트 음성 파이프라인</strong>을 한 번에 묶는 행보다.
+</p>
+<h2>이번 업데이트의 핵심 4가지</h2>
+<ul>
+<li><strong>Eleven Lipsync API(<code>eleven_lipsync_v1</code>):</strong> 이미 촬영된 영상의 입모양을 원본 또는 새로 교체한 오디오 트랙에 맞춰 자연스럽게 재합성한다. 다국어 더빙이나 대사 수정 시 재촬영 없이 API 파이프라인으로 마감할 수 있다.</li>
+<li><strong>Dubbing v2.5 기본화:</strong> 앱과 API 모두에서 기존 Dubbing v2를 대체해 기본 더빙 모델로 적용됐다.</li>
+<li><strong>Voice Design v4(<code>eleven_ttv_v4</code>) API 공개:</strong> 텍스트 설명만으로 원하는 음색·화풍의 목소리를 새로 설계하는 최신 보이스 디자인 모델을 개발자가 API로 호출할 수 있게 됐다.</li>
+<li><strong>음성 에이전트 실전 개선:</strong> 실시간 음성인식(STT)에 <strong>조기 발화 종료(early end-of-turn)</strong> 이벤트를 추가해 대화형 AI 에이전트의 응답 지연을 줄였고, 에이전트 지식베이스용 웹 크롤링에 <strong>마크다운 변환</strong>을 지원하며 신규 에이전트 LLM 2종도 추가했다.</li>
+</ul>
+<h2>콘텐츠·자동화 관점 시사점</h2>
+<ul>
+<li>불과 1년 전만 해도 ‘대본 번역 → TTS 생성 → 별도 툴에서 립싱크 → 영상 재인코딩’으로 3~4개 SaaS를 이어 붙여야 했던 다국어 영상 제작이 이제 <strong>단일 벤더 API 체인</strong>으로 압축되고 있다.</li>
+<li>특히 12월 중순 기본화된 <strong>Voice Changer v2(48kHz)</strong>와 이번 Lipsync API·Dubbing v2.5가 맞물리면서, 유튜브·강의·마케팅 영상의 글로벌 버전 자동 제작 비용과 공수가 한 단계 더 낮아졌다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

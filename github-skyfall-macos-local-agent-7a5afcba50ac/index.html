@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/24] GitHub 트렌드: ‘Skyfall’ — Gemma 4와 Apple Core AI로 Mac 화면을 읽고 조작하는 로컬 퍼스트 컴퓨터 유즈 에이전트 — AiPaper 뉴스</title>
+  <meta name="description" content="Swift로 작성된 오픈소스 macOS 컴퓨터 유즈 에이전트 ‘PycKamil/skyfall’(v0.3.0 알파)이 일주일 만에 1,700개 이상 스타를 모으며 GitHub AI 에이전트 트렌딩 상위권에 올랐다. Apple Silicon과 macOS 27 이상에서 메뉴바에 상주하며, 단순 명령은 모델 없이 규칙으로, 복잡한 작업은 로컬 Gemma 4 E2B 모델과 macOS 접근성 트리로 처리한다. 화면·프롬프트·로그가 클라우드로 전혀 나가지 않고 실행 전 ‘미리보기 승인(Preview)’이 기본값이다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · GitHub 트렌드 · 2026-12-24 06:56 KST</div>
+    <h1>[12/24] GitHub 트렌드: ‘Skyfall’ — Gemma 4와 Apple Core AI로 Mac 화면을 읽고 조작하는 로컬 퍼스트 컴퓨터 유즈 에이전트</h1>
+  </header>
+  <article>
+<p><em>Swift로 작성된 오픈소스 macOS 컴퓨터 유즈 에이전트 ‘PycKamil/skyfall’(v0.3.0 알파)이 일주일 만에 1,700개 이상 스타를 모으며 GitHub AI 에이전트 트렌딩 상위권에 올랐다. Apple Silicon과 macOS 27 이상에서 메뉴바에 상주하며, 단순 명령은 모델 없이 규칙으로, 복잡한 작업은 로컬 Gemma 4 E2B 모델과 macOS 접근성 트리로 처리한다. 화면·프롬프트·로그가 클라우드로 전혀 나가지 않고 실행 전 ‘미리보기 승인(Preview)’이 기본값이다.</em></p>
+<p><strong>분류:</strong> GitHub 트렌드</p>
+<h2>한줄 요약</h2>
+<p>
+어제 지면에서 다룬 엔비디아의 격리 머신용 에이전트 NOCA에 이어, 오늘은 <strong>Mac 로컬 환경에서 클라우드 전송 없이 화면을 읽고 조작하는 오픈소스 에이전트</strong>가 급부상했다. Swift로 개발된 <strong>PycKamil/skyfall</strong>(v0.3.0 알파)이 최근 일주일 새 <strong>+1,718 스타</strong>를 기록하며 Upstar 주간 AI 에이전트 트렌딩 3위에 올랐다(<a href="https://skyfallmac.github.io/">Skyfall 공식 사이트, 12/22</a>, <a href="https://upstar.dev/t/ai-agents">Upstar, 12/23</a>).
+</p>
+<h2>어떻게 동작하나 — 클라우드 없이 4단계 실행</h2>
+<ul>
+<li><strong>규칙 우선 + 로컬 Gemma 4 E2B:</strong> 시스템 설정 열기 같은 단순 지시는 모델 호출 없이 경량 <strong>규칙(rules)</strong>으로 즉시 처리하고, 복합 요청만 Mac 내부에서 도는 Skyfall 전용 튜닝 <strong>Gemma 4 E2B</strong> 모델과 <strong>Apple Core AI</strong>로 넘긴다. 음성 입력도 Mac 안에서 로컬 전사된다.</li>
+<li><strong>접근성 트리 우선 탐색:</strong> 매번 무거운 스크린샷만 찍는 대신 <strong>macOS 접근성 트리(accessibility tree)</strong>로 UI 요소를 먼저 파악하고, 트리에 잡히지 않는 컨트롤일 때만 스크린샷을 보조로 사용한다.</li>
+<li><strong>기본값은 ‘Preview(미리보기)’:</strong> 실행 전 다음 클릭·입력 동작을 먼저 화면에 표시해 사용자가 확인하게 한다. 확신이 없을 때는 먼저 질문하며, Live 모드로 전환해야 연속 실행·재확인을 수행한다.</li>
+<li><strong>완전 오프라인 프라이버시:</strong> 화면 프레임·프롬프트·음성 전사·로그 모두 Mac 밖으로 전송되지 않으며, 모델 가중치 다운로드 시에만 인터넷이 필요하다(Apple Silicon·macOS 27 이상 필요).</li>
+</ul>
+<h2>실무 관점 시사점</h2>
+<ul>
+<li>클라우드 기반 컴퓨터 유즈 에이전트가 매번 스크린샷을 외부 서버로 보내는 보안·지연 한계를 안고 있는 반면, Skyfall은 <strong>‘접근성 트리 + 경량 온디바이스 모델(Gemma 4 E2B) + 기본 프리뷰 승인’</strong> 조합으로 개인 Mac 자동화의 현실적인 청사진을 보여준다. 아직 알파 단계지만, 로컬 퍼스트 데스크톱 에이전트 설계의 모범 답안에 가까운 흐름이다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

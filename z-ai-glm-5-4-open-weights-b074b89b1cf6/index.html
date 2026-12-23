@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/24] AI 모델: Z.ai ‘GLM-5.4’ 오픈 웨이트 공개 — 750B 파라미터를 두 번 돌리는 루프 트랜스포머와 연매출 10억 달러 MaaS 라이선스 게이트 — AiPaper 뉴스</title>
+  <meta name="description" content="Z.ai가 12월 23일 750B급 루프 트랜스포머 모델 ‘GLM-5.4’의 오픈 웨이트를 Hugging Face에 공개했다. MXFP8 양자화 기준 282개 샤드·780.24GB 규모로 100만 토큰 컨텍스트와 네이티브 비전을 지원한다. 파라미터를 키우는 대신 중간 28개 공유 레이어를 순전파 시 두 번 반복 실행하는 설계를 택했으며, SGLang·vLLM·Transformers 당일 지원과 함께 연매출 10억 달러 이상 MaaS 사업자 대상 별도 심사 조항을 달았다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 모델 · 2026-12-24 06:46 KST</div>
+    <h1>[12/24] AI 모델: Z.ai ‘GLM-5.4’ 오픈 웨이트 공개 — 750B 파라미터를 두 번 돌리는 루프 트랜스포머와 연매출 10억 달러 MaaS 라이선스 게이트</h1>
+  </header>
+  <article>
+<p><em>Z.ai가 12월 23일 750B급 루프 트랜스포머 모델 ‘GLM-5.4’의 오픈 웨이트를 Hugging Face에 공개했다. MXFP8 양자화 기준 282개 샤드·780.24GB 규모로 100만 토큰 컨텍스트와 네이티브 비전을 지원한다. 파라미터를 키우는 대신 중간 28개 공유 레이어를 순전파 시 두 번 반복 실행하는 설계를 택했으며, SGLang·vLLM·Transformers 당일 지원과 함께 연매출 10억 달러 이상 MaaS 사업자 대상 별도 심사 조항을 달았다.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+<strong>Z.ai</strong>가 12월 23일 차세대 플래그십 <strong>GLM-5.4</strong>의 오픈 웨이트를 Hugging Face에 공개했다(<a href="https://i10x.ai/news/z-ai-glm-5-4-open-weights-780-gb-loop-transformer-1b-maas-license">i10X News, 12/23</a>). MXFP8 양자화 기준 <strong>282개 safetensors 샤드, 총 780.24GB</strong> 크기이며 <strong>100만 토큰 컨텍스트</strong>와 네이티브 비전을 함께 제공한다.
+</p>
+<h2>핵심 설계: 파라미터 증설 대신 ‘레이어 루핑’</h2>
+<ul>
+<li><strong>Loop Transformer 구조:</strong> GLM-5.4는 기존 GLM-5의 750B 파라미터 풋프린트를 그대로 유지하면서, 순전파(forward pass) 과정에서 <strong>중간 28개 공유 레이어 블록을 두 번 반복 실행</strong>한다.</li>
+<li><strong>게이트 기반 점진적 업데이트(Gated Progressive Updates):</strong> 토큰별 독립 게이트가 각 루프 반복에서 잔차 스트림(residual stream)에 얼마나 쓸지를 조절한다. 첫 번째 패스는 활성값 폭주를 막기 위해 보수적으로 전역 맥락을 쌓고, 두 번째 패스에서 어려운 토큰에 게이트를 열어 정밀 추론을 수행한다.</li>
+<li><strong>효율 주장:</strong> Z.ai는 통제된 30B 동일 파라미터 실험에서 총 학습 연산량을 약 <strong>10%만 추가</strong>하고도 소프트웨어 엔지니어링·사이버보안·3D 모델링·물리 제어 등 긴 사슬 추론에서 2T~3T 파라미터급 성능에 근접했다고 밝혔다.</li>
+</ul>
+<h2>배포 생태계와 라이선스 조건</h2>
+<ul>
+<li><strong>당일 서빙 지원:</strong> 공개 당일부터 SGLang, vLLM, TokenSpeed, Hugging Face Transformers에 새 모델 클래스(<code>glm_loop</code> / <code>GlmLoopForConditionalGeneration</code>)가 바로 붙었고, OpenRouter 등 9개 호스팅 사업자에서 100만 토큰당 1.20달러대부터 API 이용이 가능하다.</li>
+<li><strong>10억 달러 MaaS 게이트:</strong> 일반 개발·자체 호스팅에는 개방적이지만, <strong>연매출 10억 달러를 넘는 모델 호스팅(MaaS) 사업자</strong>에는 별도 심사 조항을 걸어 대형 클라우드의 무임승차를 견제했다.</li>
+</ul>
+<h2>실무 관점 시사점</h2>
+<ul>
+<li>오픈 웨이트 진영이 ‘무작정 1T~2T로 키우기’에서 벗어나 <strong>고정 메모리 예산 안에서 연산 깊이를 반복(test-time / layer looping)해 추론력을 뽑아내는 방향</strong>으로 움직이고 있음을 보여주는 상징적 릴리스다. 다만 780GB 웨이트를 로컬에 올리려면 여전히 멀티 노드 GPU 클러스터가 필요해, 개인·소규모 팀은 호스팅 API로 먼저 검증하는 편이 현실적이다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
