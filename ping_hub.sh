@@ -1,8 +1,10 @@
 #!/usr/bin/env bash
 # Ping the WebSub hub after a publish so Inoreader gets today's items by push.
 # Usage: ./ping_hub.sh [M/D]   e.g. ./ping_hub.sh 10/22
-#   If a [M/D] tag is given, first waits (up to ~5 min) until the live plain RSS
-#   contains a "[M/D]" title and rel="hub"; then pings the hub for RSS + Atom.
+#   If a [M/D] tag is given, first waits (up to ~11 min, past GitHub Pages'
+#   max-age=600 CDN cache) until the live PLAIN RSS and Atom URLs (no ?nocache)
+#   contain a "[M/D]" title and rel="hub"; then waits briefly for edge
+#   propagation and pings the hub for RSS + Atom.
 # Exit 0 = hub accepted (HTTP 204); non-zero otherwise.
 set -euo pipefail
 HUB="https://pubsubhubbub.appspot.com/"
@@ -11,13 +13,17 @@ ATOM="https://codemwk.github.io/aipaper-newspaper/feeds/newspaper.xml"
 TAG="${1:-}"
 
 if [[ -n "$TAG" ]]; then
-  for i in $(seq 1 30); do
-    body=$(curl -fsS -H 'Cache-Control: no-cache' "$RSS?nocache=$(date +%s)" || true)
-    if grep -q "<title>\[$TAG\]" <<<"$body" && grep -q 'rel="hub"' <<<"$body"; then
-      echo "live RSS has [$TAG] + rel=hub (try $i)"; break
+  for i in $(seq 1 45); do
+    rss_body=$(curl -fsS "$RSS" || true)
+    atom_body=$(curl -fsS "$ATOM" || true)
+    if grep -q "<title>\[$TAG\]" <<<"$rss_body" && grep -q 'rel="hub"' <<<"$rss_body" \
+      && grep -q "<title>\[$TAG\]" <<<"$atom_body" && grep -q 'rel="hub"' <<<"$atom_body"; then
+      echo "live plain RSS + Atom have [$TAG] + rel=hub (try $i)"
+      sleep 15
+      break
     fi
-    [[ $i -eq 30 ]] && { echo "live RSS not updated with [$TAG] after ~5 min; not pinging" >&2; exit 2; }
-    sleep 10
+    [[ $i -eq 45 ]] && { echo "live plain RSS/Atom not updated with [$TAG] after ~11 min; not pinging" >&2; exit 2; }
+    sleep 15
   done
 fi
 
