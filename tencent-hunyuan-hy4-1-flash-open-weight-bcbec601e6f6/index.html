@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/25] AI 모델: 텐센트 훈위안 ‘Hy4.1 flash’ 오픈 웨이트 공개 — 220B MoE(활성 12B)·1M 컨텍스트·컴퓨터 유즈 74.9%, API 단가는 그대로 동결 — AiPaper 뉴스</title>
+  <meta name="description" content="텐센트 훈위안(Tencent Hunyuan)이 12월 24일(UTC) 멀티모달 MoE 모델 Hy4.1 flash의 오픈 웨이트(BF16·INT4·공식 AngelSlim GGUF)를 공개했다. 총 220B 파라미터 중 토큰당 12B만 활성화하며 100만(1M) 토큰 컨텍스트를 지원한다. 오피스 작업·프론트엔드 코드·컴퓨터 유즈(74.9% 성공률)에 초점을 맞추면서도 API 가격을 이전 세대 Hy4 flash와 동일한 입력 0.07달러·출력 0.281달러(100만 토큰당)로 유지했다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 모델 · 2026-12-25 06:46 KST</div>
+    <h1>[12/25] AI 모델: 텐센트 훈위안 ‘Hy4.1 flash’ 오픈 웨이트 공개 — 220B MoE(활성 12B)·1M 컨텍스트·컴퓨터 유즈 74.9%, API 단가는 그대로 동결</h1>
+  </header>
+  <article>
+<p><em>텐센트 훈위안(Tencent Hunyuan)이 12월 24일(UTC) 멀티모달 MoE 모델 Hy4.1 flash의 오픈 웨이트(BF16·INT4·공식 AngelSlim GGUF)를 공개했다. 총 220B 파라미터 중 토큰당 12B만 활성화하며 100만(1M) 토큰 컨텍스트를 지원한다. 오피스 작업·프론트엔드 코드·컴퓨터 유즈(74.9% 성공률)에 초점을 맞추면서도 API 가격을 이전 세대 Hy4 flash와 동일한 입력 0.07달러·출력 0.281달러(100만 토큰당)로 유지했다.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+<strong>텐센트 훈위안(Tencent Hunyuan)</strong>이 12월 24일(UTC) 경량·고속 멀티모달 MoE 모델 <strong>Hy4.1 flash</strong>를 오픈 웨이트로 풀었다(<a href="https://aimodeldb.com/news/2026-12-tencent-hy4-1-flash-open-weight">AI Model DB, 12/24</a>, <a href="https://finance.biggo.com/news/d3eab071-6df9-466e-aea4-34283dd3f848">BigGo Finance, 12/24</a>). 총 파라미터는 220B이지만 실제 추론 시 <strong>12B만 활성화</strong>하고 <strong>1M 컨텍스트</strong>를 지원하며, 글로벌 API 단가를 이전 세대 그대로 동결했다.
+</p>
+<h2>핵심 스펙과 배포 형태</h2>
+<ul>
+<li><strong>아키텍처 &amp; 포맷:</strong> 220B 총 파라미터 / 12B 활성 파라미터의 멀티모달 MoE 구조다. 단순 가중치 공개에 그치지 않고 <strong>BF16, INT4, 공식 AngelSlim GGUF</strong>까지 한 번에 배포해 로컬·온프레미스 추론 진입 장벽을 낮췄다.</li>
+<li><strong>실무 특화 영역:</strong> 범용 챗봇보다 <strong>오피스 생산성, 프론트엔드 코드 생성, 컴퓨터 유즈(화면 조작)</strong>에 무게를 실었다. 발표 기준 컴퓨터 유즈 태스크 성공률은 <strong>74.9%</strong>다.</li>
+<li><strong>가격 동결 전략:</strong> 글로벌 API 단가는 <strong>입력 $0.07 / 출력 $0.281(100만 토큰당)</strong>(중국 내 텐센트 클라우드 TokenHub 기준 입력 0.5위안 / 출력 2위안)으로 기존 Hy4 flash 가격표를 유지했다. OpenRouter와 파트너 플랫폼에서도 같은 가격 정책으로 제공된다.</li>
+</ul>
+<h2>왜 실무자에게 의미가 있나</h2>
+<ul>
+<li>최근 에이전트 워크플로는 ‘가장 비싼 플래그십 모델 하나’로 모든 턴을 처리하기보다, <strong>1M 긴 컨텍스트를 싸고 빠르게 훑으며 화면 조작·프론트엔드 초안·서브에이전트 호출을 맡길 고속 모델</strong>의 가성비가 전체 운영비를 결정한다.</li>
+<li>12B 활성 규모에 공식 INT4·GGUF까지 얹어 나온 Hy4.1 flash는 어제 다룬 <strong>Z.ai GLM-5.4(750B)</strong> 같은 초대형 오픈 모델과는 정반대 축에서 ‘저비용 대량 에이전트 실행용 워커 모델’ 경쟁을 한층 치열하게 만든다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

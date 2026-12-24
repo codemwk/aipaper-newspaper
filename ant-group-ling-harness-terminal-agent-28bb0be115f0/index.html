@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/25] GitHub 트렌드: 앤트그룹(inclusionAI) ‘Ling-Harness’ 오픈소스 공개 — 프롬프트 훈계 대신 ‘결정론적 코드’로 장기 코딩 세션을 지키는 터미널 하네스 — AiPaper 뉴스</title>
+  <meta name="description" content="앤트그룹 산하 AI 연구 조직 inclusionAI가 12월 24일 수 시간씩 돌아가는 장기 코딩 작업용 터미널 에이전트 하네스 ‘Ling-Harness’를 MIT 라이선스로 공개했다. 모델에게 “실수하지 말라”고 프롬프트로 부탁하는 대신, 퇴화 출력(degenerate output) 자동 정제·도구 호출 프레임 재구성, 충실한 컨텍스트 압축(faithful compaction), 병렬 서브에이전트와 독립 검증을 하네스의 결정론적 코드 로직으로 강제한다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · GitHub 트렌드 · 2026-12-25 06:52 KST</div>
+    <h1>[12/25] GitHub 트렌드: 앤트그룹(inclusionAI) ‘Ling-Harness’ 오픈소스 공개 — 프롬프트 훈계 대신 ‘결정론적 코드’로 장기 코딩 세션을 지키는 터미널 하네스</h1>
+  </header>
+  <article>
+<p><em>앤트그룹 산하 AI 연구 조직 inclusionAI가 12월 24일 수 시간씩 돌아가는 장기 코딩 작업용 터미널 에이전트 하네스 ‘Ling-Harness’를 MIT 라이선스로 공개했다. 모델에게 “실수하지 말라”고 프롬프트로 부탁하는 대신, 퇴화 출력(degenerate output) 자동 정제·도구 호출 프레임 재구성, 충실한 컨텍스트 압축(faithful compaction), 병렬 서브에이전트와 독립 검증을 하네스의 결정론적 코드 로직으로 강제한다.</em></p>
+<p><strong>분류:</strong> GitHub 트렌드</p>
+<h2>한줄 요약</h2>
+<p>
+지난번 저장하신 <strong>ECC·OpenHarness·orca 등 에이전트 하네스</strong> 흐름과 맞닿아 있는 신작이다. 앤트그룹(Ant Group)의 AI 연구 조직 <strong>inclusionAI</strong>가 12월 24일 장기 코딩 작업을 겨냥한 오픈소스 터미널 에이전트 <strong>Ling-Harness</strong>(MIT 라이선스)를 공개했다(<a href="https://imasters.com/tecnologia/ant-group-opens-ling-harness-terminal-coding-agent">iMasters, 12/24</a>).
+</p>
+<h2>기존 코딩 에이전트와 무엇이 다른가</h2>
+<ul>
+<li><strong>대화형(interactive)이 아닌 장기 자율 실행 타깃:</strong> Claude Code·Cursor 에이전트 모드·Aider 같은 도구가 개발자와 주거니 받거니 하는 짧은 호흡에 맞춰 설계됐다면, Ling-Harness는 <strong>수십 개 파일에 걸쳐 몇 시간 동안 수차례 컨텍스트 압축을 거치는 장기 작업</strong>에서 목표를 잃지 않는 데 초점을 맞췄다.</li>
+<li><strong>프롬프트 규율 → 결정론적 코드 규율:</strong> 핵심 철학은 “모델이 지시를 잘 따르길 기대하지 말고, 하네스 코드가 강제하라”는 것이다.</li>
+<li><strong>퇴화 출력(Degenerate Output) 자동 감지·복구:</strong> 긴 세션에서 모델이 무한 루프에 빠지거나 깨진 반복 텍스트를 뱉을 때, 결과를 그대로 넘기지 않고 하네스가 출력을 정제한 뒤 <strong>도구 호출 프레임을 결정론적으로 재구성해 재시도</strong>하고 부분 복구 성공 여부까지 검증한다.</li>
+<li><strong>충실한 압축(Faithful Compaction) + 독립 검증:</strong> 컨텍스트가 꽉 차 압축할 때 원래 목표와 핵심 상태를 잃지 않도록 구조화된 압축을 적용하고, 병렬 서브에이전트 실행 뒤 별도 독립 검증 단계를 붙였다.</li>
+</ul>
+<h2>도입 전 확인할 점</h2>
+<ul>
+<li>다만 공개 버전에는 <strong>내장 샌드박스(built-in sandbox)가 포함돼 있지 않다.</strong> 수 시간씩 자율 실행되는 터미널 에이전트를 로컬 머신에서 바로 돌릴 때는 Docker 컨테이너나 별도 격리 VM 위에 얹어 쓰는 것이 안전하다. 모델 자체보다 <strong>하네스 엔지니어링이 에이전트 완주율을 가른다</strong>는 2026년 말 업계 합의를 잘 보여주는 레퍼런스다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
