@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/26] GitHub 트렌드: strands-agents/harness-sdk v0.7.2 — TypeScript·Python·Rust 멀티언어 에이전트 하네스에 동시성 상한·빈 툴콜 재시도·Ollama 연동 추가 — AiPaper 뉴스</title>
+  <meta name="description" content="오픈소스 에이전트 하네스 프로젝트 strands-agents/harness-sdk가 12월 24일 harness-cli v0.7.2(TypeScript v1.30.0·Python v1.71.0 병행)를 배포했다. 화려한 데모 기능 대신 실제 프로덕션에서 에이전트가 자주 멈추는 지점인 그래프 동시 실행 상한(max_concurrency), 모델이 빈 툴콜 응답을 돌려줄 때의 자동 재시도 전략, Rust 하네스의 Ollama·LiteLLM 모델 문자열 지원, HTTP 기반 결정 모델(HttpDecisionModel)을 보강한 실무형 릴리스다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · GitHub 트렌드 · 2026-12-26 06:53 KST</div>
+    <h1>[12/26] GitHub 트렌드: strands-agents/harness-sdk v0.7.2 — TypeScript·Python·Rust 멀티언어 에이전트 하네스에 동시성 상한·빈 툴콜 재시도·Ollama 연동 추가</h1>
+  </header>
+  <article>
+<p><em>오픈소스 에이전트 하네스 프로젝트 strands-agents/harness-sdk가 12월 24일 harness-cli v0.7.2(TypeScript v1.30.0·Python v1.71.0 병행)를 배포했다. 화려한 데모 기능 대신 실제 프로덕션에서 에이전트가 자주 멈추는 지점인 그래프 동시 실행 상한(max_concurrency), 모델이 빈 툴콜 응답을 돌려줄 때의 자동 재시도 전략, Rust 하네스의 Ollama·LiteLLM 모델 문자열 지원, HTTP 기반 결정 모델(HttpDecisionModel)을 보강한 실무형 릴리스다.</em></p>
+<p><strong>분류:</strong> GitHub 트렌드</p>
+<h2>한줄 요약</h2>
+<p>
+멀티언어 오픈소스 에이전트 런타임 <strong><code>strands-agents/harness-sdk</code></strong>가 <strong><code>harness-cli/v0.7.2</code></strong>를 공개했다(<a href="https://newreleases.io/project/github/strands-agents/harness-sdk/release/harness-cli%2Fv0.7.2">GitHub Release, 12/24</a>). TypeScript·Python·Rust 3개 언어 SDK에 걸쳐 실무 운영 중 빈번한 에이전트 실패 패턴을 잡는 기능들이 집중 반영됐다.
+</p>
+<h2>실무에서 바로 체감되는 4가지 보강</h2>
+<ul>
+<li><strong>Python 그래프 동시성 상한(<code>max_concurrency</code>):</strong> TypeScript SDK에 있던 동시 실행 제한을 Python 그래프 실행기에도 이식했다. 멀티에이전트 병렬 실행 시 API 레이트 리밋이나 메모리 폭주를 막는 기본 안전장치다.</li>
+<li><strong>빈 툴콜 응답 자동 재시도(TS·Rust):</strong> LLM이 도구를 호출해야 할 타이밍에 간헐적으로 빈 응답을 반환해 파이프라인 전체가 끊기는 현상을 재시도 전략(retry strategy) 안으로 편입했다.</li>
+<li><strong>Rust 하네스의 <code>ollama/</code>·<code>litellm/</code> 지원:</strong> 가벼운 Rust 바이너리 하네스에서도 로컬 Ollama 모델이나 LiteLLM 게이트웨이 뒤의 다양한 모델을 문자열 접두사만으로 바로 갈아 끼울 수 있게 됐다.</li>
+<li><strong><code>HttpDecisionModel</code> + 신규 모델 반영:</strong> 분기 판단만 담당하는 HTTP 결정 모델 인터페이스를 추가하고, 구글 <code>gemini-helium</code> 같은 최신 경량 서브에이전트 모델 정보를 기본 메타데이터에 넣었다.</li>
+</ul>
+<h2>왜 눈여겨볼 만한가</h2>
+<ul>
+<li>2026년 하반기 GitHub 에이전트 생태계의 중심이 ‘새 프레임워크 만들기’에서 <strong>“동시성 제어·빈 응답 복구·로컬/클라우드 라우팅을 언어별로 일관되게 제공하는 하네스 인프라”</strong>로 이동했음을 잘 보여준다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/26] 새로운 시각: 학습 없이 LLM이 가중치 2만 개를 직접 ‘코딩’ — 경사하강법 0% 미로를 19달러에 100% 푼 MBZUAI ‘Looped Weight-Space Programming’ — AiPaper 뉴스</title>
+  <meta name="description" content="MBZUAI 연구진이 경사하강법(gradient descent) 학습을 아예 건너뛰고, Claude Opus 5.5가 소형 루프 트랜스포머의 가중치 행렬 19,936개를 직접 손으로 설계해 써넣는 ‘Looped Weight-Space Programming’과 오픈소스 코드를 공개했다. Claude가 직접 30×30 미로(Maze-Hard)를 풀면 74%를 틀렸지만, Claude가 19달러어치 토큰으로 가중치를 직접 작성한 소형 트랜스포머는 100×100 미로와 스도쿠·20원판 하노이탑(200만 회 이상 루프)까지 9개 벤치마크를 모두 100% 무오류로 풀었다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 새로운 시각 · 2026-12-26 06:56 KST</div>
+    <h1>[12/26] 새로운 시각: 학습 없이 LLM이 가중치 2만 개를 직접 ‘코딩’ — 경사하강법 0% 미로를 19달러에 100% 푼 MBZUAI ‘Looped Weight-Space Programming’</h1>
+  </header>
+  <article>
+<p><em>MBZUAI 연구진이 경사하강법(gradient descent) 학습을 아예 건너뛰고, Claude Opus 5.5가 소형 루프 트랜스포머의 가중치 행렬 19,936개를 직접 손으로 설계해 써넣는 ‘Looped Weight-Space Programming’과 오픈소스 코드를 공개했다. Claude가 직접 30×30 미로(Maze-Hard)를 풀면 74%를 틀렸지만, Claude가 19달러어치 토큰으로 가중치를 직접 작성한 소형 트랜스포머는 100×100 미로와 스도쿠·20원판 하노이탑(200만 회 이상 루프)까지 9개 벤치마크를 모두 100% 무오류로 풀었다.</em></p>
+<p><strong>분류:</strong> 새로운 시각</p>
+<h2>한줄 요약</h2>
+<p>
+딥러닝 모델은 데이터와 경사하강법으로 ‘학습’한다는 고정관념을 뒤집은 연구다. <strong>MBZUAI</strong> 연구진이 LLM(Claude Opus 5.5)에게 소형 루프 트랜스포머의 <strong>가중치 행렬 자체를 직접 프로그래밍</strong>하게 해 미로·스도쿠·하노이탑 등 9개 장기 추론 벤치마크를 <strong>100% 해결</strong>하는 방법론과 오픈소스 가중치를 공개했다(<a href="https://mbzuai-oryx.github.io/LoopedWSP/">LoopedWSP 프로젝트</a>, <a href="https://ifai.io/en/news/category/research">IFAI Research, 12/25</a>).
+</p>
+<h2>“직접 풀면 74% 실패, 가중치를 짜면 100% 성공”</h2>
+<ul>
+<li><strong>학습이 아니라 ‘행렬 컴파일’:</strong> 연구진은 30×30 고난도 미로(Maze-Hard)를 Claude Opus 5.5에게 직접 풀게 했더니 26%만 맞히고 74%를 실패했다. 그런데 “미로를 직접 풀지 말고, 미로를 푸는 소형 루프 트랜스포머의 가중치를 직접 작성하라”고 지시하자, Claude는 학습 데이터 없이 <strong>19,936개 가중치를 약 19달러 비용으로 직접 써넣었다</strong>.</li>
+<li><strong>극한의 압축과 무한 반복:</strong> 이 모델은 같은 구조에 경사하강법을 돌렸을 때 0%에 그친 Maze-Hard는 물론, 100×100 미로까지 100% 풀었다. 가중치 상한을 1,000개로 묶자 <strong>단 928개 가중치</strong>(기존 LDT·EBR 모델 대비 1,900배 작음)로도 100%를 달성했다.</li>
+<li><strong>200만 번 루프에도 오차 제로:</strong> 비밀은 ‘루프(Loop)’다. 한 스텝짜리 알고리즘을 작은 블록에 정확히 심어 두고 필요한 만큼 반복 실행하므로, 20개 원판 하노이탑에서 <strong>200만 회 이상 루프</strong>를 돌고도 단 한 번의 실수 없이 끝까지 완주했다. 9개 벤치마크 작성 비용은 과제당 1회 <strong>1~37달러</strong>였다.</li>
+</ul>
+<h2>왜 완전히 새로운 시각인가</h2>
+<ul>
+<li>그동안 LLM의 장기 추론 한계를 풀기 위해 거대한 추론 토큰(test-time compute)을 태우거나 수십만 달러짜리 강화학습을 돌렸다. 이 연구는 <strong>“알고리즘 구조가 명확한 문제는 LLM이 매번 답을 추론하는 대신, 초소형 신경망 가중치를 한 번 컴파일해 실행기로 배포”</strong>할 수 있음을 보여준다. 추론 비용과 정확도의 트레이드오프를 근본적으로 다시 생각하게 만드는 접근이다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/26] 디자인 / UI·UX: 구글 A2UI 실험 확장 공개 — 타이핑 도중 네이티브 UI 실시간 조립, 결정 모델 분리로 입력 토큰 12배 절감 — AiPaper 뉴스</title>
+  <meta name="description" content="구글이 오픈 에이전트 UI 프로토콜 A2UI의 실험 패키지(a2ui-agent-experimental)를 공개했다(12/21 발표·12/25 보도). 사용자가 ‘일정 잡아줘’를 끝까지 치기도 전에 호스트 앱의 네이티브 컴포넌트로 폼을 조립해 띄워 주는 구조다. 핵심은 레이아웃·화면 선택을 경량 결정 모델(decision model)에 맡기고 언어 모델은 본문만 쓰도록 분리한 점으로, 16개 구조화 화면 테스트에서 A2UI Express와 같은 93.8% 통과율을 유지하면서 입력 토큰을 12배 줄였다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 디자인 / UI·UX · 2026-12-26 06:46 KST</div>
+    <h1>[12/26] 디자인 / UI·UX: 구글 A2UI 실험 확장 공개 — 타이핑 도중 네이티브 UI 실시간 조립, 결정 모델 분리로 입력 토큰 12배 절감</h1>
+  </header>
+  <article>
+<p><em>구글이 오픈 에이전트 UI 프로토콜 A2UI의 실험 패키지(a2ui-agent-experimental)를 공개했다(12/21 발표·12/25 보도). 사용자가 ‘일정 잡아줘’를 끝까지 치기도 전에 호스트 앱의 네이티브 컴포넌트로 폼을 조립해 띄워 주는 구조다. 핵심은 레이아웃·화면 선택을 경량 결정 모델(decision model)에 맡기고 언어 모델은 본문만 쓰도록 분리한 점으로, 16개 구조화 화면 테스트에서 A2UI Express와 같은 93.8% 통과율을 유지하면서 입력 토큰을 12배 줄였다.</em></p>
+<p><strong>분류:</strong> 디자인 / UI·UX</p>
+<h2>한줄 요약</h2>
+<p>
+구글이 에이전트용 오픈 UI 프로토콜 <strong>A2UI</strong>의 실험 확장 패키지(<code>a2ui-agent-experimental</code>)를 선보였다(<a href="https://maisfps.com/google-shows-ai-building-an-interface-while-you-type-how-the-new-a2ui-extension-works/">Mais FPS, 12/25</a>). 사용자가 문장을 끝까지 입력하기도 전에 호스트 앱에 미리 등록된 네이티브 컴포넌트로 화면을 실시간 조립(Typeahead)해 보여주며, 16개 화면 테스트에서 <strong>입력 토큰을 12배 절감</strong>했다.
+</p>
+<h2>어떻게 토큰을 12배 줄이고 속도를 잡았나</h2>
+<ul>
+<li><strong>결정(Choice)과 문장(Content)의 분리:</strong> 기존 생성형 UI 방식은 거대 언어 모델에게 컴포넌트 스키마 전체를 프롬프트로 넘기고 매번 레이아웃 JSON을 처음부터 쓰게 해 토큰 소모와 지연이 컸다. 새 확장은 <strong>경량 결정 모델</strong>이 “화면을 띄울지, 어떤 템플릿을 쓸지, 각 데이터를 어느 슬롯에 넣을지”만 등록된 선택지 중에서 고르고, 본문 문장만 LLM이 채운다.</li>
+<li><strong>벤치마크 수치(구글 자체 테스트):</strong> 16개 구조화 화면 테스트에서 결정 포맷은 <strong>93.8% 통과율</strong>로 기존 A2UI Express와 동률을 기록하면서도 입력 토큰을 12배 덜 썼다. 약 5개 결정을 묶은 30개 배치 테스트에서 중앙값 지연 시간은 <strong>Jev 113ms, Gemini Decision 2 317ms</strong>였다. 확신도(confidence)가 낮으면 자동으로 A2UI Express나 일반 텍스트 응답으로 폴백한다.</li>
+</ul>
+<h2>디자인·제품 실무 관점의 시사점</h2>
+<ul>
+<li><strong>“매번 새 UI를 발명”하는 시대의 종료:</strong> 프로덕트 디자이너 입장에서 가장 큰 장점은 <strong>일관성</strong>이다. 모델이 답변마다 디자인 시스템을 즉흥적으로 깨뜨리는 대신, 팀이 정의한 재사용 컴포넌트 라이브러리 안에서 에이전트가 ‘선택’만 하게 만든다.</li>
+<li>다만 발표된 수치는 구글 자체 테스트이며, 113ms·317ms도 전체 화면 렌더링이 아닌 결정 배치 지연 시간이다. 실제 앱에서는 오작동 방지 가드레일과 폴백 UX 설계가 여전히 디자이너의 몫으로 남는다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

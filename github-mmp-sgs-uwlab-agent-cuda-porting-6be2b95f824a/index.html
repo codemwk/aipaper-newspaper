@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/26] GitHub 트렌드: Erwin Coumans ‘mmp_sgs_uwlab’ — 코딩 에이전트가 물리·RL 스택을 단일 CUDA 바이너리로 포팅, 학습 시간 124시간→18.7분(398배 단축) — AiPaper 뉴스</title>
+  <meta name="description" content="물리 엔진 Bullet 창시자 Erwin Coumans가 코딩 에이전트를 활용해 로봇 강화학습(RL) 스택을 단일 C++/CUDA 바이너리로 재작성하는 오픈소스 워크플로 mmp_sgs_uwlab을 공개했다(12/25). 작업 정의와 평가는 기존 Isaac Lab·UW Lab을 그대로 쓰면서, 학습 루프만 Bullet 4 기반 융합 바이너리로 옮겨 UR7e 로봇팔의 M16 너트 체결 학습을 L40S GPU 4장 124시간에서 RTX 5090 1장 18.7분으로 398배 단축했다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · GitHub 트렌드 · 2026-12-26 06:54 KST</div>
+    <h1>[12/26] GitHub 트렌드: Erwin Coumans ‘mmp_sgs_uwlab’ — 코딩 에이전트가 물리·RL 스택을 단일 CUDA 바이너리로 포팅, 학습 시간 124시간→18.7분(398배 단축)</h1>
+  </header>
+  <article>
+<p><em>물리 엔진 Bullet 창시자 Erwin Coumans가 코딩 에이전트를 활용해 로봇 강화학습(RL) 스택을 단일 C++/CUDA 바이너리로 재작성하는 오픈소스 워크플로 mmp_sgs_uwlab을 공개했다(12/25). 작업 정의와 평가는 기존 Isaac Lab·UW Lab을 그대로 쓰면서, 학습 루프만 Bullet 4 기반 융합 바이너리로 옮겨 UR7e 로봇팔의 M16 너트 체결 학습을 L40S GPU 4장 124시간에서 RTX 5090 1장 18.7분으로 398배 단축했다.</em></p>
+<p><strong>분류:</strong> GitHub 트렌드</p>
+<h2>한줄 요약</h2>
+<p>
+오픈소스 물리 엔진 Bullet 개발자 <strong>Erwin Coumans</strong>가 코딩 에이전트로 로봇 강화학습(RL) 파이프라인을 자동 최적화하는 워크플로 <strong><code>mmp_sgs_uwlab</code></strong>을 공개했다(<a href="https://news.fyniks.co/pulse/robotics/">Fyniks Robotics, 12/25</a>).
+</p>
+<h2>‘코딩 에이전트 컴파일러’가 만든 398배 속도 향상</h2>
+<ul>
+<li><strong>핵심 아이디어:</strong> 연구자들은 작업 정의와 평가에 익숙한 <strong>Isaac Lab·UW Lab</strong> 환경을 그대로 유지한다. 대신 코딩 에이전트가 그 안의 물리 시뮬레이션·보상 함수·PPO 학습 루프를 <strong>Bullet 4 기반의 단일 융합(fused) C++/CUDA 바이너리</strong>로 포팅해 학습만 초고속으로 돌린다.</li>
+<li><strong>실측 결과:</strong> UR7e 로봇팔이 M16 너트를 집어 볼트에 체결하는 정밀 작업에서 시뮬레이션 처리량이 초당 1만~1.2만 스텝에서 <strong>33만~169만 스텝</strong>으로 뛰었다. 전체 학습 시간은 <strong>L40S GPU 4장 124시간 → RTX 5090 1장 18.7분(약 398배 단축)</strong>으로 줄었다.</li>
+<li><strong>원본 환경으로 그대로 전이:</strong> 빠르게 학습한 정책을 수정하지 않은 원본 UW Lab으로 다시 옮겨(zero-shot transfer) 평가하자 평균 성공률 <strong>90.6%</strong>(노이즈 환경 <strong>93.3%</strong>)를 기록했다.</li>
+</ul>
+<h2>개발·자동화 관점의 시사점</h2>
+<ul>
+<li>코딩 에이전트의 가장 강력한 쓰임새가 단순 웹 앱 찍어내기를 넘어 <strong>“사람이 읽기 쉬운 파이썬 정의를 성능 극한 C++/CUDA 코드로 번역하고, 원본 평가 환경으로 수치 검증하는 루프”</strong>임을 보여준 사례다. 퀀트 백테스터나 고빈도 시뮬레이터 최적화에도 그대로 통하는 패턴이다.</li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
