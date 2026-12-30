@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[12/31] GitHub 트렌드: ‘Demiurge’ — AI 에이전트가 MCP로 다른 모델의 내부를 끄고 켜며 답변 이유 조사 — AiPaper 뉴스</title>
+  <meta name="description" content="Demiurge는 AI 에이전트가 실행 중인 언어 모델의 내부 구성 요소를 조사하도록 연결하는 오픈소스 도구다. 모델 파일 자체를 수정하지 않고 특정 부분의 영향을 실험한다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · GitHub 트렌드 · 2026-12-31 07:11 KST</div>
+    <h1>[12/31] GitHub 트렌드: ‘Demiurge’ — AI 에이전트가 MCP로 다른 모델의 내부를 끄고 켜며 답변 이유 조사</h1>
+  </header>
+  <article>
+<p><em>Demiurge는 AI 에이전트가 실행 중인 언어 모델의 내부 구성 요소를 조사하도록 연결하는 오픈소스 도구다. 모델 파일 자체를 수정하지 않고 특정 부분의 영향을 실험한다.</em></p>
+<p><strong>분류:</strong> GitHub 트렌드</p>
+<h2>한줄 요약</h2>
+<p>
+12월 29일 GitHub에 공개된 <strong>Demiurge</strong>는 AI 에이전트에게 다른 AI의 내부를 살펴볼 실험 도구를 제공한다. 에이전트는 MCP로 연결해 350억 개 매개변수 규모의 Qwen4 모델이 왜 특정 단어를 골랐는지 조사한다. 라이선스는 MIT다(<a href="https://github.com/Aero-by-AI/demiurge">GitHub</a>).
+</p>
+<h2>작동 방식</h2>
+<ul>
+<li><strong>후보 찾기:</strong> 모델이 다음에 어떤 단어를 고려하는지 확인하고, 두 단어 사이에서 어느 쪽을 지지한 어텐션 헤드와 전문가가 있는지 찾는다.</li>
+<li><strong>제거 실험:</strong> 의심되는 부분을 끄고 모델의 판단을 다시 확인한다. 무작위로 고른 다른 부분도 같은 방식으로 꺼서 결과를 비교한다.</li>
+<li><strong>복구와 실행:</strong> 원래 모델 파일은 읽기만 한다. 전용 C++ 추론 엔진은 SSD에서 모델을 직접 읽으며, 개발자는 GPU 없이 메모리 1GB 환경에서도 실행했다고 설명한다. 에이전트 대신 사람이 대화 중에 직접 구성 요소를 조절할 수도 있다.</li>
+</ul>
+<h2>의미</h2>
+<p>
+보통 AI에게 답변의 이유를 물으면 AI가 그럴듯한 설명을 글로 만들어 준다. Demiurge는 <strong>내부 구성 요소를 실제로 바꿔 보며 가설을 시험</strong>하게 한다. 저장소에 실린 예시에서도 의심 부분을 끈 뒤 답변 성향은 약해졌지만 최종 단어는 바뀌지 않았다고 밝혀, 원인 하나로 단정하지 않는다. 현재는 특정 Qwen4 모델에 맞춘 도구다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

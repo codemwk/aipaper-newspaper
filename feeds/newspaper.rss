@@ -7,8 +7,309 @@
 <language>ko</language>
 <atom:link href="https://codemwk.github.io/aipaper-newspaper/feeds/newspaper.rss" rel="self" type="application/rss+xml"/>
 <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-<lastBuildDate>Tue, 29 Dec 2026 22:15:18 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 22:12:07 +0000</lastBuildDate>
 <managingEditor>AiPaper 뉴스</managingEditor>
+<item>
+<title>[12/31] AI 트레이딩: TradingView AI Copilot·MCP, 백테스트한 전략을 실시간 가격으로 모의매매</title>
+<link>https://codemwk.github.io/aipaper-newspaper/tradingview-ai-copilot-mcp-paper-trading-b934020fbae2/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/tradingview-ai-copilot-mcp-paper-trading-b934020fbae2</guid>
+<pubDate>Wed, 30 Dec 2026 22:11:55 +0000</pubDate>
+<category>AI 트레이딩</category>
+<description>TradingView가 AI Copilot과 공식 MCP에 모의매매 기능을 추가했다. 가상 자금으로 전략을 실행하고, 주문 전에는 사용자의 확인을 받는다.</description>
+<content:encoded><![CDATA[<p><em>TradingView가 AI Copilot과 공식 MCP에 모의매매 기능을 추가했다. 가상 자금으로 전략을 실행하고, 주문 전에는 사용자의 확인을 받는다.</em></p>
+<p><strong>분류:</strong> AI 트레이딩</p>
+<h2>한줄 요약</h2>
+<p>
+지난번 저장하신 <strong>MT5·TradingView MCP 도구</strong>와 이어지는 소식이다. <strong>TradingView</strong>가 12월 30일 AI Copilot과 TradingView MCP에서 모의매매를 할 수 있게 했다. 차트 옆 채팅이나 Claude, ChatGPT 같은 외부 AI 비서로 실시간 시장 가격을 이용해 가상 자금을 운용한다(<a href="https://www.tradingview.com/blog/en/ai-copilot-mcp-paper-trading-64062/">TradingView 공식 발표</a>).
+</p>
+<h2>주요 변화</h2>
+<ul>
+<li><strong>전략별 모의 계좌:</strong> 잔액, 레버리지, 수수료를 정해 전략마다 계좌를 만든다. AI는 전략 신호에 따라 손절가와 목표가를 붙여 주문하고, 포지션 일부 또는 전부를 청산한다.</li>
+<li><strong>성과 비교:</strong> 체결된 모의매매의 승률과 손익비를 백테스트 결과와 비교한다. 손절가가 없는 포지션을 찾아 손절을 설정하는 것도 가능하다.</li>
+<li><strong>주문 전 확인:</strong> AI가 계좌, 종목, 매수·매도 방향, 수량, 주문 유형, 가격을 알려주고 승인을 기다린다. 확인하면 별도 미리보기 없이 주문이 전송된다.</li>
+<li><strong>제한:</strong> 증권사 계좌에는 연결되지 않는다. 정기 실행을 예약하지 않으면 사용자가 요청할 때만 전략을 확인한다. MCP 호출은 일일 한도에 포함되며, TradingView는 MCP를 개인용으로 한정하고 자동매매 용도를 허용하지 않는다고 밝혔다.</li>
+</ul>
+<h2>의미</h2>
+<p>
+11월에 추가된 Pine Script 작성과 백테스트에 이어, <strong>전략을 만든 뒤 현재 시장에서 확인하는 과정</strong>까지 한 대화에 들어왔다. 주문 직전에 전체 내용을 다시 보여주는 방식은 실제 계좌에 연결된 다른 트레이딩 MCP에서도 참고할 만하다. 여러 전략을 매일 확인하면 호출이 늘어나므로 사용 한도를 살펴봐야 한다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/31] AI 트레이딩: 영국 FCA — 성인 8명 중 1명, 건별 승인 없이 AI에 투자 맡기겠다고 응답</title>
+<link>https://codemwk.github.io/aipaper-newspaper/uk-fca-ai-agent-investing-permissions-597b5e5fc4e8/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/uk-fca-ai-agent-investing-permissions-597b5e5fc4e8</guid>
+<pubDate>Wed, 30 Dec 2026 22:11:54 +0000</pubDate>
+<category>AI 트레이딩</category>
+<description>영국 금융행위감독청이 AI 에이전트에 금융 업무를 맡기기 전 접근 권한과 한도를 확인하라고 경고했다. AI 투자로 손실이 났을 때 보호 여부를 모른다는 응답도 나왔다.</description>
+<content:encoded><![CDATA[<p><em>영국 금융행위감독청이 AI 에이전트에 금융 업무를 맡기기 전 접근 권한과 한도를 확인하라고 경고했다. AI 투자로 손실이 났을 때 보호 여부를 모른다는 응답도 나왔다.</em></p>
+<p><strong>분류:</strong> AI 트레이딩</p>
+<h2>한줄 요약</h2>
+<p>
+영국 금융행위감독청(<strong>FCA</strong>)이 12월 29일 개인용 AI 에이전트에 관한 조사 결과를 발표하고 금융 권한 관리에 주의하라고 경고했다. 투자할 돈 100파운드가 있다고 가정했을 때, 영국 성인의 8명 중 1명(12%)은 거래마다 승인하지 않아도 AI가 투자하게 할 수 있다고 답했다(<a href="https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf/printable/print">FCA</a>).
+</p>
+<h2>조사 결과와 권고</h2>
+<ul>
+<li><strong>허용 범위:</strong> 8%는 미리 정한 한도 안에서, 4%는 사전 한도나 승인 없이도 AI의 투자를 허용하겠다고 했다.</li>
+<li><strong>이용 현황:</strong> 개인용 AI 에이전트를 써본 사람은 전체 성인의 16%, 18~24세의 30%였다. 계좌 간 송금은 응답자의 50%가 AI에 맡기기 꺼렸다.</li>
+<li><strong>보호에 대한 인식:</strong> AI 투자로 손실이 나면 아무런 보호도 없을 것이라고 본 사람은 32%, 어떤 보호가 적용되는지 모르는 사람은 18%였다.</li>
+<li><strong>권고:</strong> 은행 비밀번호와 로그인 정보를 AI에 절대 공유하지 말 것, 재확인 없이 실행할 수 있는 행동을 파악할 것, 접근을 중단하는 방법을 알아둘 것, 금융회사에 AI 접속 허용 여부와 보호 내용을 확인할 것을 권했다.</li>
+</ul>
+<p>
+조사는 Attest가 12월에 영국 성인 667명을 대상으로 진행했다.
+</p>
+<h2>의미</h2>
+<p>
+같은 주에 여러 차트·거래 도구가 AI에 주문 기능을 열고 있다. FCA는 <strong>AI에게 도움을 요청하는 것과 AI에게 행동할 권한을 주는 것</strong>을 구분했다. 표본이 667명이고 100파운드를 가정한 질문이므로 큰 금액을 맡길 의향으로 일반화할 수는 없다. 자동매매를 운영하는 개인에게도 조회 권한과 주문 권한을 분리하고, 브로커가 에이전트 연결을 허용하는지 확인하라는 실질적인 점검 항목을 준다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/31] 디자인 / UI·UX: ‘unslop-ui’ — AI가 만든 화면의 흔한 버릇 50가지를 점검하고 고치는 에이전트 스킬</title>
+<link>https://codemwk.github.io/aipaper-newspaper/unslop-ui-50-checks-agent-design-7039576d3194/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/unslop-ui-50-checks-agent-design-7039576d3194</guid>
+<pubDate>Wed, 30 Dec 2026 22:11:53 +0000</pubDate>
+<category>디자인 / UI·UX</category>
+<description>MIT 라이선스의 unslop-ui는 코딩 에이전트가 실제 화면을 열어 디자인 문제를 측정하고 수정하게 한다. 점검 항목마다 수정 방법과 그대로 둘 예외를 함께 제시한다.</description>
+<content:encoded><![CDATA[<p><em>MIT 라이선스의 unslop-ui는 코딩 에이전트가 실제 화면을 열어 디자인 문제를 측정하고 수정하게 한다. 점검 항목마다 수정 방법과 그대로 둘 예외를 함께 제시한다.</em></p>
+<p><strong>분류:</strong> 디자인 / UI·UX</p>
+<h2>한줄 요약</h2>
+<p>
+지난번 저장하신 <strong>impeccable</strong>과 이어지는 소식이다. 12월 30일 새벽(KST) GitHub에 공개된 <strong>unslop-ui</strong>는 AI가 만든 인터페이스에서 자주 보이는 50가지 문제를 찾아 고치는 에이전트 스킬이다. Claude Code, Cursor, Codex 등에서 쓸 수 있고 라이선스는 MIT다(<a href="https://github.com/una/unslop-ui">GitHub</a>).
+</p>
+<h2>주요 기능</h2>
+<ul>
+<li><strong>다섯 영역:</strong> 장식, 문구, 위계, 정렬, 동작을 점검한다. 모든 AI 기능에 반짝이 아이콘을 붙이거나, 대화창 안에서 또 다른 대화창을 여는 문제 등이 포함된다.</li>
+<li><strong>점검 절차:</strong> 에이전트는 코드를 읽기 전에 밝은 화면과 어두운 화면, 빈 상태, 로딩, 저장 실패 상태까지 열어본다. 요소의 위치와 간격을 측정하고 불필요한 요소부터 지운다.</li>
+<li><strong>예외 규칙:</strong> 항목마다 수정하지 않아도 되는 경우를 적었다. 사용자가 직접 고른 색, 글꼴, 레이아웃, 문구는 바꾸지 않고 충돌만 알린다. 더 깔끔해 보이게 하려고 정보나 기능을 없애야 하면 제안만 한다(<a href="https://github.com/una/unslop-ui/blob/main/skills/unslop-ui/SKILL.md">점검 규칙</a>).</li>
+</ul>
+<h2>의미</h2>
+<p>
+AI 디자인의 천편일률적인 느낌을 줄이는 도구는 색상과 글꼴을 다루는 경우가 많다. unslop-ui는 <strong>새로고침 후 사라지는 필터, 로딩 중에 먼저 나타나는 빈 화면</strong>처럼 화면을 실제로 써봐야 드러나는 동작까지 다룬다. 수정 후 무엇을 바꿨고 무엇을 일부러 남겼는지 보고하게 한 점도 검토를 쉽게 한다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/31] 디자인 / UX 라이팅: ‘better-microcopy’ — 버튼과 대화창 문구를 실제 기능에 맞춰 다듬는 에이전트 스킬</title>
+<link>https://codemwk.github.io/aipaper-newspaper/better-microcopy-agent-ux-writing-befd6ea7e825/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/better-microcopy-agent-ux-writing-befd6ea7e825</guid>
+<pubDate>Wed, 30 Dec 2026 22:11:52 +0000</pubDate>
+<category>디자인 / UI·UX</category>
+<description>better-microcopy는 코딩 에이전트가 버튼 뒤의 실제 동작을 확인한 뒤 UI 문구를 쓰게 한다. 불필요한 설명은 줄이되 사용자의 결정을 바꿀 정보는 남긴다.</description>
+<content:encoded><![CDATA[<p><em>better-microcopy는 코딩 에이전트가 버튼 뒤의 실제 동작을 확인한 뒤 UI 문구를 쓰게 한다. 불필요한 설명은 줄이되 사용자의 결정을 바꿀 정보는 남긴다.</em></p>
+<p><strong>분류:</strong> 디자인 / UI·UX</p>
+<h2>한줄 요약</h2>
+<p>
+12월 29일 GitHub에 공개된 <strong>better-microcopy</strong>는 버튼, 대화창, 양식, 오류 메시지의 문구를 쓰거나 검토하는 에이전트 스킬이다. 폴더 이름을 바꾸는 창에서는 이름 바꾸는 법을 길게 설명할 필요가 없지만, 삭제 창에서는 폴더를 복구할 수 있는지 알려야 한다는 원칙에서 출발했다(<a href="https://github.com/rileycx/better-microcopy">GitHub</a>).
+</p>
+<h2>주요 기능</h2>
+<ul>
+<li><strong>동작 확인:</strong> 화면만 보고 판단하지 않고 각 동작의 코드를 읽는다. 고객 4명을 선택했지만 내보내기 기능이 조건에 맞는 고객 280명 모두를 내보낸다면, 버튼에 그 범위를 표시하도록 한다.</li>
+<li><strong>결정에 필요한 정보:</strong> 구독 취소 화면에서는 이용이 끝나는 시점, 자동 갱신, 환불, 남은 청구액을 확인한다. 정책이나 기한을 추측하지 않고 모르면 질문하거나 표시한다(<a href="https://github.com/rileycx/better-microcopy/blob/main/skills/better-microcopy/SKILL.md">스킬 문서</a>).</li>
+<li><strong>조사 근거:</strong> 제작자는 Mobbin의 화면 200개를 데스크톱 웹과 iOS로 나눠 검토했다. 같은 ‘취소’ 흐름이라도 서비스마다 이용 종료 시점이 달랐다는 점을 규칙에 반영했다.</li>
+</ul>
+<h2>의미</h2>
+<p>
+AI가 만든 제품은 버튼에 ‘확인’이나 ‘내보내기’처럼 짧은 말을 자주 쓴다. 이 도구는 <strong>짧아진 문구 때문에 사용자가 다른 결정을 내리면 실패</strong>라고 본다. 결제, 삭제, 공유, 주문처럼 되돌리기 어려운 동작이 있는 제품에 특히 유용하다. 0BSD 라이선스로 공개됐다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/31] AI 콘텐츠 생성: Qwen-Image-3.5 — 반복 편집에도 다른 영역을 유지하고 투명 배경 이미지 생성</title>
+<link>https://codemwk.github.io/aipaper-newspaper/qwen-image-35-iterative-editing-transparent-737866936035/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/qwen-image-35-iterative-editing-transparent-737866936035</guid>
+<pubDate>Wed, 30 Dec 2026 22:11:51 +0000</pubDate>
+<category>AI 콘텐츠 생성</category>
+<description>알리바바가 이미지 생성과 편집을 하나로 묶은 Qwen-Image-3.5를 QwenCloud API에 내놓았다. 참고 이미지 최대 10장과 투명 배경 출력을 지원한다.</description>
+<content:encoded><![CDATA[<p><em>알리바바가 이미지 생성과 편집을 하나로 묶은 Qwen-Image-3.5를 QwenCloud API에 내놓았다. 참고 이미지 최대 10장과 투명 배경 출력을 지원한다.</em></p>
+<p><strong>분류:</strong> AI 콘텐츠 생성</p>
+<h2>한줄 요약</h2>
+<p>
+알리바바 Qwen 팀이 <strong>Qwen-Image-3.5</strong>를 공개했다. 12월 30일 보도된 이 모델은 글로 이미지를 만들거나 기존 이미지를 여러 차례 수정하는 작업에 쓰이며, QwenCloud에서 API로 제공된다(<a href="https://www.qwencloud.com/models/qwen-image-3.5">QwenCloud</a>, <a href="https://www.marktechpost.com/2026/12/30/alibaba-qwen-image-3-5-image-editing-model/">MarkTechPost</a>).
+</p>
+<h2>주요 기능</h2>
+<ul>
+<li><strong>반복 편집:</strong> 영역 선택, 마스크, 붓 표시로 고칠 곳을 지정한다. 알리바바는 100회가 넘는 반복 편집에서도 픽셀 수준의 일관성을 유지한다고 설명한다.</li>
+<li><strong>여러 참고 이미지:</strong> 한 요청에 인물, 제품, 배경, 스타일 등 참고 이미지를 최대 10장 넣을 수 있다.</li>
+<li><strong>투명 배경:</strong> 투명도를 포함한 이미지를 바로 만들어 제품 사진, 로고, 아이콘, 스프라이트 시트에 별도 배경 제거 작업이 필요 없도록 했다. 수십 개 언어의 글자를 이미지에 넣을 수 있다.</li>
+<li><strong>가격:</strong> 입력 이미지는 장당 0.008달러, 출력은 1K가 0.012달러, 2K가 0.024달러다.</li>
+</ul>
+<h2>의미</h2>
+<p>
+상품 이미지나 광고 소재는 한 번 생성한 뒤 여러 번 고치는 일이 흔하다. 이때 바꾸지 않은 부분까지 달라지면 다시 작업해야 한다. Qwen-Image-3.5는 <strong>생성 직후의 완성도보다 수정 과정을 이어가는 안정성</strong>을 앞세웠다. 반복 편집 성능은 제조사가 제시한 내용이며, 로고나 한글 문구를 포함한 실제 작업물에서는 몇 차례 수정해 확인하는 편이 좋다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/31] AI 콘텐츠 생성: Kandinsky3D 공개 — 이미지 한 장으로 재질까지 입힌 3D 물체 생성</title>
+<link>https://codemwk.github.io/aipaper-newspaper/kandinsky3d-image-to-3d-pbr-54f821fceaf6/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/kandinsky3d-image-to-3d-pbr-54f821fceaf6</guid>
+<pubDate>Wed, 30 Dec 2026 22:11:50 +0000</pubDate>
+<category>AI 콘텐츠 생성</category>
+<description>ai-forever가 이미지에서 3D 형태와 물리 기반 재질을 만드는 Kandinsky3D를 공개했다. 결과는 GLB 파일로 내보낼 수 있다.</description>
+<content:encoded><![CDATA[<p><em>ai-forever가 이미지에서 3D 형태와 물리 기반 재질을 만드는 Kandinsky3D를 공개했다. 결과는 GLB 파일로 내보낼 수 있다.</em></p>
+<p><strong>분류:</strong> AI 콘텐츠 생성</p>
+<h2>한줄 요약</h2>
+<p>
+<strong>ai-forever</strong>가 12월 30일(KST) GitHub에 <strong>Kandinsky3D</strong>를 공개했다. 이미지 한 장에서 삼각형 메시로 된 3D 형태를 만들고, 빛의 반사를 고려하는 물리 기반 렌더링(PBR) 질감을 입혀 GLB로 저장한다(<a href="https://github.com/ai-forever/Kandinsky3D">GitHub</a>).
+</p>
+<h2>주요 기능</h2>
+<ul>
+<li><strong>두 단계 생성:</strong> 먼저 물체의 전체 형태를 만들고, 두 번째 단계에서 더 자세한 표면을 복원한다. 이후 메시를 수리하고 단순화한다.</li>
+<li><strong>질감:</strong> 기본 색상 맵과 금속성·거칠기 맵을 만든다. Blender를 이용해 텍스처 작업을 수행한다.</li>
+<li><strong>라이선스:</strong> 저장소와 형태·질감 모델 가중치 모두 Apache 2.0이다(<a href="https://huggingface.co/ai-forever/Kandinsky3D-geo">형태 모델</a>, <a href="https://huggingface.co/ai-forever/Kandinsky3D-tex">질감 모델</a>). 일반 사진의 배경을 자동 제거할 때는 별도의 RMBG-2.0 모델을 사용한다.</li>
+<li><strong>실행 조건:</strong> NVIDIA GPU가 필요하다. 개발팀은 약 900개 물체에 대한 자체 시험에서 NVIDIA H100 기준 형태 생성 시간이 중앙값 105.6초, 최대 그래픽 메모리가 37.4GiB였다고 밝혔다. 메모리 사용량을 줄이는 대신 속도를 늦추는 설정이 있다.</li>
+</ul>
+<h2>의미</h2>
+<p>
+3D 에셋은 모양을 만든 뒤 재질을 입히는 데에도 시간이 든다. Kandinsky3D는 <strong>이미지에서 게임이나 웹에 넣을 수 있는 파일까지</strong> 이어지는 과정을 공개했다. 다만 개발팀 스스로 16GB GPU가 모든 입력을 처리한다고 보장할 수 없다고 적어, 개인용 PC보다는 고성능 GPU 환경에 맞는다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/31] AI 콘텐츠 생성: VoiceStudio 0.6.4 베타 5 — 16GB 애플 실리콘에서 효과음 생성, 중단된 더빙 보존</title>
+<link>https://codemwk.github.io/aipaper-newspaper/voicestudio-064-beta5-sound-effects-dubbing-e582e3c7e33b/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/voicestudio-064-beta5-sound-effects-dubbing-e582e3c7e33b</guid>
+<pubDate>Wed, 30 Dec 2026 22:11:49 +0000</pubDate>
+<category>AI 콘텐츠 생성</category>
+<description>로컬 음성 제작 도구 VoiceStudio의 새 시험판이 메모리 16GB인 애플 실리콘 맥에서 효과음을 지원한다. 삭제된 목소리 대신 다른 목소리로 읽던 문제도 고쳤다.</description>
+<content:encoded><![CDATA[<p><em>로컬 음성 제작 도구 VoiceStudio의 새 시험판이 메모리 16GB인 애플 실리콘 맥에서 효과음을 지원한다. 삭제된 목소리 대신 다른 목소리로 읽던 문제도 고쳤다.</em></p>
+<p><strong>분류:</strong> AI 콘텐츠 생성</p>
+<h2>한줄 요약</h2>
+<p>
+지난번 저장하신 <strong>VoiceStudio</strong>와 이어지는 소식이다. <strong>VoiceStudio</strong>가 12월 30일 17시 40분(KST) <strong>0.6.4-beta.5</strong>를 공개했다. 아직 정식판이 아닌 베타 버전이며, 사용자들이 보고한 오류를 고치는 데 초점을 맞췄다(<a href="https://github.com/debpalash/VoiceStudio/releases/tag/v0.6.4-beta.5">GitHub 릴리스</a>).
+</p>
+<h2>주요 변화</h2>
+<ul>
+<li><strong>효과음:</strong> macOS 14 이상을 실행하는 메모리 16GB 애플 실리콘 맥에서 효과음 기능을 쓸 수 있다.</li>
+<li><strong>더빙 보존:</strong> OmniVoice, VoxCPM2, Qwen3-TTS 등 여러 엔진에서 더빙이 중단돼도 완성된 대사는 남는다. 디스크가 가득 차 작업이 멈추면 원인을 알리고 완성된 음성을 보관한다.</li>
+<li><strong>목소리 오류:</strong> 저장한 목소리가 삭제됐거나 없는 목소리를 지정하면 기본 음성으로 대신 읽지 않고 중단한다.</li>
+<li><strong>설치와 연결:</strong> 불안정한 연결에서도 다운로드를 이어간다. 새 사용자는 3.3GB 음성 모델을 기다리지 않고 80MB의 작은 영어 목소리로 먼저 시험할 수 있다. LiveKit, Pipecat, ElevenLabs 라이브러리로 만든 음성 에이전트에서 VoiceStudio 음성을 실시간으로 쓸 수 있다.</li>
+</ul>
+<h2>의미</h2>
+<p>
+음성 생성에서는 모델의 자연스러움만큼 <strong>긴 작업을 끝내는 안정성</strong>이 중요하다. 특히 지정한 목소리가 없을 때 다른 목소리로 조용히 바뀌면 완성본을 다시 들어보기 전까지 오류를 놓치기 쉽다. 이번 버전은 그런 상황을 오류로 드러낸다. 로컬에서 오디오북이나 여러 언어의 더빙을 만드는 사용자에게 유용한 개선이다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/31] 세컨브레인 / PKM: llm-wiki-compiler 1.8.0 — 엑셀 파일을 위키로 옮기고 모델 호출 전에 작업 계획 미리보기</title>
+<link>https://codemwk.github.io/aipaper-newspaper/llm-wiki-compiler-180-spreadsheets-dry-run-c904e7f79f35/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/llm-wiki-compiler-180-spreadsheets-dry-run-c904e7f79f35</guid>
+<pubDate>Wed, 30 Dec 2026 22:11:48 +0000</pubDate>
+<category>세컨브레인 / PKM</category>
+<description>원자료를 서로 연결된 위키로 바꾸는 llm-wiki-compiler가 스프레드시트 수집, 긴 문서의 분할 처리, 실행 전 미리보기를 추가했다.</description>
+<content:encoded><![CDATA[<p><em>원자료를 서로 연결된 위키로 바꾸는 llm-wiki-compiler가 스프레드시트 수집, 긴 문서의 분할 처리, 실행 전 미리보기를 추가했다.</em></p>
+<p><strong>분류:</strong> 세컨브레인 / PKM</p>
+<h2>한줄 요약</h2>
+<p>
+원자료를 링크로 연결된 위키로 만드는 <strong>llm-wiki-compiler</strong>가 12월 29일 22시 10분(KST) <strong>1.8.0</strong>을 공개했다. 읽는 자료의 종류를 늘리고, 실제 편집을 시작하기 전에 작업량을 확인하게 했다. 기존 위키는 별도 이전 작업이 필요 없다(<a href="https://github.com/atomicstrata/llm-wiki-compiler/releases/tag/v1.8.0">GitHub 릴리스</a>).
+</p>
+<h2>주요 변화</h2>
+<ul>
+<li><strong>자료 수집:</strong> 엑셀 파일의 보이는 시트를 셀 주소와 수식과 함께 읽는다. 숨겨진 시트나 행은 제외하고 제외 사실을 알린다. Docling을 별도로 설치하면 PDF 표의 행과 열을 유지할 수 있다.</li>
+<li><strong>긴 문서:</strong> 선택 기능을 켜면 긴 원자료를 여러 부분으로 나눠 읽으면서 원본의 줄 번호를 인용에 유지한다.</li>
+<li><strong>미리보기:</strong> 시험 실행은 모델을 호출하거나 페이지를 쓰지 않고 다음 작업 계획만 보여준다.</li>
+<li><strong>충돌 검토:</strong> 새 내용이 기존 위키와 모순되면 양쪽의 원문 인용을 함께 보여준다. 어느 쪽이 맞는지는 판정하지 않는다.</li>
+<li><strong>원본 보존과 보안:</strong> 원본 파일의 정확한 사본을 보관하는 선택 기능이 생겼다. OpenAI용 환경설정의 사용자 지정 헤더가 다른 공급자에게 전달되던 문제도 수정했다.</li>
+</ul>
+<h2>의미</h2>
+<p>
+LLM Wiki는 웹페이지와 메모뿐 아니라 표와 PDF가 쌓일수록 입력 단계에서 정보가 깨지기 쉽다. 이번 업데이트는 <strong>자료를 넣는 단계와 비용이 발생하기 직전의 확인 단계</strong>를 보강했다. 분할 읽기와 원본 보관은 기본으로 꺼져 있는 선택 기능이므로 필요한 사용자가 직접 켜야 한다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/31] AI 모델: InclusionAI LLaDA3.0-Air-Preview — 별도 초안 모델 없이 직접 초안을 쓰고 검증하는 공개 모델</title>
+<link>https://codemwk.github.io/aipaper-newspaper/inclusionai-llada30-air-self-speculative-77c8c016b545/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/inclusionai-llada30-air-self-speculative-77c8c016b545</guid>
+<pubDate>Wed, 30 Dec 2026 22:11:47 +0000</pubDate>
+<category>AI 모델</category>
+<description>Ant Group의 InclusionAI가 MIT 라이선스로 비전·언어 모델 LLaDA3.0-Air-Preview를 공개했다. 한 모델이 여러 토큰의 초안을 동시에 만들고 스스로 검증한다.</description>
+<content:encoded><![CDATA[<p><em>Ant Group의 InclusionAI가 MIT 라이선스로 비전·언어 모델 LLaDA3.0-Air-Preview를 공개했다. 한 모델이 여러 토큰의 초안을 동시에 만들고 스스로 검증한다.</em></p>
+<p><strong>분류:</strong> AI 모델</p>
+<h2>한줄 요약</h2>
+<p>
+Ant Group의 <strong>InclusionAI</strong>가 Hugging Face에 <strong>LLaDA3.0-Air-Preview</strong>를 공개했다. 저장소는 12월 30일 17시 16분(KST)에 생성됐다. 이미지와 글을 이해하는 모델로 MIT 라이선스이며, 모델 카드에 중국어와 영어가 지원 언어로 표시돼 있다(<a href="https://huggingface.co/inclusionAI/LLaDA3.0-Air-Preview">Hugging Face</a>).
+</p>
+<h2>주요 내용</h2>
+<ul>
+<li><strong>기반 모델:</strong> 전체 1,240억 개, 활성 55억 개 매개변수를 가진 Ling-3.2-Air를 추가로 학습했다.</li>
+<li><strong>자체 검증 디코딩:</strong> 확산 방식으로 여러 토큰의 초안을 병렬로 만든 뒤 같은 모델이 이를 검증한다. 일반적인 추측 디코딩처럼 별도의 작은 초안 모델을 함께 띄울 필요가 없다.</li>
+<li><strong>속도:</strong> 개발팀 측정에서 같은 모델의 일반 순차 생성과 비교해 전체 처리 속도가 일반 작업 3.27배, 에이전트 단계당 2.44배, 비전·언어 작업 2.58배였다. 에이전트 작업의 전체 시간에는 도구 실행 시간도 영향을 준다(<a href="https://www.inclusion-ai.org/LLaDA3.0/">기술 문서</a>).</li>
+</ul>
+<h2>의미</h2>
+<p>
+언어 모델은 보통 토큰을 하나씩 만들기 때문에 긴 답이나 여러 단계를 거치는 에이전트 작업에서 시간이 걸린다. 이 모델은 <strong>가속을 위해 모델 두 개를 관리해야 하는 부담</strong>을 줄이려 한다. 이름대로 프리뷰 버전이고, 전체 매개변수가 1,000억 개를 넘어 개인용 맥에서 바로 돌리기에는 크다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/31] AI 비즈니스: CarEdge — AI가 가명으로 자동차 딜러들과 가격을 협상하고 차량 한 대당 정액을 받는 서비스</title>
+<link>https://codemwk.github.io/aipaper-newspaper/caredge-ai-car-negotiation-ai-business-a49377d03c34/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/caredge-ai-car-negotiation-ai-business-a49377d03c34</guid>
+<pubDate>Wed, 30 Dec 2026 22:11:46 +0000</pubDate>
+<category>AI 비즈니스</category>
+<description>CarEdge는 자동차 구매자를 대신해 여러 딜러에게 견적을 요청하고 협상하는 AI 에이전트를 판매한다. 구매자에게는 차량당 정액을, 딜러에게는 별도의 월 구독료를 받는다.</description>
+<content:encoded><![CDATA[<p><em>CarEdge는 자동차 구매자를 대신해 여러 딜러에게 견적을 요청하고 협상하는 AI 에이전트를 판매한다. 구매자에게는 차량당 정액을, 딜러에게는 별도의 월 구독료를 받는다.</em></p>
+<p><strong>분류:</strong> AI 비즈니스</p>
+<h2>한줄 요약</h2>
+<p>
+미국의 자동차 구매 서비스 <strong>CarEdge</strong>가 12월 30일까지 갱신한 보고서에 따르면, 2025년 7월부터 12월 29일까지 자사 AI가 딜러들과 진행한 협상은 183,128건이다. 회사는 구매자들이 누적 1억 230만 달러를 아꼈다고 발표했다(<a href="https://caredge.com/reports/ai-negotiation-impact">CarEdge 보고서</a>).
+</p>
+<h2>누구를 위한 서비스인가</h2>
+<p>
+미국 자동차 구매자를 대상으로 한다. AI는 자신의 가명으로 여러 딜러에게 이메일, 문자, 웹 양식을 보내 모든 수수료를 포함한 최종 가격을 서면으로 요구한다. 딜러가 시승이나 월 납입금 이야기로 답을 피하면 다시 총액을 요청한다. 구매자가 제안을 수락하기 전까지 딜러는 구매자의 연락처를 받지 못한다. 사용자는 AI가 자동으로 답하게 하거나 모든 메시지를 직접 승인할 수 있다(<a href="https://caredge.com/ai-buying-agent">AI Buying Agent</a>).
+</p>
+<h2>수익 구조</h2>
+<ul>
+<li><strong>구매자:</strong> 베타 중인 AI Buying Agent는 차량 한 대당 선불 49.99달러다(정가 149달러). 전화 통화와 리스까지 담당하는 사람 전문 서비스 Concierge는 차량당 999달러다(<a href="https://caredge.com/partners">서비스 비교</a>).</li>
+<li><strong>딜러:</strong> 딜러용 기본 페이지는 무료다. 인증 서비스와 딜러 웹사이트용 AI 비서는 매장당 월 500달러부터 시작하고, 최소 계약 기간은 3개월이다(<a href="https://caredge.com/for-dealers/pricing">딜러 요금</a>).</li>
+</ul>
+<h2>현재 성과와 의미</h2>
+<p>
+보고서는 누적 에이전트 메시지를 약 172만 9,000건으로 집계했고, 협상의 68%에서 딜러의 답장이 있었다고 밝혔다. CarEdge는 <strong>자주 하지 않지만 시간과 부담이 큰 일을 월 구독이 아닌 일회성 작업으로 판매</strong>한다. 동시에 협상 상대인 딜러에게도 유료 제품을 팔기 때문에, 구매자를 위한 서비스라는 신뢰를 유지하는 것이 중요하다. 절감액은 회사가 자체적으로 공개한 수치다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/31] GitHub 트렌드: ‘Demiurge’ — AI 에이전트가 MCP로 다른 모델의 내부를 끄고 켜며 답변 이유 조사</title>
+<link>https://codemwk.github.io/aipaper-newspaper/github-demiurge-agent-model-interpretability-mcp-6879805d5b27/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/github-demiurge-agent-model-interpretability-mcp-6879805d5b27</guid>
+<pubDate>Wed, 30 Dec 2026 22:11:45 +0000</pubDate>
+<category>GitHub 트렌드</category>
+<description>Demiurge는 AI 에이전트가 실행 중인 언어 모델의 내부 구성 요소를 조사하도록 연결하는 오픈소스 도구다. 모델 파일 자체를 수정하지 않고 특정 부분의 영향을 실험한다.</description>
+<content:encoded><![CDATA[<p><em>Demiurge는 AI 에이전트가 실행 중인 언어 모델의 내부 구성 요소를 조사하도록 연결하는 오픈소스 도구다. 모델 파일 자체를 수정하지 않고 특정 부분의 영향을 실험한다.</em></p>
+<p><strong>분류:</strong> GitHub 트렌드</p>
+<h2>한줄 요약</h2>
+<p>
+12월 29일 GitHub에 공개된 <strong>Demiurge</strong>는 AI 에이전트에게 다른 AI의 내부를 살펴볼 실험 도구를 제공한다. 에이전트는 MCP로 연결해 350억 개 매개변수 규모의 Qwen4 모델이 왜 특정 단어를 골랐는지 조사한다. 라이선스는 MIT다(<a href="https://github.com/Aero-by-AI/demiurge">GitHub</a>).
+</p>
+<h2>작동 방식</h2>
+<ul>
+<li><strong>후보 찾기:</strong> 모델이 다음에 어떤 단어를 고려하는지 확인하고, 두 단어 사이에서 어느 쪽을 지지한 어텐션 헤드와 전문가가 있는지 찾는다.</li>
+<li><strong>제거 실험:</strong> 의심되는 부분을 끄고 모델의 판단을 다시 확인한다. 무작위로 고른 다른 부분도 같은 방식으로 꺼서 결과를 비교한다.</li>
+<li><strong>복구와 실행:</strong> 원래 모델 파일은 읽기만 한다. 전용 C++ 추론 엔진은 SSD에서 모델을 직접 읽으며, 개발자는 GPU 없이 메모리 1GB 환경에서도 실행했다고 설명한다. 에이전트 대신 사람이 대화 중에 직접 구성 요소를 조절할 수도 있다.</li>
+</ul>
+<h2>의미</h2>
+<p>
+보통 AI에게 답변의 이유를 물으면 AI가 그럴듯한 설명을 글로 만들어 준다. Demiurge는 <strong>내부 구성 요소를 실제로 바꿔 보며 가설을 시험</strong>하게 한다. 저장소에 실린 예시에서도 의심 부분을 끈 뒤 답변 성향은 약해졌지만 최종 단어는 바뀌지 않았다고 밝혀, 원인 하나로 단정하지 않는다. 현재는 특정 Qwen4 모델에 맞춘 도구다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
+<item>
+<title>[12/31] 새로운 각도: 탈락하면 데이터가 삭제되는 AI 아이돌 서바이벌 — 12월 30일 공개, 최종 멤버는 1월 데뷔</title>
+<link>https://codemwk.github.io/aipaper-newspaper/korea-ai-idol-survival-show-data-deletion-04e0b74f874c/</link>
+<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/korea-ai-idol-survival-show-data-deletion-04e0b74f874c</guid>
+<pubDate>Wed, 30 Dec 2026 22:11:44 +0000</pubDate>
+<category>새로운 각도</category>
+<description>MBC 사내 벤처 Modive가 영상의 모든 요소를 생성형 AI로 만든 AI 아이돌 리얼리티 프로그램을 공개했다. 데뷔 그룹은 팬 앱에서 실시간 채팅과 생방송까지 진행할 예정이다.</description>
+<content:encoded><![CDATA[<p><em>MBC 사내 벤처 Modive가 영상의 모든 요소를 생성형 AI로 만든 AI 아이돌 리얼리티 프로그램을 공개했다. 데뷔 그룹은 팬 앱에서 실시간 채팅과 생방송까지 진행할 예정이다.</em></p>
+<p><strong>분류:</strong> 새로운 각도</p>
+<h2>한줄 요약</h2>
+<p>
+MBC의 사내 벤처 <strong>Modive</strong>가 제작한 AI 아이돌 프로그램 <strong>「데뷔 못하면 데이터 삭제됩니다」</strong>는 12월 30일 오후 6시에 첫 공개되도록 예고됐다. 데뷔하지 못한 AI 연습생은 데이터가 삭제된다는 설정이다. 스포츠경향은 한국에서 전적으로 AI로 제작한 첫 리얼리티 시리즈라고 소개했다(<a href="https://sports.khan.co.kr/article/202612300149003">스포츠경향</a>).
+</p>
+<h2>주요 내용</h2>
+<ul>
+<li><strong>제작:</strong> 제작진이 기획과 연출을 맡았고, 인물과 배경, 무대를 포함한 모든 영상을 생성형 AI로 만들었다. 연습생들의 경쟁과 일상, 갈등을 오디션과 극본이 있는 이야기로 엮었다.</li>
+<li><strong>공개:</strong> 총 6부작으로 Heavenly, Cliff, iQIYI를 통해 한국과 다른 191개국에 공개된다. 2027년 1월에는 웨이브와 Viki에서도 전편을 볼 수 있을 예정이다.</li>
+<li><strong>데뷔 이후:</strong> 최종회에서 뽑힌 멤버는 2027년 1월 13일 AI 아이돌 그룹 ‘Invincible Armada’로 데뷔할 예정이다. 팬 앱 ‘Moit’에서 일상을 공유하고 팬과 실시간 채팅을 하거나 생방송을 한다.</li>
+</ul>
+<h2>의미</h2>
+<p>
+생성형 AI 영상이 짧은 광고나 뮤직비디오에 머물지 않고 <strong>시청자가 수주 동안 응원할 캐릭터</strong>를 만드는 데 쓰였다. 방송이 끝나면 사라지는 프로그램이 아니라 데뷔, 음악 활동, 팬 대화로 이어지는 구조다. 프로그램 안에서 탈락자의 데이터를 삭제하겠다는 설정과 실제 데이터가 어떻게 처리되는지는 기사만으로 확인되지 않는다. 그럼에도 AI 캐릭터에도 소멸이라는 긴장감을 부여해 팬덤을 만들려 한다는 점이 새롭다.
+</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
+</item>
 <item>
 <title>[12/30] AI 비즈니스: Amorphous — 병원 진료 기록을 검색 가능한 데이터로 바꾸고 병상 수에 따라 구독료를 받는 옥스퍼드 스타트업</title>
 <link>https://codemwk.github.io/aipaper-newspaper/amorphous-hospital-clinical-data-ai-business-efbdcb4a6f7c/</link>
@@ -678,345 +979,6 @@ Raylight는 완성된 장면에서 애니메이션 하나를 지우고 복원하
 <h2>개인 자동매매에 적용하면</h2>
 <p>
 MT5 터미널을 여러 개 돌리는 경우에도 같은 구분이 유용하다. 시세 분석과 EA 작성은 AI에 맡기더라도, 실제 주문을 내는 권한은 분리하고 손실 한도와 감사 기록은 AI 바깥의 고정된 규칙으로 유지하는 방식이다.
-</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/28] AI 비즈니스: 달파(DALPHA) — 기업 고객 300곳 이상에 AI 에이전트를 공급하고, 470억 원으로 ‘소비자 반응 예측 모델’에 도전</title>
-<link>https://codemwk.github.io/aipaper-newspaper/dalpha-social-world-model-ai-business-949fc4f50b17/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/dalpha-social-world-model-ai-business-949fc4f50b17</guid>
-<pubDate>Sun, 27 Dec 2026 22:05:11 +0000</pubDate>
-<category>AI 비즈니스</category>
-<description>서울의 기업용 AI 스타트업 달파가 크래프톤·미래에셋벤처투자 등으로부터 470억 원 규모의 시리즈A 투자를 유치했다. 대기업과 중견기업에 산업별 AI 솔루션을 공급해 온 기반 위에서, 가격 인상이나 신제품 출시 전에 소비자 반응을 시뮬레이션하는 모델을 개발한다.</description>
-<content:encoded><![CDATA[<p><em>서울의 기업용 AI 스타트업 달파가 크래프톤·미래에셋벤처투자 등으로부터 470억 원 규모의 시리즈A 투자를 유치했다. 대기업과 중견기업에 산업별 AI 솔루션을 공급해 온 기반 위에서, 가격 인상이나 신제품 출시 전에 소비자 반응을 시뮬레이션하는 모델을 개발한다.</em></p>
-<p><strong>분류:</strong> AI 비즈니스</p>
-<h2>한줄 요약</h2>
-<p>
-2023년 설립된 서울의 <strong>달파(DALPHA)</strong>가 12월 21일 <strong>470억 원(약 3,500만 달러)</strong> 규모의 시리즈A 투자를 발표했다. 누적 투자액은 603억 원이며, 12월 27일에도 해외 매체가 이 투자를 다시 다뤘다(<a href="https://www.prnewswire.com/news-releases/dalpha-raises-35-million-in-series-a-funding-to-develop-ai-that-predicts-human-behavior-302972581.html">PR Newswire</a>, <a href="https://www.venturesquare.net/en/1138751/">벤처스퀘어</a>).
-</p>
-<h2>누구의 어떤 문제를 해결하나</h2>
-<ul>
-<li><strong>현재 수익 기반:</strong> 주로 대기업과 중견기업 등 <strong>300곳 이상의 기업 고객</strong>에게 산업별 전문성을 AI 에이전트로 옮긴 솔루션을 공급한다. 2025년에는 뷰티·패션·F&amp;B 등 소비재 브랜드용 AI 에이전트 운영 플랫폼도 출시했다(<a href="https://www.etnews.com/20251203000469">전자신문, 2025</a>). 구체적인 요금 체계와 매출은 이번 발표에 공개되지 않았다.</li>
-<li><strong>다음 제품:</strong> 언어 대신 실제 행동 데이터를 학습하는 <strong>소셜 월드모델(Social World Model)</strong>을 개발 중이다. 기업이 가격을 올리거나 신제품·마케팅 캠페인을 내놓기 전에 소비자가 어떻게 반응할지 비교해 보는 용도다.</li>
-<li><strong>적용 산업:</strong> 유통, 소비재, 항공, 금융, 엔터테인먼트 등 소비자 선택이 매출에 직접 영향을 주는 분야다.</li>
-</ul>
-<h2>자금과 경쟁 환경</h2>
-<p>
-K2인베스트먼트, 레전드캐피탈, 크래프톤, 미래에셋벤처투자, DSC인베스트먼트 등이 참여했다. 자금은 연구·개발 인력 채용과 학습용 컴퓨팅 인프라에 쓰이며, KAIST 연구실들과 모델 구조와 평가 기준을 공동 연구한다. 달파는 미국에서도 Simile이 2026년 7월 2억 달러를 유치하는 등 인간 행동 예측 분야에 투자가 몰리고 있다고 설명했다.
-</p>
-<h2>왜 주목할 만한가</h2>
-<p>
-달파는 <strong>맞춤형 기업 AI 구축 사업에서 범용 모델 회사로</strong> 넘어가려 한다. 기존 고객은 새 모델의 첫 판매처가 될 수 있다. 다만 소셜 월드모델은 아직 개발·상용화 단계이며, 예측 정확도가 실제 의사결정에서 입증되는지가 사업 확장의 관건이다.
-</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/28] AI 모델: ‘Inferrax’ — Apple Silicon에서 95B MoE 모델을 약 23GiB 메모리로 돌리는 로컬 추론 엔진</title>
-<link>https://codemwk.github.io/aipaper-newspaper/inferrax-apple-silicon-large-moe-aa6b9b796c6d/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/inferrax-apple-silicon-large-moe-aa6b9b796c6d</guid>
-<pubDate>Sun, 27 Dec 2026 22:05:10 +0000</pubDate>
-<category>AI 모델</category>
-<description>MIT 라이선스의 Rust·Metal 추론 엔진 Inferrax는 자주 쓰는 전문가 가중치만 메모리에 두고 나머지는 저장장치에서 읽어 큰 MoE 모델을 Mac에서 실행한다. 개발자 측정 기준으로 95B 모델의 최대 메모리는 약 23GiB였으며, 12월 27일 AI 뉴스 브리핑에서 소개됐다.</description>
-<content:encoded><![CDATA[<p><em>MIT 라이선스의 Rust·Metal 추론 엔진 Inferrax는 자주 쓰는 전문가 가중치만 메모리에 두고 나머지는 저장장치에서 읽어 큰 MoE 모델을 Mac에서 실행한다. 개발자 측정 기준으로 95B 모델의 최대 메모리는 약 23GiB였으며, 12월 27일 AI 뉴스 브리핑에서 소개됐다.</em></p>
-<p><strong>분류:</strong> AI 모델</p>
-<h2>한줄 요약</h2>
-<p>
-Apple Silicon 전용 추론 엔진 <strong>Inferrax</strong>가 큰 혼합 전문가(MoE) 모델을 비교적 작은 메모리의 Mac에서 실행하는 방법을 제시했다. 12월 23일(KST) GitHub에 공개됐고, 12월 27일 AI Breaking Wire의 일일 브리핑에 소개됐다(<a href="https://github.com/erfanzar/inferrax">GitHub</a>, <a href="https://aibreakingwire.com/news/ai-brief-2026-12-27">AI Breaking Wire</a>).
-</p>
-<h2>필요한 전문가만 메모리에</h2>
-<p>
-MoE 모델은 토큰마다 전체 가중치 중 일부 전문가만 사용한다. Inferrax는 자주 쓰이는 전문가를 크기가 고정된 GPU 메모리 영역에 유지하고, 없는 전문가는 다른 계산과 동시에 저장장치에서 읽어온다.
-</p>
-<ul>
-<li>개발자 설명에 따르면 디스크에서 46.55GiB인 95B-A7B 모델은 Apple MLX로 전체를 올리면 42.6GiB가 필요하다. 이 모델은 층마다 512개 전문가 중 10개만 활성화한다.</li>
-<li>4비트 양자화와 특정 캐시 설정에서 Inferrax의 최대 메모리는 <strong>23.19GiB</strong>였다.</li>
-<li>Python, MLX 런타임, llama.cpp에 의존하지 않으며 OpenAI·Anthropic 호환 서버와 이미지 입력을 지원한다. Claude Code, Codex, OpenCode 등을 로컬 모델에 연결해 실행하는 기능도 있다.</li>
-</ul>
-<h2>해석할 때 주의할 점</h2>
-<p>
-메모리를 더 줄이면 속도가 떨어진다. 개발자가 적은 두 가지 더 작은 설정에서는 각각 초당 52.8토큰과 25.5토큰이 기록됐다. 또한 저장소의 일부 수치를 보면 설정한 상한보다 실제 최대 메모리가 높게 나타나므로, 여유 메모리를 두고 시험해야 한다.
-</p>
-<p>
-모든 수치는 개발자 자체 측정이며 Apple Silicon macOS에서만 동작한다. 그래도 로컬 에이전트나 개인 노트 검색에 <strong>외부 API 없이 더 큰 모델을 쓰려는 사용자</strong>에게는 살펴볼 만한 접근이다.
-</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/28] AI 자동화: Google ‘Antigravity Apps’ — 채팅에서 로그인·데이터베이스까지 갖춘 웹앱을 Cloud Run에 바로 배포</title>
-<link>https://codemwk.github.io/aipaper-newspaper/google-antigravity-apps-cloud-run-cb86dcd404b5/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/google-antigravity-apps-cloud-run-cb86dcd404b5</guid>
-<pubDate>Sun, 27 Dec 2026 22:04:09 +0000</pubDate>
-<category>AI 자동화</category>
-<description>Google이 Antigravity의 원격 에이전트가 만든 풀스택 웹앱을 Google Cloud Run에 직접 배포하는 기능을 출시했다. 적격 개인 계정은 카드 없이 최대 10개 앱을 무료로 호스팅할 수 있지만 대상 조건이 까다롭다.</description>
-<content:encoded><![CDATA[<p><em>Google이 Antigravity의 원격 에이전트가 만든 풀스택 웹앱을 Google Cloud Run에 직접 배포하는 기능을 출시했다. 적격 개인 계정은 카드 없이 최대 10개 앱을 무료로 호스팅할 수 있지만 대상 조건이 까다롭다.</em></p>
-<p><strong>분류:</strong> AI 자동화</p>
-<h2>한줄 요약</h2>
-<p>
-Google Antigravity가 12월 26일(미국 시간) <strong>Antigravity Apps</strong>를 선보였다. 클라우드에서 실행되는 Remote Agents가 프런트엔드와 백엔드를 만들고 <strong>Google Cloud Run</strong>에 배포해 공개 HTTPS 주소를 돌려준다(<a href="https://aimodeldb.com/news">AI Model DB</a>, <a href="https://flaviocopes.com/antigravity-apps/">Flavio Copes</a>).
-</p>
-<h2>대화 안에서 함께 설정되는 것</h2>
-<ul>
-<li>Node.js, Python, Go 앱 호스팅과 Firestore 문서 데이터베이스, Firebase 기반 Google 로그인, 필요 시 PostgreSQL 개발용 데이터베이스를 지원한다.</li>
-<li>Firestore 접근 규칙은 기본적으로 로그인한 사용자 범위로 생성된다. Google Maps와 Drive, Sheets, Calendar 등 일부 Workspace API도 연결할 수 있다.</li>
-<li>같은 대화에서 수정을 요청하면 기존 서비스에 다시 배포한다.</li>
-</ul>
-<h2>무료 조건과 제한</h2>
-<ul>
-<li><strong>대상:</strong> 개인 Google AI Pro 또는 Ultra 계정. 무료 계정과 회사·학교용 Workspace 계정은 아직 제외된다.</li>
-<li><strong>무료 Starter Tier:</strong> 신용카드 없이 최대 10개 앱을 운영하며 고정 만료일이 없다. 이 10개는 지원되는 다른 Google 도구와 공유한다.</li>
-<li><strong>까다로운 자격:</strong> 현재 또는 과거에 유료 Google Cloud 결제 계정이 있었던 계정은 무료 프로젝트를 받을 수 없다. 이 경우 일반 결제 프로젝트로 배포해야 한다.</li>
-<li>무료 앱은 단일 리전에서 서비스당 최대 인스턴스 1개로 실행되고, 사용하지 않으면 0으로 줄어든다.</li>
-</ul>
-<h2>의미</h2>
-<p>
-AI 코딩 도구의 경쟁 범위가 코드 작성에서 <strong>호스팅·인증·데이터 저장을 포함한 서비스 공개</strong>로 넓어졌다. 개인용 내부 도구나 시제품을 빠르게 띄우기에는 편리하지만, 실제 사용자를 받기 전에는 접근 규칙과 사용량 한도를 직접 확인해야 한다.
-</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/28] AI 모델·에이전트: Vercel AI Gateway ‘Auto Routing’ 공개 베타 — 요청 난이도로 모델을 고르되 프롬프트 캐시가 살아 있으면 유지</title>
-<link>https://codemwk.github.io/aipaper-newspaper/vercel-ai-gateway-auto-routing-cache-8b26608a5fe9/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/vercel-ai-gateway-auto-routing-cache-8b26608a5fe9</guid>
-<pubDate>Sun, 27 Dec 2026 22:04:08 +0000</pubDate>
-<category>AI 모델·에이전트</category>
-<description>Vercel이 12월 27일(KST) AI Gateway의 Auto Routing을 공개 베타로 출시했다. 별도 결정 모델이 요청을 네 단계 난이도로 분류하고, 대화 중 모델을 바꿀 때 캐시를 잃는 비용까지 계산한다.</description>
-<content:encoded><![CDATA[<p><em>Vercel이 12월 27일(KST) AI Gateway의 Auto Routing을 공개 베타로 출시했다. 별도 결정 모델이 요청을 네 단계 난이도로 분류하고, 대화 중 모델을 바꿀 때 캐시를 잃는 비용까지 계산한다.</em></p>
-<p><strong>분류:</strong> AI 모델·에이전트</p>
-<h2>한줄 요약</h2>
-<p>
-Vercel이 AI Gateway에 <strong>Auto Routing</strong> 공개 베타를 내놓았다. 요청마다 적합한 모델을 자동으로 고르면서, 잦은 모델 교체로 프롬프트 캐시가 깨지는 문제를 줄이는 데 초점을 맞췄다(<a href="https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway">Vercel Changelog, 12/26 UTC</a>).
-</p>
-<h2>작동 방식</h2>
-<ul>
-<li><strong>난이도 판정:</strong> 답을 직접 생성하지 않는 결정 모델이 요청을 Light, Standard, Advanced, Frontier로 나눈다. 컨텍스트 길이나 팀 정책에 맞지 않는 모델을 제외한 뒤 성능과 캐시를 반영한 예상 비용으로 선택한다.</li>
-<li><strong>캐시 유지:</strong> 캐시가 유효한 동안에는 간단한 후속 질문이라도 같은 모델과 제공자를 유지한다. 더 강한 모델의 이득이 캐시 손실보다 클 때만 올린다. 도구 호출 중에는 추가 판정 없이 같은 모델을 쓰고, 캐시가 만료되면 다시 평가한다.</li>
-<li><strong>말로 조정:</strong> 코딩 에이전트 안에서 “가장 똑똑한 모델을 써라”, “자동으로 돌아가라”처럼 자연어로 바꿀 수 있고, 어떤 모델이 응답했는지 기록에 남는다.</li>
-</ul>
-<h2>비용과 제약</h2>
-<p>
-별도 라우팅 수수료는 없지만 실제 응답 모델의 토큰 요금과 결정 모델 호출 비용은 낸다. 사용자 자신의 API 키를 가져오는 BYOK 방식은 아직 지원하지 않는다. 결정 모델은 데이터 미보관·학습 미사용 제공자에서 실행된다.
-</p>
-<p>
-긴 코딩 세션에서는 직전 파일과 대화가 수만 토큰에 이르기 때문에, <strong>단가가 싼 모델로 바꾸는 것이 오히려 비쌀 수 있다</strong>. 이번 기능은 모델 선택 기준을 토큰 단가에서 세션 전체 비용으로 옮긴 사례다.
-</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/28] AI 콘텐츠 생성: ‘WorldFlow’ — 장면을 먼저 만들고 화면은 나중에 그리는 영상 생성 연구, 같은 장면에서 깊이·움직임·자세까지 추출</title>
-<link>https://codemwk.github.io/aipaper-newspaper/worldflow-video-world-states-before-pixels-36de33d9a4bd/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/worldflow-video-world-states-before-pixels-36de33d9a4bd</guid>
-<pubDate>Sun, 27 Dec 2026 22:03:07 +0000</pubDate>
-<category>AI 콘텐츠 생성</category>
-<description>난양공대와 KlingAI Research 등의 WorldFlow는 텍스트-투-비디오를 장면 구조·움직임 생성과 외형 렌더링의 두 단계로 나눴다. 12월 27일 Hacker News에 소개됐으며, 같은 내부 장면에서 깊이 지도, 분할, 인체 자세 같은 부가 출력을 만들 수 있다.</description>
-<content:encoded><![CDATA[<p><em>난양공대와 KlingAI Research 등의 WorldFlow는 텍스트-투-비디오를 장면 구조·움직임 생성과 외형 렌더링의 두 단계로 나눴다. 12월 27일 Hacker News에 소개됐으며, 같은 내부 장면에서 깊이 지도, 분할, 인체 자세 같은 부가 출력을 만들 수 있다.</em></p>
-<p><strong>분류:</strong> AI 콘텐츠 생성</p>
-<h2>한줄 요약</h2>
-<p>
-영상 생성 AI가 <strong>무슨 일이 일어나는지</strong>와 <strong>어떻게 보이는지</strong>를 분리하는 연구가 나왔다. 난양공대, KlingAI Research, 홍콩대 연구진의 <strong>WorldFlow</strong>(ICLR 2027)는 12월 27일 Hacker News에서 주목받았다(<a href="https://tianxingwu.github.io/pages/WorldFlow/">프로젝트 페이지</a>).
-</p>
-<h2>두 단계로 만드는 영상</h2>
-<ul>
-<li><strong>세계 상태 생성:</strong> 첫 번째 모델이 텍스트를 받아 V-JEPA 2.1 표현 공간에서 장면의 구조와 움직임을 만든다. 이 공간은 색이나 질감보다 물체의 의미를 중심으로 영상을 표현한다.</li>
-<li><strong>외형 렌더링:</strong> 두 번째 모델이 그 상태에 색과 질감을 입혀 영상을 완성한다.</li>
-</ul>
-<p>
-연구진은 400만 개 이상의 영상으로 학습했고, 768×448, 24fps, 5초 분량의 예시를 공개했다. VBench에서 비교한 7개 모델 중 의미 점수가 가장 높았다고 보고했으며, 자체 수치는 의미 83.00, 품질 84.97, 전체 84.58이다.
-</p>
-<h2>콘텐츠 제작에 주는 의미</h2>
-<p>
-같은 내부 장면에서 <strong>깊이, 광학 흐름(움직임), 객체 분할, 인체 자세</strong>를 서로 정렬된 형태로 렌더링할 수 있다. 합성이나 후반 작업에서는 완성된 영상만큼 이런 보조 데이터가 중요하다. 영상을 만든 뒤 별도 도구로 물체를 다시 분리하는 과정을 줄일 가능성이 있다.
-</p>
-<p>
-아직 연구 프로젝트 페이지에 공개된 결과이며, 일반적인 상용 편집 도구로 제공되는 기능은 아니다. 비교 수치도 연구진이 직접 측정한 것이다.
-</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/28] AI 콘텐츠 생성: anomalyco ‘Bloodshot’ — 3D·시뮬레이션·합성·음향을 한 코드로 만드는 에이전트용 영화 스튜디오</title>
-<link>https://codemwk.github.io/aipaper-newspaper/github-bloodshot-code-first-film-studio-3bb5365c09e8/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/github-bloodshot-code-first-film-studio-3bb5365c09e8</guid>
-<pubDate>Sun, 27 Dec 2026 22:03:06 +0000</pubDate>
-<category>AI 콘텐츠 생성</category>
-<description>anomalyco가 12월 26일(KST) MIT 라이선스로 공개한 Bloodshot은 영화 제작의 여러 단계를 하나의 코드 기반 도구로 통합했다. 모든 프레임이 독립적으로 같은 결과를 내도록 설계됐으며, 공개 사흘 만에 GitHub 스타 4,400개를 넘었다.</description>
-<content:encoded><![CDATA[<p><em>anomalyco가 12월 26일(KST) MIT 라이선스로 공개한 Bloodshot은 영화 제작의 여러 단계를 하나의 코드 기반 도구로 통합했다. 모든 프레임이 독립적으로 같은 결과를 내도록 설계됐으며, 공개 사흘 만에 GitHub 스타 4,400개를 넘었다.</em></p>
-<p><strong>분류:</strong> AI 콘텐츠 생성</p>
-<h2>한줄 요약</h2>
-<p>
-anomalyco가 <strong>Bloodshot</strong>을 공개했다. 여러 앱을 오가는 대신 자체 언어 Blood로 영화 전체를 작성하는 도구로, 현재 GitHub 스타는 약 4,400개다(<a href="https://github.com/anomalyco/bloodshot">GitHub</a>).
-</p>
-<h2>한 프로젝트에 들어간 제작 공정</h2>
-<ul>
-<li><strong>3D와 렌더링:</strong> 모델링, 텍스처, 경로 추적 렌더링을 지원한다. Apple Silicon에서는 MetalRT 하드웨어 가속을 쓰고, Linux에서는 CPU 등으로 렌더링할 수 있다.</li>
-<li><strong>효과와 합성:</strong> 물, 불, 연기, 파손 시뮬레이션, 캐릭터 립싱크, 2D 모션 그래픽, 마스크와 합성을 포함한다.</li>
-<li><strong>편집과 소리:</strong> 멀티트랙 편집, 효과음·음악 합성, 대사에 맞춘 음악 볼륨 조절, 음량 마스터링까지 한곳에서 처리한다.</li>
-</ul>
-<h2>생성형 영상 모델과 다른 점</h2>
-<p>
-Bloodshot의 모든 프레임은 <strong>독립적이고 결정적</strong>이다. 여러 컴퓨터에 프레임을 나눠 어떤 순서로 렌더링해도 같은 화면과 소리가 나온다. 렌더링 전에 CPU로 잘림, 겹침, 튀는 현상을 빠르게 검사할 수 있어 에이전트가 결과를 확인하고 수정하기 좋다. 에이전트용 제작 가이드와 스킬도 저장소에 들어 있다.
-</p>
-<p>
-프롬프트로 매번 다른 영상을 뽑는 방식보다 <strong>정확한 수정과 반복 제작</strong>이 필요한 모션 그래픽이나 제품 영상에 어울린다. 다만 현재 0.1.0 초기 버전이며, 1.0 전까지 하위 호환성을 보장하지 않는다.
-</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/28] 세컨브레인 / PKM: claude-mem 17.21 ‘Endless Mode’ — 끝난 도구 호출은 한 줄 기억으로 접고, 훅 없는 에이전트에도 메모리 연결</title>
-<link>https://codemwk.github.io/aipaper-newspaper/claude-mem-endless-mode-wire-gateway-07b23fa9b92b/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/claude-mem-endless-mode-wire-gateway-07b23fa9b92b</guid>
-<pubDate>Sun, 27 Dec 2026 22:02:05 +0000</pubDate>
-<category>세컨브레인 / PKM</category>
-<description>지난번 저장하신 claude-mem과 이어지는 소식이다. 12월 27일 나온 17.21.0은 완료된 도구 호출과 결과를 메모리 요약으로 대체하는 선택형 Endless Mode와, 훅을 지원하지 않는 에이전트를 위한 로컬 릴레이 Wire Gateway를 추가했다.</description>
-<content:encoded><![CDATA[<p><em>지난번 저장하신 claude-mem과 이어지는 소식이다. 12월 27일 나온 17.21.0은 완료된 도구 호출과 결과를 메모리 요약으로 대체하는 선택형 Endless Mode와, 훅을 지원하지 않는 에이전트를 위한 로컬 릴레이 Wire Gateway를 추가했다.</em></p>
-<p><strong>분류:</strong> 세컨브레인 / PKM</p>
-<h2>한줄 요약</h2>
-<p>
-지난번 저장하신 <strong>claude-mem</strong>과 이어지는 소식이다. 코딩 에이전트의 작업 기억을 저장하는 claude-mem이 12월 27일 <strong>v17.21.0</strong>을 공개했다. 긴 세션에서 반복 전송되는 도구 기록을 줄이는 <strong>Endless Mode</strong>가 핵심이다(<a href="https://github.com/thedotmack/claude-mem/releases/tag/v17.21.0">GitHub 릴리스</a>).
-</p>
-<h2>무엇을 지우고 무엇을 남기나</h2>
-<p>
-코딩 에이전트는 요청할 때마다 이전 도구 호출과 결과를 다시 보낸다. Endless Mode는 claude-mem이 해당 작업의 관찰 기록을 저장한 뒤에만 도구 호출과 결과를 대화에서 빼고, 그 자리에 한 줄짜리 타임라인 항목을 남긴다. <strong>사용자의 말과 모델의 답변은 그대로 유지</strong>된다. 기본값은 꺼짐이다.
-</p>
-<ul>
-<li><strong>Claude Code:</strong> 플러그인 내부에서 동작하며, 2.1.347 이상의 대화형 세션이 필요하다.</li>
-<li><strong>Codex 등 다른 에이전트:</strong> 새 <strong>Wire Gateway</strong>를 통한다. 사용자 컴퓨터의 작은 로컬 릴레이가 에이전트 자신의 키로 요청을 전달하면서 그 내용을 메모리로 바꾼다.</li>
-</ul>
-<h2>비용과 주의점</h2>
-<p>
-프로젝트가 공개한 한 벤치마크에서는 같은 과제를 세션당 1.28달러 대신 0.42달러에 해결했다. 하지만 짧은 Codex 실행 일부는 오히려 비용이 늘었다고 개발진이 밝혔다.
-</p>
-<p>
-Wire Gateway는 설치나 업데이트만으로 연결되지 않으며, 변경 전 미리보기와 연결 해제를 지원한다. 구독으로 로그인한 에이전트는 사용자가 허용하지 않으면 연결을 거부한다. 이번 버전은 작업 도중 체크아웃이 바뀌어도 기억이 원래 프로젝트에 저장되도록 고쳤다. 에이전트 메모리가 단순한 저장소를 넘어 <strong>컨텍스트 비용 관리 장치</strong>로 확장되는 흐름이다.
-</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/28] 세컨브레인 / PKM: Obsidian 새 플러그인 ‘Kasten’과 ‘Astronote’ — 볼트 대시보드와 PDF 근거 추적으로 AI 답변을 원본 노트에 묶다</title>
-<link>https://codemwk.github.io/aipaper-newspaper/obsidian-kasten-astronote-research-workspace-137d97e85bfc/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/obsidian-kasten-astronote-research-workspace-137d97e85bfc</guid>
-<pubDate>Sun, 27 Dec 2026 22:02:04 +0000</pubDate>
-<category>세컨브레인 / PKM</category>
-<description>Obsidian 커뮤니티에 무료 오픈소스 데스크톱 플러그인 두 개가 소개됐다. Kasten은 홈·링크 그래프·프로젝트 보드·AI 비서를 한 탭에 모았고, Astronote는 PDF 그림으로 되돌아가는 링크와 줄 단위 수정 검토를 제공한다.</description>
-<content:encoded><![CDATA[<p><em>Obsidian 커뮤니티에 무료 오픈소스 데스크톱 플러그인 두 개가 소개됐다. Kasten은 홈·링크 그래프·프로젝트 보드·AI 비서를 한 탭에 모았고, Astronote는 PDF 그림으로 되돌아가는 링크와 줄 단위 수정 검토를 제공한다.</em></p>
-<p><strong>분류:</strong> 세컨브레인 / PKM</p>
-<h2>한줄 요약</h2>
-<p>
-12월 25~27일(KST) Obsidian 포럼에 볼트를 연구·작업 공간으로 바꾸는 무료 오픈소스 플러그인 두 개가 공개됐다. 공통점은 AI의 답을 <strong>출처 노트와 원본 자료에 연결</strong>한다는 것이다.
-</p>
-<h2>Kasten: 볼트 전체를 한 탭에서</h2>
-<p>
-12월 27일 00시 47분(KST)에 올라온 <strong>Kasten</strong>은 오늘의 데일리 노트, 최근 수정 노트, 많이 인용된 노트, 아무 노트도 연결하지 않는 고립 노트를 홈에 보여준다. 그래프는 최대 2,000개 노트까지 볼 수 있고, 폴더를 프로젝트로 삼아 보드와 타임라인을 만든다. 질문하면 관련 노트를 찾아주며, Ollama·llama.cpp 로컬 모델이나 Claude Code를 연결하면 출처 링크가 달린 답을 쓴다(<a href="https://forum.obsidian.md/t/123400">Obsidian Forum</a>).
-</p>
-<ul>
-<li>Obsidian 1.15.1 이상이 필요하다. 작성자는 macOS에서 사용했고 Linux 테스트는 했지만 Windows는 시험하지 않았다.</li>
-<li>기본 상태에서는 외부 전송이나 프로그램 실행이 없으며, 인터페이스는 영어와 프랑스어다.</li>
-</ul>
-<h2>Astronote: 논문·PDF 연구용 사이드바</h2>
-<p>
-<strong>Astronote</strong>는 PDF의 그림이나 수식을 둘러 질문하고, 답변 아래 링크를 눌러 원래 페이지로 돌아갈 수 있게 한다. Codex, Claude Code, Antigravity, Kimi CLI 세션을 프로젝트별로 찾아 이어갈 수 있고 로컬 Ollama 모델도 지원한다(<a href="https://forum.obsidian.md/t/123315">Obsidian Forum</a>).
-</p>
-<ul>
-<li>권한은 채팅 전용부터 전체 접근까지 5단계이며, 새로 설치하면 읽기 전용·계획 모드가 기본이다.</li>
-<li>확인 모드에서는 쓰기 전에 줄 단위 변경 내용을 보여준다. 단, 외부 CLI가 직접 수행하는 파일 작업은 해당 CLI가 관리한다.</li>
-<li>한국어를 포함한 8개 UI 언어를 지원한다.</li>
-</ul>
-<h2>고르는 기준</h2>
-<p>
-흩어진 노트를 한눈에 정리하려면 Kasten, 논문과 코딩 에이전트 대화를 근거 있는 연구 노트로 옮기려면 Astronote가 맞다.
-</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/28] 디자인 / UI·UX: ‘Slop Sans’ — AI 상투어를 타이핑하는 순간 밑줄 긋는 폰트, 탐지 기능을 서체 자체에 넣었다</title>
-<link>https://codemwk.github.io/aipaper-newspaper/slop-sans-font-ai-cliches-528e24b5111f/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/slop-sans-font-ai-cliches-528e24b5111f</guid>
-<pubDate>Sun, 27 Dec 2026 22:01:03 +0000</pubDate>
-<category>디자인 / UI·UX</category>
-<description>context-dot-dev가 공개한 OpenType 폰트 Slop Sans는 별도의 AI 호출 없이 폰트의 문맥별 대체 글리프 기능으로 영어 AI 상투 표현에 밑줄을 표시한다. 글은 브라우저 밖으로 나가지 않으며, 12월 22일 공개 후 GitHub 스타 700개를 넘었다.</description>
-<content:encoded><![CDATA[<p><em>context-dot-dev가 공개한 OpenType 폰트 Slop Sans는 별도의 AI 호출 없이 폰트의 문맥별 대체 글리프 기능으로 영어 AI 상투 표현에 밑줄을 표시한다. 글은 브라우저 밖으로 나가지 않으며, 12월 22일 공개 후 GitHub 스타 700개를 넘었다.</em></p>
-<p><strong>분류:</strong> 디자인 / UI·UX</p>
-<h2>한줄 요약</h2>
-<p>
-AI가 쓴 듯한 문장을 고치는 도구가 <strong>폰트</strong> 형태로 나왔다. <strong>Slop Sans</strong>는 영어 문장에서 AI가 즐겨 쓰는 상투 표현이 나타나면 입력 중에 바로 밑줄을 긋는다. 12월 22일 GitHub에 올라온 뒤 스타 약 700개를 모았다(<a href="https://github.com/context-dot-dev/slopsans">GitHub</a>).
-</p>
-<h2>폰트가 문장을 읽는 방법</h2>
-<ul>
-<li><strong>OpenType 문맥별 대체 기능:</strong> 주변 글자에 따라 다른 모양의 글자를 보여주는 기존 서체 기능을 이용한다. 예를 들어 “Let that sink in”에는 밑줄이 생기지만, 뒤에 말을 이어 “into the sand”가 되면 밑줄이 사라진다.</li>
-<li><strong>로컬 편집기:</strong> 브라우저 편집기는 초안을 브라우저 안에만 저장한다. 45단어 이상인 글의 앞 160단어를 검사하고, 마크다운·일반 텍스트를 가져와 PDF로 내보낼 수 있다. 오프라인 편집기에는 선택형 문단 평가 기능도 있다.</li>
-<li><strong>설치:</strong> TTF를 설치해 해당 기능을 지원하는 편집기에서 교정용으로 쓰고, 끝나면 평소 폰트로 되돌리는 방식이다.</li>
-</ul>
-<h2>왜 새로운 시각인가</h2>
-<p>
-AI 문체를 줄이는 도구는 보통 또 다른 LLM에 글을 보내 다시 쓰게 한다. Slop Sans는 문장을 대신 고치지 않고 <strong>작성자가 직접 판단할 표시만</strong> 남긴다. 서체를 정보 전달 수단을 넘어 편집 인터페이스로 쓴 사례다.
-</p>
-<p>
-한계도 분명하다. 예시는 모두 영어이고, 테스트 기준 환경은 macOS의 Chrome이다. 일부 앱은 이 기능을 끄거나 줄바꿈에서 구절을 나누며, 밑줄을 단색으로 표시하기도 한다. 저장소에 GitHub 기준 라이선스가 표시돼 있지 않다.
-</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/28] 디자인 / UI·UX: ‘Open UI’ — 실제 앱 500여 개의 인터랙션 2,400여 개를 DESIGN.md로 정리해 AI 에이전트에 전달</title>
-<link>https://codemwk.github.io/aipaper-newspaper/open-ui-interaction-library-design-md-a7cbd41e1dfc/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/open-ui-interaction-library-design-md-a7cbd41e1dfc</guid>
-<pubDate>Sun, 27 Dec 2026 22:01:02 +0000</pubDate>
-<category>디자인 / UI·UX</category>
-<description>지난번 저장하신 DESIGN.md와 이어지는 소식이다. Open UI는 탭·스와이프·드래그에 실제 앱이 어떻게 반응하는지 녹화한 자료에 에이전트가 읽을 수 있는 설계 가이드를 붙였다. 정적 화면이 아니라 움직임의 상태 변화를 AI에 설명하는 방식이다.</description>
-<content:encoded><![CDATA[<p><em>지난번 저장하신 DESIGN.md와 이어지는 소식이다. Open UI는 탭·스와이프·드래그에 실제 앱이 어떻게 반응하는지 녹화한 자료에 에이전트가 읽을 수 있는 설계 가이드를 붙였다. 정적 화면이 아니라 움직임의 상태 변화를 AI에 설명하는 방식이다.</em></p>
-<p><strong>분류:</strong> 디자인 / UI·UX</p>
-<h2>한줄 요약</h2>
-<p>
-지난번 저장하신 <strong>DESIGN.md</strong>와 이어지는 소식이다. GitHub 프로젝트 <strong>Open UI</strong>(21ar/open-ui)는 실제 앱의 UI 인터랙션 2,400개 이상을 모으고, 각 사례에 AI 에이전트가 참고할 <strong>DESIGN.md</strong> 가이드를 붙였다. 12월 21일 만들어진 저장소로 현재 스타는 약 5,400개다(<a href="https://github.com/21ar/open-ui">GitHub</a>, <a href="https://openui.lol/">갤러리</a>).
-</p>
-<h2>무엇을 모았나</h2>
-<ul>
-<li><strong>앱 인터랙션·전환 2,177개</strong>, 앱 503개, 웹사이트 인터랙션 99개, 브랜드·제품 모션 199개로 구성된다.</li>
-<li>앱별 또는 제스처·컴포넌트 태그별로 찾아볼 수 있고, 각 항목에는 녹화 영상과 중간 상태, 구현 점검 항목이 연결된다.</li>
-</ul>
-<h2>에이전트에게 시키는 검토 항목</h2>
-<p>
-에이전트용 안내는 비슷한 사례 하나와 다른 제약 조건을 가진 사례 하나를 함께 고르라고 권한다. 구현 전에는 기본 상태, 입력, 중간 상태, 확정·취소 조건, 최종 포커스를 정하고, 손가락을 따라가는 움직임과 손을 뗀 뒤의 애니메이션을 구분하게 한다. 키보드 대체 수단, 동작 줄이기 설정, 기존 디자인 시스템의 타이포·간격 적용도 점검 대상이다(<a href="https://github.com/21ar/open-ui/blob/HEAD/AI.md">AI guide</a>).
-</p>
-<h2>디자인 관점의 의미</h2>
-<p>
-AI가 만든 화면은 첫 장면은 그럴듯해도 누르고 끄는 순간의 반응이 어색한 경우가 많다. Open UI는 <strong>‘보기 좋은 스크린샷’ 대신 ‘동작의 시간표’</strong>를 레퍼런스로 삼는다. 다만 저장소에 명시된 라이선스가 GitHub에서 확인되지 않으므로, 가이드의 권고대로 참고 자료로만 쓰고 실제 제품에는 자체 자산을 쓰는 편이 안전하다.
-</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/28] GitHub 트렌드: ‘Alma’ — 여러 코딩 에이전트를 채팅으로 묶어 보여주고, 나를 기다리는 작업만 휴대폰으로 호출</title>
-<link>https://codemwk.github.io/aipaper-newspaper/github-alma-herdr-agent-gui-9668b14aa54b/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/github-alma-herdr-agent-gui-9668b14aa54b</guid>
-<pubDate>Sun, 27 Dec 2026 22:00:01 +0000</pubDate>
-<category>GitHub 트렌드</category>
-<description>지난번 저장하신 orca와 이어지는 소식이다. 12월 24일 공개된 MIT 라이선스 프로젝트 Alma는 herdr에서 돌아가는 Claude Code·Codex·pi를 데스크톱과 모바일에서 대화형으로 관리하게 해 주며, GitHub 스타가 6,800개를 넘었다.</description>
-<content:encoded><![CDATA[<p><em>지난번 저장하신 orca와 이어지는 소식이다. 12월 24일 공개된 MIT 라이선스 프로젝트 Alma는 herdr에서 돌아가는 Claude Code·Codex·pi를 데스크톱과 모바일에서 대화형으로 관리하게 해 주며, GitHub 스타가 6,800개를 넘었다.</em></p>
-<p><strong>분류:</strong> GitHub 트렌드</p>
-<h2>한줄 요약</h2>
-<p>
-지난번 저장하신 <strong>orca</strong>와 이어지는 소식이다. 개발자 yetone이 12월 24일 공개한 <strong>Alma</strong>는 여러 코딩 에이전트를 하나의 그래픽 화면에서 관리하는 도구로, 현재 GitHub 스타가 약 6,800개다(<a href="https://github.com/yetone/alma">GitHub</a>, <a href="https://alma.now">Alma 공식 사이트</a>).
-</p>
-<h2>터미널은 그대로 두고 화면만 바꾼다</h2>
-<ul>
-<li><strong>기존 에이전트 위에 얹는 UI:</strong> Claude Code, Codex, pi는 런타임 <strong>herdr</strong> 안에서 계속 실행되고, Alma는 각 세션을 채팅처럼 보여준다. 중간 단계는 접어서 표시하고 하위 에이전트 작업도 바로 열어볼 수 있다. 언제든 실제 터미널로 전환할 수 있다.</li>
-<li><strong>대기 중인 에이전트 우선:</strong> 질문이나 권한 승인을 기다리는 에이전트가 목록 위로 올라오고, 멈추면 휴대폰으로 푸시 알림이 간다. 선택지 클릭, 명령 승인, 다음 메시지 예약, 파일·사진 전송을 지원한다.</li>
-<li><strong>모바일과 원격 화면:</strong> iPhone·Android 앱은 공개 베타다. 같은 Wi-Fi에서는 직접 연결하고, 외부에서는 Alma의 종단간 암호화 릴레이를 거친다. 휴대폰에서 컴퓨터 화면 전체를 조작하는 기능도 있다.</li>
-<li><strong>자체 에이전트:</strong> OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter 등을 쓰는 내장 에이전트에 스킬, MCP, 브라우저, 로컬 메모리가 포함된다.</li>
-</ul>
-<h2>왜 볼 만한가</h2>
-<p>
-에이전트를 여러 개 돌릴 때의 병목은 실행 자체보다 <strong>어떤 에이전트가 사람의 답을 기다리는지 찾는 일</strong>로 옮겨가고 있다. Alma는 이 문제를 알림과 우선순위 UI로 푼다. macOS·Windows·Linux를 지원하는 MIT 프로젝트지만 공개 직후라 변화가 빠르고, 핵심 기능을 쓰려면 herdr 환경이 필요하다.
-</p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
-</item>
-<item>
-<title>[12/28] AI 트레이딩: Coinbase, AI 에이전트에 예측시장 개방 — 주문안은 AI가 쓰고 모든 거래는 사용자가 승인</title>
-<link>https://codemwk.github.io/aipaper-newspaper/coinbase-agents-prediction-markets-approval-1437f09ae1d9/</link>
-<guid isPermaLink="false">https://codemwk.github.io/aipaper-newspaper/coinbase-agents-prediction-markets-approval-1437f09ae1d9</guid>
-<pubDate>Sun, 27 Dec 2026 22:00:00 +0000</pubDate>
-<category>AI 트레이딩</category>
-<description>Coinbase가 적격 미국 고객을 대상으로 Coinbase for Agents에 예측시장을 추가했다. 에이전트는 시장과 계약 규칙을 조사하고 주문안을 만들지만, 실제 주문마다 사용자의 승인이 필요하며 거래소가 1회·24시간 한도를 강제한다.</description>
-<content:encoded><![CDATA[<p><em>Coinbase가 적격 미국 고객을 대상으로 Coinbase for Agents에 예측시장을 추가했다. 에이전트는 시장과 계약 규칙을 조사하고 주문안을 만들지만, 실제 주문마다 사용자의 승인이 필요하며 거래소가 1회·24시간 한도를 강제한다.</em></p>
-<p><strong>분류:</strong> AI 트레이딩</p>
-<h2>한줄 요약</h2>
-<p>
-Coinbase가 <strong>Coinbase for Agents</strong>의 거래 대상을 예측시장으로 넓혔다고 12월 25일(KST) X에서 발표했다. 에이전트가 가격 방향뿐 아니라 특정 사건의 발생 여부에 걸린 계약까지 다룰 수 있게 됐다(<a href="https://x.com/coinbase/status/2136208904178843773">Coinbase 발표</a>, <a href="https://cryptobriefing.com/coinbase-prediction-markets-ai-agents/">Crypto Briefing</a>).
-</p>
-<h2>조사부터 주문까지의 흐름</h2>
-<ul>
-<li><strong>에이전트가 하는 일:</strong> 진행 중인 시장을 찾고, 시장이 매긴 확률과 계약 규칙을 설명하며, 보유 포지션을 점검한 뒤 대화 안에서 주문안을 작성한다.</li>
-<li><strong>연결 방식:</strong> Coinbase for Agents 커넥터·플러그인 또는 사용자 지정 Coinbase MCP 서버로 연결한다. 예측시장 전용 가입 절차와 고지 확인은 Coinbase 앱이나 웹에서 먼저 마쳐야 한다.</li>
-<li><strong>안전장치:</strong> 사용자가 에이전트가 접근할 포트폴리오를 고르고, 1회 거래 한도와 최근 24시간 기준 한도를 설정한다. Coinbase 지원팀은 이 한도를 거래소가 강제하며 <strong>모든 거래에 사용자 승인이 필요하다</strong>고 설명했다(<a href="https://x.com/CoinbaseSupport/status/2136355376454881301">Coinbase Support</a>). 에이전트는 이 설정을 바꿀 수 없고 자금 출금 권한도 없다.</li>
-</ul>
-<h2>의미와 한계</h2>
-<p>
-지난 며칠간 다룬 개인투자자 AI 봇 급증과 달리, 이번 출시는 <strong>완전 자동 실행이 아닌 ‘AI 초안 + 사람 승인’</strong> 구조다. 제한을 프롬프트가 아니라 브로커 서버에 둔 점은 MT5 등 자동매매 브리지를 설계할 때도 참고할 만하다. 다만 대상은 적격 미국 고객으로 한정되고 주별로 이용 범위가 다르다. Coinbase도 AI가 실수할 수 있으며 투자금 전액을 잃을 수 있다고 경고한다.
 </p><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>]]></content:encoded>
 </item>
 </channel>
