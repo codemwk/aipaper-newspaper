@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[1/1] 세컨브레인 / PKM: Wenlan 0.24.9 — 공유 AI 메모리에서 지운 기억이 다시 살아나는 문제 수정 — AiPaper 뉴스</title>
+  <meta name="description" content="여러 AI 에이전트가 함께 쓰는 LLM 위키 Wenlan이 삭제한 기억이 검색 결과에 다시 나타나던 오류를 고쳤다. 사용자와 AI가 같은 페이지를 동시에 편집할 때 글이 사라지는 문제도 개선했다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 세컨브레인 / PKM · 2027-01-01 07:08 KST</div>
+    <h1>[1/1] 세컨브레인 / PKM: Wenlan 0.24.9 — 공유 AI 메모리에서 지운 기억이 다시 살아나는 문제 수정</h1>
+  </header>
+  <article>
+<p><em>여러 AI 에이전트가 함께 쓰는 LLM 위키 Wenlan이 삭제한 기억이 검색 결과에 다시 나타나던 오류를 고쳤다. 사용자와 AI가 같은 페이지를 동시에 편집할 때 글이 사라지는 문제도 개선했다.</em></p>
+<p><strong>분류:</strong> 세컨브레인 / PKM</p>
+<h2>한줄 요약</h2>
+<p>
+지난번 저장하신 <strong>Cobrain과 AI Twin</strong> 같은 공유 AI 메모리 주제와 이어지는 소식이다. <strong>Wenlan</strong>은 12월 31일 저녁(KST) 0.24.9를 공개했다. Wenlan은 노트와 기억을 출처가 달린 위키 페이지로 만들고, Claude Code와 Codex 같은 여러 AI 도구가 이를 함께 쓰게 한다. 로컬 Markdown 파일을 사용하며 기존 Obsidian 볼트를 따라갈 수도 있다.
+</p>
+<h2>주요 변경</h2>
+<ul>
+<li><strong>삭제한 기억:</strong> 이전 버전에서는 사용자가 잊으라고 한 기억을 백그라운드 AI가 검색 결과나 새 요약에 다시 가져오는 경우가 있었다. 이제 원본 노트, 파일, 대화를 다시 읽어도 삭제된 기억은 제외된다. 다만 노트의 이름을 바꾸거나 옮기면 해당 내용이 새 정보로 들어올 수 있다.</li>
+<li><strong>동시 편집:</strong> AI가 같은 페이지를 바꾸는 동안 사용자가 입력한 글이 사라지지 않도록 개선했다. 저장 전에 탭을 닫았다면 같은 브라우저에서 다시 열어 복구할 수 있다.</li>
+<li><strong>충돌하는 정보:</strong> 사용자에 관한 오래된 기억과 ‘About you’ 페이지가 다르면 AI는 이 페이지를 우선한다. 사용자가 현재 대화에서 직접 말한 내용이 가장 먼저다.</li>
+<li><strong>거절한 제안:</strong> 문장 수정안을 거절하면 다음 AI 도구도 원래 문장과 거절된 제안을 함께 확인한다.</li>
+</ul>
+<h2>의미</h2>
+<p>
+AI가 기억을 스스로 정리하면 편리하지만, <strong>사용자가 지운 정보를 원본에서 다시 추론해 복구하는 문제</strong>가 생길 수 있다. 여러 에이전트가 하나의 지식 저장소를 공유할수록 삭제 요청과 사용자의 거절을 모든 에이전트가 지켜야 한다. Wenlan은 이번 업데이트로 그 부분을 보완했지만, 노트 이동에 관한 예외는 남아 있다.
+</p>
+<h2>출처</h2>
+<ul>
+<li><a href="https://github.com/wenlan-app/wenlan/releases/tag/v0.24.9">GitHub — Wenlan v0.24.9</a></li>
+<li><a href="https://github.com/wenlan-app/wenlan">GitHub — wenlan-app/wenlan</a></li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
