@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[1/2] AI 트레이딩: TradingAgents 중국판 0.5.26 — 과거 분석에 오늘의 업종 순위가 섞이던 문제 수정 — AiPaper 뉴스</title>
+  <meta name="description" content="TradingAgents를 중국 A주에 맞게 바꾼 프로젝트가 과거 날짜를 분석할 때 현재 업종 순위를 넣는 오류를 고쳤다. 개발자는 실제 모델로 전체 분석을 실행해 검증하지는 않았다고 밝혔다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 트레이딩 · 2027-01-02 07:08 KST</div>
+    <h1>[1/2] AI 트레이딩: TradingAgents 중국판 0.5.26 — 과거 분석에 오늘의 업종 순위가 섞이던 문제 수정</h1>
+  </header>
+  <article>
+<p><em>TradingAgents를 중국 A주에 맞게 바꾼 프로젝트가 과거 날짜를 분석할 때 현재 업종 순위를 넣는 오류를 고쳤다. 개발자는 실제 모델로 전체 분석을 실행해 검증하지는 않았다고 밝혔다.</em></p>
+<p><strong>분류:</strong> AI 트레이딩</p>
+<p>
+지난번 저장하신 <strong>TradingAgents</strong>와 이어지는 소식이다.
+</p>
+<h2>한줄 요약</h2>
+<p>
+여러 AI 분석가가 매수와 매도 의견을 놓고 토론하는 <strong>TradingAgents-astock</strong>이 1월 1일 오전(KST) 0.5.26을 공개했다. 중국 A주 데이터와 시장 규칙에 맞춰 TradingAgents를 크게 바꾼 프로젝트로, AI 분석가 7명이 참여한다.
+</p>
+<h2>주요 변경</h2>
+<ul>
+<li><strong>미래 정보 차단:</strong> 분석 날짜가 과거이면 업종 등락 순위를 생략하고 그 사실을 적는다. 사용하는 데이터 제공처에 현재 시세만 있어, 이를 과거 시점의 정보처럼 쓸 수 없기 때문이다.</li>
+<li><strong>데이터 오류 수정:</strong> 업종 비교에서 상승 상위와 하락 하위를 모두 보여 준다. 주요 종목 거래 공개 자료의 기관 순매수액을 계산할 때 매수와 매도를 모두 반영하며, 비어 있던 보호예수 해제 유형과 수량도 채웠다.</li>
+<li><strong>날짜 기준:</strong> 컴퓨터가 다른 시간대에 있어도 해외 자금 흐름과 인기 종목의 기본 날짜를 상하이 날짜로 기록한다.</li>
+</ul>
+<h2>의미</h2>
+<p>
+과거 시점을 되짚는 AI 투자 분석에 당시에는 알 수 없었던 정보가 들어가면 분석 결과가 실제보다 좋아 보인다. 이번 수정은 <strong>알 수 없는 데이터를 현재 값으로 채우지 않고 비워 두는 선택</strong>이라는 점에서 다른 시장의 분석 도구에도 적용할 만하다. 다만 개발자는 업종 순위 기능을 오프라인 테스트로만 확인했고 실제 모델로 전체 분석을 돌리지 않았다고 했다. 내부자 거래와 거시경제 뉴스에는 분석 날짜 이후의 정보가 섞일 수 있는 한계도 남아 있다.
+</p>
+<h2>출처</h2>
+<ul>
+<li><a href="https://github.com/simonlin1212/TradingAgents-astock/releases/tag/v0.5.26">GitHub — TradingAgents-astock v0.5.26</a></li>
+<li><a href="https://github.com/simonlin1212/TradingAgents-astock">GitHub — simonlin1212/TradingAgents-astock</a></li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

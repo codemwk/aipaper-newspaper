@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[1/2] 새로운 각도: ‘DINO.mp4’ — 영상 파일을 해독하는 과정에서 AI 이미지 분석이 실행되는 실험 — AiPaper 뉴스</title>
+  <meta name="description" content="1월 1일 공개된 DINO.mp4는 작은 비전 모델을 H.264 영상 형식으로 바꾼 연구 실험이다. 일반 FFmpeg가 영상을 해독하면서 물체 분할, 깊이 추정, 추적을 수행한다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · 새로운 각도 · 2027-01-02 07:08 KST</div>
+    <h1>[1/2] 새로운 각도: ‘DINO.mp4’ — 영상 파일을 해독하는 과정에서 AI 이미지 분석이 실행되는 실험</h1>
+  </header>
+  <article>
+<p><em>1월 1일 공개된 DINO.mp4는 작은 비전 모델을 H.264 영상 형식으로 바꾼 연구 실험이다. 일반 FFmpeg가 영상을 해독하면서 물체 분할, 깊이 추정, 추적을 수행한다.</em></p>
+<p><strong>분류:</strong> 새로운 각도</p>
+<h2>한줄 요약</h2>
+<p>
+1월 1일 오전(KST) GitHub에 공개된 <strong>DINO.mp4</strong>는 작은 인공지능 비전 모델을 동영상 압축 형식인 <strong>H.264</strong>의 명령으로 옮긴 실험이다. 별도의 인공지능 실행 프로그램 대신, 수정하지 않은 FFmpeg가 파일을 해독하는 동안 신경망 계산이 이루어진다.
+</p>
+<h2>작동 방식</h2>
+<ul>
+<li><strong>하나의 기반으로 세 가지 작업:</strong> Meta의 DINOv3를 작은 모델로 줄여 영역 분할, 상대적 깊이 추정, 물체 추적에 함께 쓴다.</li>
+<li><strong>영상을 계산 장치로:</strong> H.264에는 이전 화면의 일부를 계산해 합성하는 기능이 있다. 제작자는 이 기능으로 단순한 뉴런을 만들고, 기준 화면에 중간값과 학습값을 저장했다.</li>
+<li><strong>첫 장면으로 배우기:</strong> 늑대 영상에서는 첫 장면에 늑대의 윤곽만 표시했다. 해독 과정이 이를 바탕으로 분류 값을 학습한 뒤 나머지 159개 장면에서 늑대를 따라갔다.</li>
+</ul>
+<h2>의미</h2>
+<p>
+제작자의 Apple M4 Pro 측정에서 영역 분할은 초당 7.7장을 처리했다. 하지만 늑대 영상 160장 전체를 처리하는 데 인코딩된 화면이 약 25만 9천 장 필요했다. 가느다란 물체를 놓치거나 물체가 가려진 뒤 추적을 잃을 수 있고, 깊이는 상대값만 나타낸다. 계산용 영상을 다시 인코딩하면 프로그램 자체가 바뀌며, 중간 화면이 빠르게 깜박이므로 원본 파일을 그대로 재생하지 말라고 제작자는 경고한다. <strong>실용적인 대안이라기보다 익숙한 파일 형식이 계산 도구가 될 수 있음을 보여 주는 실험</strong>이다.
+</p>
+<h2>출처</h2>
+<ul>
+<li><a href="https://github.com/dimentary/dino-mp4">GitHub — dimentary/dino-mp4</a></li>
+<li><a href="https://news.ycombinator.com/item?id=51147777">Hacker News 토론</a></li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>

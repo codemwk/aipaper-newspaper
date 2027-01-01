@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>[1/2] AI 트레이딩: OpenAlgo 3.0 — 포지션마다 담당 전략을 표시하고 AI 봇의 승인 단계와 비용 관리 — AiPaper 뉴스</title>
+  <meta name="description" content="사용자가 직접 운영하는 오픈소스 자동매매 플랫폼 OpenAlgo 3.0은 주문과 포지션을 전략별로 구분한다. AI 봇의 권한을 전부 열어 두어도 주문에는 별도의 승인 절차가 유지된다."/>
+  <style>
+    body{font-family:system-ui,-apple-system,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1.25rem 3rem;line-height:1.65;color:#111;background:#fafafa}
+    header{margin-bottom:1.5rem}
+    .meta{color:#555;font-size:0.95rem}
+    a{color:#06c}
+    h1{font-size:1.45rem;line-height:1.35;margin:0.4rem 0 0.6rem}
+    h2{font-size:1.15rem;margin-top:1.4rem}
+    h3{font-size:1.05rem}
+    code{background:#eee;padding:0.1em 0.3em;border-radius:3px}
+    hr{border:none;border-top:1px solid #ddd;margin:1.5rem 0}
+    footer{margin-top:2rem;font-size:0.9rem;color:#666}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="meta"><a href="../">AiPaper 뉴스</a> · AI 트레이딩 · 2027-01-02 07:08 KST</div>
+    <h1>[1/2] AI 트레이딩: OpenAlgo 3.0 — 포지션마다 담당 전략을 표시하고 AI 봇의 승인 단계와 비용 관리</h1>
+  </header>
+  <article>
+<p><em>사용자가 직접 운영하는 오픈소스 자동매매 플랫폼 OpenAlgo 3.0은 주문과 포지션을 전략별로 구분한다. AI 봇의 권한을 전부 열어 두어도 주문에는 별도의 승인 절차가 유지된다.</em></p>
+<p><strong>분류:</strong> AI 트레이딩</p>
+<h2>한줄 요약</h2>
+<p>
+자신의 서버에서 실행하는 오픈소스 트레이딩 플랫폼 <strong>OpenAlgo</strong>가 1월 1일 오후(KST) 3.0.0.0을 공개했다. 이번 버전은 여러 전략과 AI 봇을 함께 돌릴 때 누가 어떤 주문을 냈는지 추적하는 데 초점을 맞췄다. 공개 내용에 나오는 주요 연동 증권사는 인도 시장 중심이다.
+</p>
+<h2>주요 변경</h2>
+<ul>
+<li><strong>전략별 장부:</strong> 포지션, 주문, 체결 기록에 해당 전략이나 화면의 이름이 표시된다. 실거래와 모의거래 손익도 새 거래부터 따로 계산한다. OpenAlgo의 주문으로 설명할 수 없는 수치는 추측하지 않고 빈 값으로 남긴다.</li>
+<li><strong>메신저와 승인:</strong> 기존 Telegram, WhatsApp에 더해 Slack과 Discord에서 봇과 대화하고 작업을 승인하거나 거부할 수 있다. 봇마다 승인 수준을 세 가지 중에서 정하지만, 어떤 수준에서도 주문은 별도의 승인 절차를 따른다.</li>
+<li><strong>비용 확인:</strong> 주간 토큰 사용량과 지출을 봇별, 그리고 작업을 시작한 주체별로 보여 준다.</li>
+<li><strong>중복 청산 방지:</strong> 단타 화면의 손절 주문이 나갔는데 증권사의 응답이 없거나 불명확하면 청산 주문을 다시 보내지 않고 사용자에게 확인할 내용을 알린다.</li>
+</ul>
+<h2>의미</h2>
+<p>
+여러 자동매매 전략이 한 계좌를 쓰면 증권사 화면에서는 포지션이 합쳐져 보인다. <strong>전략 단위의 기록과 실거래·모의거래 분리</strong>는 성과 평가와 사고 원인 파악에 필요한 기반이다. 업데이트 전 주의할 점도 있다. 화면에 표시만 되고 실제로는 감시되지 않던 손절 조건이 업데이트 후에는 감시되며, 가격이 이미 그 조건을 넘었다면 즉시 실행된다.
+</p>
+<h2>출처</h2>
+<ul>
+<li><a href="https://github.com/marketcalls/openalgo/releases/tag/openalgo-strategy-books-chat-apps-engines">GitHub — OpenAlgo 3.0.0.0</a></li>
+<li><a href="https://github.com/marketcalls/openalgo">GitHub — marketcalls/openalgo</a></li>
+</ul><hr/><p>이 글은 AiPaper 뉴스가 직접 쓴 해설 기사입니다. 원문 사이트로 나가지 않아도 이 화면에서 끝까지 읽을 수 있게 전문을 넣었습니다.</p>
+  </article>
+  <footer>
+    <p><a href="../">← 목록</a> · <a href="../feeds/newspaper.rss">RSS</a></p>
+  </footer>
+</body>
+</html>
